@@ -416,6 +416,22 @@ def build(city):
             e["dupe_of"] = seen[dkey]["id"]
         else:
             seen[dkey] = e
+    # second pass: same place, same start time, one title inside the other ("An Evening with Keller Williams" / "Keller Williams")
+    at = {}
+    for k, e in sorted(events.items(), key=lambda kv: kv[1]["source"]):
+        if e.get("dupe_of") or e["status"] == "gone" or len(e["start"]) <= 10:
+            continue
+        slot = (e["start"], norm(e.get("venue") or "")[:10])
+        t = norm(e["title"])
+        for other in at.get(slot, []):
+            o = norm(other["title"])
+            if other["source"] != e["source"] and min(len(t), len(o)) >= 6 and (t in o or o in t):
+                if e["source"] not in other.get("also_on", []):
+                    other.setdefault("also_on", []).append(e["source"])
+                e["dupe_of"] = other["id"]
+                break
+        else:
+            at.setdefault(slot, []).append(e)
     state_path.parent.mkdir(exist_ok=True)
     state_path.write_text(json.dumps(events, indent=1))
     people_path.write_text(json.dumps(people, indent=1, sort_keys=True))
