@@ -1,17 +1,17 @@
 /* Things We See family template. Same layout as thingswesee.com; each companion sets its own colors here.
-   Film Guide Companion: the app's purple on soft lavender. */
+   Live Guide Companion: the app's magenta on warm cream. */
 :root {
   color-scheme: light dark;
-  --bg: #f6f5fb;
+  --bg: #fbf7f4;
   --surface: #ffffff;
   --text: #1f1b2e;
-  --ink: #2b1a52;
+  --ink: #3a1426;
   --muted: #5d5873;
-  --line: #e2def0;
-  --accent: #7a2ff7;
-  --btn: #7a2ff7;
+  --line: #efe0e6;
+  --accent: #c2185b;
+  --btn: #c2185b;
   --btn-text: #ffffff;
-  --soft: #ece8f6;
+  --soft: #fbe3ec;
   --hi: #c9962b;
 }
 @media (prefers-color-scheme: dark) {
@@ -22,8 +22,8 @@
     --ink: #f1edfb;
     --muted: #b2abc8;
     --line: #3a3352;
-    --accent: #b994ff;
-    --btn: #6a24e0;
+    --accent: #f48fb1;
+    --btn: #ad1457;
     --soft: #241d38;
   }
 }
