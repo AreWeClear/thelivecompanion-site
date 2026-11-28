@@ -32,7 +32,20 @@ def clean(s):
 # ---------- readers (one per kind of calendar) ----------
 
 def read_ics(src):
-    text = get(src["url"]).replace("\r\n ", "").replace("\n ", "")
+    """iCal feed(s). Options: "urls" (several feeds, read "gap" seconds apart, as a site's robots.txt asks),
+    "keep_cats" / "drop_cats" (keep an event only if it has one of keep_cats and none of drop_cats),
+    "cat_types" (category -> event type)."""
+    out = []
+    for i, url in enumerate(src.get("urls") or [src["url"]]):
+        if i:
+            time.sleep(src.get("gap", 0))
+        out += ics_events(get(url), src)
+    return out
+
+
+def ics_events(text, src):
+    text = text.replace("\r\n ", "").replace("\n ", "")
+    keep, drop = set(src.get("keep_cats") or []), set(src.get("drop_cats") or [])
     out = []
     for blk in text.split("BEGIN:VEVENT")[1:]:
         f = {}
@@ -44,10 +57,20 @@ def read_ics(src):
         m = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?", start)
         if not m:
             continue
+        cats = {c.strip() for c in f.get("CATEGORIES", "").replace("\\,", "\x00").split(",") if c.strip()}
+        if keep and not cats & keep or cats & drop:
+            continue
         y, mo, d, hh, mi = m.groups()
-        out.append(dict(uid=f.get("UID"), title=clean(f.get("SUMMARY", "").replace("\\,", ",")),
-                        start=f"{y}-{mo}-{d}" + (f"T{hh}:{mi}" if hh else ""),
-                        url=f.get("URL"), venue=clean(f.get("LOCATION", "").replace("\\,", ",")) or src.get("venue")))
+        when = f"{y}-{mo}-{d}" + (f"T{hh}:{mi}" if hh else "")
+        if hh and start.endswith("Z"):  # UTC: turn into the city's local time (TZ is set by the workflow)
+            when = dt.datetime(int(y), int(mo), int(d), int(hh), int(mi), tzinfo=dt.timezone.utc).astimezone().strftime("%Y-%m-%dT%H:%M")
+        e = dict(uid=f.get("UID"), title=clean(f.get("SUMMARY", "").replace("\\,", ",")), start=when,
+                 url=f.get("URL"), venue=clean(f.get("LOCATION", "").replace("\\,", ",")) or src.get("venue"))
+        for c, t in (src.get("cat_types") or {}).items():
+            if c in cats:
+                e["type_hint"] = t
+                break
+        out.append(e)
     return out
 
 
@@ -302,6 +325,8 @@ TYPE_WORDS = [
 
 
 def guess_type(e, default, people):
+    if e.get("type_hint"):  # the source's own category said what it is
+        return e["type_hint"]
     title = " ".join([e.get("title", ""), " ".join(e.get("cats", []))]).lower()
     texts = (title,) if default in ("theater", "festival") else (title, (e.get("hint") or "").lower())
     for text in texts:
