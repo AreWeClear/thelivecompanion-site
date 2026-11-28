@@ -377,6 +377,14 @@ def build(city):
             continue
         try:
             got = READERS[src["kind"]](src)
+            if src.get("skip"):  # e.g. leave out council and board meetings
+                got = [e for e in got if not re.search(src["skip"], e.get("title") or "", re.I)]
+            if src.get("skip_url"):  # e.g. City departments that only list meetings
+                got = [e for e in got if not re.search(src["skip_url"], e.get("url") or "", re.I)]
+            for pat, place in (src.get("url_venues") or {}).items():  # feed has no place: name it from the link
+                for e in got:
+                    if not e.get("venue") and re.search(pat, e.get("url") or ""):
+                        e["venue"] = place
             report.append(dict(source=src["name"], ok=True, found=len(got)))
         except Exception as ex:
             report.append(dict(source=src["name"], ok=False, error=str(ex)[:120]))

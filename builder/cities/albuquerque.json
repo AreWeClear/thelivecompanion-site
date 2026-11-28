@@ -158,6 +158,32 @@
    "kind": "jsonld",
    "url": "https://www.visitalbuquerque.org/abq365/events/",
    "type": "festival"
+  },
+  {
+   "name": "City of Albuquerque",
+   "kind": "ics",
+   "url": "https://www.cabq.gov/events/city-featured-events/ics_view",
+   "page": "https://www.cabq.gov/events/city-featured-events",
+   "type": "other",
+   "skip": "\\b(council|councilor|board|commission|committee|advisory|hearing|meeting|agenda|town hall|budget|registration|coffee with a cop|food drive|donation drive|pantry|essay contest)\\b",
+   "skip_url": "cabq\\.gov/(police|council|mayor|transit|generalservices|airquality|family)/",
+   "url_venues": {
+    "/kimo": "KiMo Theatre",
+    "/albuquerque-museum": "Albuquerque Museum",
+    "/open-space": "Open Space Visitor Center",
+    "/south-broadway": "South Broadway Cultural Center",
+    "/balloonmuseum": "Balloon Museum",
+    "/biopark": "ABQ BioPark"
+   }
+  },
+  {
+   "name": "Explora",
+   "kind": "mec_rss",
+   "url": "https://www.explora.us/events/feed/",
+   "page": "https://www.explora.us/events/",
+   "venue": "Explora",
+   "type": "family",
+   "skip": "\\b(educator|FAFSA|summit|teacher)\\b"
   }
  ]
 }
