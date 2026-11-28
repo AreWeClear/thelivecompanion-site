@@ -6,14 +6,16 @@
    "kind": "tribe",
    "url": "https://nmphil.org",
    "page": "https://nmphil.org/events/",
-   "type": "concert"
+   "type": "concert",
+   "find_ticket": true
   },
   {
    "name": "National Hispanic Cultural Center",
    "kind": "tribe",
    "url": "https://www.nhccnm.org",
    "page": "https://www.nhccnm.org/events/",
-   "type": "other"
+   "type": "other",
+   "find_ticket": true
   },
   {
    "name": "Popejoy Presents",
@@ -24,14 +26,16 @@
    "also": [
     "https://www.popejoypresents.com/events/season-tickets/2026-2027-ovation-series",
     "https://www.popejoypresents.com/events/season-tickets/2026-2027-broadway-in-new-mexico-series"
-   ]
+   ],
+   "find_ticket": true
   },
   {
    "name": "KiMo Theatre",
    "kind": "microdata",
    "url": "https://www.cabq.gov/artsculture/kimo/current-events",
    "venue": "KiMo Theatre",
-   "type": "concert"
+   "type": "concert",
+   "find_ticket": true
   },
   {
    "name": "KiMo Theatre (HoldMyTicket)",
@@ -47,7 +51,8 @@
    "url": "https://albuquerquecc.com/events/feed/",
    "page": "https://albuquerquecc.com/events/",
    "venue": "Albuquerque Convention Center",
-   "type": "concert"
+   "type": "concert",
+   "find_ticket": true
   },
   {
    "name": "Hyena's Comedy Nightclub",
@@ -78,7 +83,8 @@
    "split": "class=\"entertainment-section-individual\"",
    "title": "<h3>(.*?)</h3>",
    "date": "</h3>\\s*<p>(.*?)</p>",
-   "ticket": "class=\"ticket-buy\"[^>]*href=\"([^\"]+)\""
+   "ticket": "class=\"ticket-buy\"[^>]*href=\"([^\"]+)\"",
+   "find_ticket": true
   },
   {
    "name": "Route 66 Casino",
@@ -116,7 +122,8 @@
    "date": "featured-date[^>]*>(.*?)</strong>",
    "venue_re": "class=\"venue\">(.*?)<",
    "link": "href=\"(https://www\\.sandiacasino\\.com/event/[^\"]+)\"",
-   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\""
+   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\"",
+   "find_ticket": true
   },
   {
    "name": "Albuquerque Little Theatre",
@@ -157,7 +164,8 @@
    "name": "Visit Albuquerque",
    "kind": "jsonld",
    "url": "https://www.visitalbuquerque.org/abq365/events/",
-   "type": "festival"
+   "type": "festival",
+   "find_ticket": true
   },
   {
    "name": "City of Albuquerque",
@@ -174,7 +182,8 @@
     "/south-broadway": "South Broadway Cultural Center",
     "/balloonmuseum": "Balloon Museum",
     "/biopark": "ABQ BioPark"
-   }
+   },
+   "find_ticket": true
   },
   {
    "name": "Explora",

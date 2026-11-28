@@ -310,6 +310,30 @@ READERS = dict(ics=read_ics, tribe=read_tribe, jsonld=read_jsonld, popejoy=read_
                cards=read_cards, microdata=read_microdata, mec_rss=read_mec_rss, hmt_links=read_hmt_links,
                announce=read_announce)
 
+SELLERS = (r"https?://(?:www\.)?(?:ticketmaster\.com/[^\"'<> ]*event/|livenation\.com/event/|axs\.com/events/|etix\.com/ticket/|"
+           r"holdmyticket\.com/(?:event|tickets)/|tixr\.com/(?:e/|groups/)|eventbrite\.com/e/|ticketweb\.com/event/|"
+           r"[a-z0-9-]+\.evenue\.net/|ci\.ovationtix\.com/|universe\.com/events/)[^\"'<> ]+")
+
+
+def find_tickets(got, src, prev):
+    """For each event, open its page once and keep the first ticket seller's link as the ticket link
+    (the page stays as "More info"). Remembered between runs, so each page is read only once."""
+    known = {e.get("info"): e.get("url") for e in prev.values() if e.get("source") == src["name"] and e.get("info")}
+    for e in got:
+        page_url = e.get("info") or e.get("url")
+        if not page_url or (e.get("url") and re.match(SELLERS, e["url"])):
+            continue
+        if page_url in known and known[page_url] and known[page_url] != page_url:
+            e["url"] = known[page_url]
+            continue
+        try:
+            m = re.search(SELLERS, get(page_url))
+        except Exception:
+            m = None
+        if m:
+            e["url"], e["info"] = html.unescape(m.group(0)), page_url
+
+
 # ---------- types ----------
 
 TYPE_WORDS = [
@@ -406,6 +430,8 @@ def build(city):
                 got = [e for e in got if not re.search(src["skip"], e.get("title") or "", re.I)]
             if src.get("skip_url"):  # e.g. City departments that only list meetings
                 got = [e for e in got if not re.search(src["skip_url"], e.get("url") or "", re.I)]
+            if src.get("find_ticket"):  # feed links to the venue's page; find the real ticket seller's link on it
+                find_tickets(got, src, prev)
             for pat, place in (src.get("url_venues") or {}).items():  # feed has no place: name it from the link
                 for e in got:
                     if not e.get("venue") and re.search(pat, e.get("url") or ""):
@@ -439,7 +465,8 @@ def build(city):
             events[k] = e
     # merge duplicates across sources (same day + similar title): keep the first, remember the other source
     seen = {}
-    for k, e in sorted(events.items(), key=lambda kv: kv[1]["source"]):
+    has_seller = lambda e: 0 if e.get("url") and re.match(SELLERS, e["url"]) else 1
+    for k, e in sorted(events.items(), key=lambda kv: (has_seller(kv[1]), kv[1]["source"])):
         dkey = (e["start"][:10], norm(e["title"])[:18])
         if dkey in seen and seen[dkey]["source"] == e["source"] and seen[dkey]["start"] != e["start"]:
             dkey = dkey + (e["start"],)  # same act, two shows the same night: keep both
@@ -451,7 +478,7 @@ def build(city):
             seen[dkey] = e
     # second pass: same place, same start time, one title inside the other ("An Evening with Keller Williams" / "Keller Williams")
     at = {}
-    for k, e in sorted(events.items(), key=lambda kv: kv[1]["source"]):
+    for k, e in sorted(events.items(), key=lambda kv: (has_seller(kv[1]), kv[1]["source"])):
         if e.get("dupe_of") or e["status"] == "gone" or len(e["start"]) <= 10:
             continue
         slot = (e["start"], norm(e.get("venue") or "")[:10])
