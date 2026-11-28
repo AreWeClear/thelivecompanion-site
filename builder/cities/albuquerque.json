@@ -7,7 +7,10 @@
    "url": "https://nmphil.org",
    "page": "https://nmphil.org/events/",
    "type": "concert",
-   "find_ticket": true
+   "find_ticket": true,
+   "genres": [
+    "Classical"
+   ]
   },
   {
    "name": "National Hispanic Cultural Center",

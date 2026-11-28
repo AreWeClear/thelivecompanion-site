@@ -403,6 +403,76 @@ def performer_kind(title, people):
     return kind
 
 
+# ---------- genres, labels, places ----------
+
+GENRES = [  # bucket shown in the app, and words that put an act in it (Wikidata genre names or the title)
+    ("Rock", r"\brock\b|grunge|alternative|indie|britpop|garage"),
+    ("Pop", r"\bpop\b(?!-up)|boy band|girl group|dance-pop|synth-?pop|k-pop"),
+    ("Country", r"country|honky|bluegrass|western swing|red dirt"),
+    ("Hip-hop & Rap", r"hip.?hop|\brap\b|trap music|gangsta|drill"),
+    ("R&B & Soul", r"r&b|rhythm and blues|\bsoul\b|funk|motown|gospel"),
+    ("Latin", r"latin|regional mexican|mariachi|norte[nñ]o|banda|cumbia|ranchera|reggaeton|tejano|salsa|bachata|corrido|flamenco"),
+    ("Jazz & Blues", r"jazz|blues|swing|big band|bebop"),
+    ("Electronic & Dance", r"electronic|edm|house music|techno|dubstep|drum and bass|trance|\brave\b|\bdj\b|bass music"),
+    ("Metal & Punk", r"metal|punk|hardcore|metalcore|deathcore|emo\b|screamo|thrash"),
+    ("Folk & Americana", r"folk|americana|singer-songwriter|roots|celtic|dulcimer"),
+    ("Classical", r"classical|symphon|philharmonic|orchestra|chamber music|opera|baroque|string quartet|choral|chorus|handbell|concert band|piano|violin|cello|grieg|beethoven|mozart|bach\b|tchaikovsky"),
+    ("Tribute", r"tribute|\bexperience\b|salute to|music of\b|legacy of|re-?creat"),
+]
+LABELS = [
+    ("Holiday", r"christmas|holiday|nutcracker|santa|hanukkah|chanukah|kwanzaa|luminaria|new year|noche de luces|winter wonderland|river of lights|carol"),
+    ("Tribute", r"tribute|\bexperience\b|salute to|the music of\b"),
+    ("Free", r"\bfree\b(?! form| fall| bird)"),
+]
+PLACE_WORDS = r"library|center|centre|theat|museum|hall|park|casino|auditorium|garden|church|plaza|gallery|club|bar|brewery"
+
+
+def genre_lookup(name, cache):
+    """An act's genres from Wikidata (P136), remembered in state/genres.json. Free, no key, nothing about any user."""
+    if name in cache:
+        return cache[name]
+    names = []
+    try:
+        q = urllib.parse.quote(name)
+        found = json.loads(get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language=en&type=item&limit=7&format=json"))
+        ids = [x["id"] for x in found.get("search", []) if x.get("label", "").lower() == name.lower()
+               and re.search(r"musician|singer|band|rapper|\bdj\b|group|duo|guitarist|composer|orchestra|ensemble", x.get("description", ""), re.I)][:2]
+        if ids:
+            ents = json.loads(get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(ids)}&props=claims&format=json"))["entities"]
+            gids = list(dict.fromkeys(c["mainsnak"].get("datavalue", {}).get("value", {}).get("id")
+                                      for ent in ents.values() for c in ent.get("claims", {}).get("P136", [])))
+            gids = [g for g in gids if g][:12]
+            if gids:
+                labels = json.loads(get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(gids)}&props=labels&languages=en&format=json"))["entities"]
+                names = [v.get("labels", {}).get("en", {}).get("value", "") for v in labels.values()]
+    except Exception:
+        return []  # try again next run
+    cache[name] = names
+    return names
+
+
+def add_genres_labels(e, cache):
+    title = e.get("title") or ""
+    text = (title + " " + (e.get("hint") or "")[:300]).lower()
+    if e["type"] in ("concert", "film_live"):
+        acts = [a.strip() for a in re.split(r"\s[*|/]\s|\s+w/?\s|\s+with\s|,\s|\s+feat\.?|\s+&\s(?=[A-Z])", re.split(r":\s|\s[–—-]\s", title)[0]) if a.strip()][:3]
+        wd = " | ".join(g for a in acts if 2 < len(a) <= 40 for g in genre_lookup(a, cache)).lower()
+        found = [g for g, pat in GENRES if re.search(pat, wd) or re.search(pat, title.lower())]
+        if not found:  # the event's own description, then the source's usual style (e.g. the Philharmonic is Classical)
+            found = [g for g, pat in GENRES if re.search(pat, (e.get("hint") or "")[:400].lower())][:2] or list(e.get("src_genres") or [])
+        e["genres"] = found or None
+    e["tags"] = [t for t, pat in LABELS if re.search(pat, text) or (t == "Free" and re.search(r"\bfree\b", (e.get("price") or "").lower()))] or None
+
+
+def place_name(venue):
+    """'Children's Room, Cherry Hills Library' -> 'Cherry Hills Library'; 'Hyena's Comedy Nightclub, Winrock' stays."""
+    v = re.sub(r"\s+", " ", venue or "").strip(" ,")
+    parts = [p.strip() for p in v.split(",") if p.strip()]
+    if len(parts) > 1 and re.search(PLACE_WORDS, parts[-1], re.I) and not re.search(r"\d", parts[-1]):
+        return parts[-1]
+    return v or None
+
+
 # ---------- build ----------
 
 def fingerprint(e):
@@ -448,6 +518,8 @@ def build(city):
             if not e.get("start") or e["start"][:10] < TODAY.isoformat() and (e.get("end") or e["start"])[:10] < TODAY.isoformat():
                 continue
             key = f"{src['name']}:{e['uid']}"
+            if src.get("genres"):
+                e["src_genres"] = src["genres"]
             e.update(id=hashlib.sha1(key.encode()).hexdigest()[:16], source=src["name"],
                      source_page=src.get("page") or src["url"], type=guess_type(e, src.get("type", "other"), people),
                      venue=e.get("venue") or src.get("venue"), checked=now)
@@ -492,15 +564,39 @@ def build(city):
                 break
         else:
             at.setdefault(slot, []).append(e)
+    # genres, labels and the place each event is at
+    genres_path = HERE / "state" / "genres.json"
+    gcache = json.loads(genres_path.read_text()) if genres_path.exists() else {}
+    for e in events.values():
+        if not e.get("dupe_of"):
+            add_genres_labels(e, gcache)
+            e["place"] = place_name(e.get("venue"))
+    # the city's places: every place we've seen, kept for a year after its last listing, so the list grows
+    places_path = HERE / "state" / f"{city}-places.json"
+    places = json.loads(places_path.read_text()) if places_path.exists() else {}
+    for e in events.values():
+        if e.get("dupe_of") or not e.get("place") or e["status"] == "gone":
+            continue
+        p = places.setdefault(e["place"], {"name": e["place"], "first_seen": now})
+        p["last_seen"] = now
+        p.setdefault("sources", [])
+        if e["source"] not in p["sources"]:
+            p["sources"].append(e["source"])
+    year_ago = (dt.datetime.now() - dt.timedelta(days=365)).isoformat()
+    places = {k: v for k, v in places.items() if v["last_seen"] >= year_ago}
     state_path.parent.mkdir(exist_ok=True)
+    genres_path.write_text(json.dumps(gcache, indent=1, sort_keys=True))
+    places_path.write_text(json.dumps(places, indent=1, sort_keys=True))
     state_path.write_text(json.dumps(events, indent=1))
     people_path.write_text(json.dumps(people, indent=1, sort_keys=True))
     public = sorted((dict((f, e.get(f)) for f in ("id", "title", "start", "end", "venue", "type", "url", "info",
-                                                   "price", "source", "source_page", "status", "first_seen", "checked", "also_on"))
+                                                   "price", "source", "source_page", "status", "first_seen", "checked", "also_on",
+                                                   "place", "genres", "tags"))
                      for e in events.values() if not e.get("dupe_of")), key=lambda e: e["start"])
     out = HERE / "out"
     out.mkdir(exist_ok=True)
-    (out / f"{city}.json").write_text(json.dumps(dict(city=cfg["city"], built=now, sources=report, events=public), indent=1))
+    (out / f"{city}.json").write_text(json.dumps(dict(city=cfg["city"], built=now, sources=report, events=public,
+                                                       places=sorted(places.values(), key=lambda p: p["name"].lower())), indent=1))
     return report, public
 
 
