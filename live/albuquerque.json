@@ -1,6 +1,6 @@
 {
  "city": "Albuquerque, NM",
- "built": "2026-11-28T15:03",
+ "built": "2026-11-28T15:24",
  "sources": [
   {
    "source": "New Mexico Philharmonic",
@@ -9,8 +9,8 @@
   },
   {
    "source": "National Hispanic Cultural Center",
-   "ok": false,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "ok": true,
+   "found": 23
   },
   {
    "source": "Popejoy Presents",
@@ -96,6 +96,11 @@
    "source": "Explora",
    "ok": true,
    "found": 6
+  },
+  {
+   "source": "Albuquerque Public Library",
+   "ok": true,
+   "found": 228
   }
  ],
  "events": [
@@ -113,7 +118,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -130,7 +135,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -147,7 +152,92 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7ca9ecdd5ffc80bd",
+   "title": "Route 66 Centennial Speaker Series: The KiMo Theatre: Fact and Folklore with Jacqueline Murray Loring",
+   "start": "2026-11-28T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/13965585",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9517bb48d53e05e5",
+   "title": "An Iconic View: Route 66 in Downtown Albuquerque with Richard Ruddy",
+   "start": "2026-11-28T11:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17101670",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "68e6069ccc94af4b",
+   "title": "Sandia Mountain Dulcimers: Sweet Sounds of History (Cancelled)",
+   "start": "2026-11-28T13:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17045118",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "5e2bfb9f4ec3ecdd",
+   "title": "Talking Movies",
+   "start": "2026-11-28T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16908499",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "67582ea23d912302",
+   "title": "Family Movies: The Princess Diaries",
+   "start": "2026-11-28T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898165",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -164,7 +254,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -181,7 +271,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -198,7 +288,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -215,7 +305,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -232,7 +322,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -249,7 +339,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -266,7 +356,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "listed",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -283,7 +373,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -300,7 +390,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -317,7 +407,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9488d2da5a16b359",
+   "title": "Sunday Matinee",
+   "start": "2026-11-29T13:30",
+   "end": null,
+   "venue": "Children's Activity Room, Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16834702",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -334,7 +441,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -351,7 +458,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -368,7 +475,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -385,7 +492,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -402,7 +509,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -419,7 +526,7 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -436,7 +543,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -453,7 +560,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -470,7 +577,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -487,7 +594,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -504,7 +611,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -521,7 +628,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -538,7 +645,7 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -555,7 +662,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -572,7 +679,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -589,7 +696,24 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "cce64c70c2b75735",
+   "title": "CANCELLED Animal Tales with the BioPark",
+   "start": "2026-12-03T11:15",
+   "end": null,
+   "venue": "Los Griegos Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17070436",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "cancelled",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -606,7 +730,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -623,7 +747,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -640,7 +764,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -657,7 +781,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -674,7 +798,24 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1f5835157d7e9dcc",
+   "title": "Classic Holiday Fridays",
+   "start": "2026-12-04T15:00",
+   "end": null,
+   "venue": "South Broadway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17097798",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -691,7 +832,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -708,7 +849,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -725,7 +866,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -742,7 +883,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -759,7 +900,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -776,7 +917,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -793,7 +934,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -810,7 +951,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -827,7 +968,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -844,7 +985,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1300225478ef58da",
+   "title": "Suzuki 505 Collective",
+   "start": "2026-12-05T10:30",
+   "end": null,
+   "venue": "Cherry Hills Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17911770",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -861,7 +1019,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -878,7 +1036,75 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "5b36a8090eca2ce1",
+   "title": "Family Movie Saturday",
+   "start": "2026-12-05T13:00",
+   "end": null,
+   "venue": "South Broadway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17423575",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "8303d5ecf62972c4",
+   "title": "Concerts @ the Library: New Mexico Women's Chorus",
+   "start": "2026-12-05T14:00",
+   "end": null,
+   "venue": "East Mountain Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17259648",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b3203d545647e9f8",
+   "title": "Guitar New Mexico: Youth Guitar Ensemble",
+   "start": "2026-12-05T14:00",
+   "end": null,
+   "venue": "Rudolfo Anaya Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17071227",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7b3443dab86aa806",
+   "title": "Enchantment Albuquerque Handbell Ensemble",
+   "start": "2026-12-05T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/18060646",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -895,7 +1121,75 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1a4441bde7a9807f",
+   "title": "A Holiday Musical Journey of Wood, Strings, and Voice with Scott and Irma Reeder",
+   "start": "2026-12-05T15:00",
+   "end": null,
+   "venue": "Los Griegos Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17074986",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "8fa5b830a287bee0",
+   "title": "Monthly Matinee - Cars",
+   "start": "2026-12-05T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14867009",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "45eef8ea97f57667",
+   "title": "Saturday @ the Movies - Under the Same Moon (PG-13)",
+   "start": "2026-12-05T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16908434",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "dfcace07e1558f57",
+   "title": "Family Movies: Brother Bear",
+   "start": "2026-12-05T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898166",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -912,7 +1206,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -929,7 +1223,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -946,7 +1240,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -963,7 +1257,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -980,7 +1274,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -997,7 +1291,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1014,7 +1308,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1031,7 +1325,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1048,7 +1342,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1065,7 +1359,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1082,7 +1376,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1099,7 +1393,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1116,7 +1410,41 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f58c44642c6d49d0",
+   "title": "Sunday Matinee",
+   "start": "2026-12-06T13:30",
+   "end": null,
+   "venue": "Children's Activity Room, Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16834703",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "02d1f48906b040fa",
+   "title": "Casual Film Criticism",
+   "start": "2026-12-06T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17677246",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1133,7 +1461,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -1152,7 +1480,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1169,7 +1497,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1186,7 +1514,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1203,7 +1531,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1220,7 +1548,24 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1155d0a39bfe1bd6",
+   "title": "Noir in the Afternoon - Blade Runner",
+   "start": "2026-12-08T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16820641",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1237,7 +1582,7 @@
    "source_page": "https://www.explora.us/events/",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1254,7 +1599,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1271,7 +1616,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1288,7 +1633,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1305,7 +1650,58 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ac7c1665c0e87d58",
+   "title": "Wednesday Matinee - Mortla Kombat II",
+   "start": "2026-12-09T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17534591",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "4bafdb534c82499e",
+   "title": "AMP Concerts: Juanita",
+   "start": "2026-12-09T17:00",
+   "end": null,
+   "venue": "Juan Tabo Meeting Room, Juan Tabo Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/16483852",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "0de4d7f67bf645b9",
+   "title": "Animal Tales with the BioPark",
+   "start": "2026-12-10T11:30",
+   "end": null,
+   "venue": "International District Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17070457",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1322,7 +1718,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1339,7 +1735,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1356,7 +1752,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1373,7 +1769,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1390,7 +1786,24 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f2d3e0c573b76229",
+   "title": "Classic Holiday Fridays",
+   "start": "2026-12-11T15:00",
+   "end": null,
+   "venue": "South Broadway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17097799",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1407,7 +1820,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1424,7 +1837,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1441,7 +1854,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1458,7 +1871,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1475,7 +1888,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1492,7 +1905,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1509,7 +1922,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1526,7 +1939,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1543,7 +1956,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1560,7 +1973,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1577,7 +1990,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1594,7 +2007,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1611,7 +2024,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1628,7 +2041,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "5b098134d6b29c45",
+   "title": "Special Collections Library Tour",
+   "start": "2026-12-12T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/14867079",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1645,10 +2075,27 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "74ce07000baed133",
+   "title": "Holiday Dulcimers!",
+   "start": "2026-12-12T14:00",
+   "end": null,
+   "venue": "Juan Tabo Meeting Room, Juan Tabo Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/16925378",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "c1a0c45605be3cec",
@@ -1664,7 +2111,41 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "29a228036e767eae",
+   "title": "Concerts @ the Library: New Mexico Women's Chorus",
+   "start": "2026-12-12T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17259585",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "624723a70e5c3ab9",
+   "title": "Family Movies: Spirit: Stallion of the Cimarron",
+   "start": "2026-12-12T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898168",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1681,7 +2162,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1698,7 +2179,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1715,7 +2196,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1732,7 +2213,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1749,7 +2230,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1766,7 +2247,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "45a9f3c17ac2cb29",
+   "title": "Sunday Matinee",
+   "start": "2026-12-13T13:30",
+   "end": null,
+   "venue": "Children's Activity Room, Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16834704",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1783,7 +2281,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1800,7 +2298,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -1819,7 +2317,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -1838,7 +2336,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1855,7 +2353,58 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9bc39b5ed10aed89",
+   "title": "Sing Together",
+   "start": "2026-12-15T18:30",
+   "end": null,
+   "venue": "International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17655043",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b5b8ecbf3bc9f458",
+   "title": "AMP Concerts: High Dezert Klezmer",
+   "start": "2026-12-16T13:00",
+   "end": null,
+   "venue": "South Valley Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17856131",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "113f31ee851d04fb",
+   "title": "Reel Rebels - DIE HARD (R)",
+   "start": "2026-12-16T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16010670",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1872,7 +2421,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1889,7 +2438,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1906,7 +2455,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1923,7 +2472,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "04ff6afa6946c41c",
+   "title": "Tea and Tunes",
+   "start": "2026-12-18T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17186660",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1940,7 +2506,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2ed4332973982a68",
+   "title": "Classic Holiday Fridays",
+   "start": "2026-12-18T15:00",
+   "end": null,
+   "venue": "South Broadway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17097800",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1957,7 +2540,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1974,7 +2557,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -1991,7 +2574,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2008,7 +2591,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2025,7 +2608,41 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "823eec9eab91cbbe",
+   "title": "Polar Express Pajama Party",
+   "start": "2026-12-19T11:00",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17235109",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "74e3a6b2a1e84ea5",
+   "title": "Family Movie Saturday",
+   "start": "2026-12-19T13:00",
+   "end": null,
+   "venue": "South Broadway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17423576",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2042,7 +2659,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -2061,7 +2678,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b84ef92b1d518f22",
+   "title": "Family Movies: A Muppet Christmas Carol",
+   "start": "2026-12-19T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898169",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2078,7 +2712,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2095,7 +2729,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2112,7 +2746,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2129,7 +2763,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2146,7 +2780,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2163,10 +2797,44 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "1dea00000cb5baf5",
+   "title": "Sunday Matinee",
+   "start": "2026-12-20T13:30",
+   "end": null,
+   "venue": "Children's Activity Room, Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16834705",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "68e4902d038f63f5",
+   "title": "A Winter's Night at Netherfield (Jane Austen Grand Ball)",
+   "start": "2026-12-20T17:30",
+   "end": null,
+   "venue": "Cherry Hills Meeting Room, Cherry Hills Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/16316839",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "66eae36b5771ab5b",
@@ -2182,7 +2850,41 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "35d4b0194215c389",
+   "title": "Parker's Pipers - Holiday Concert",
+   "start": "2026-12-22T17:30",
+   "end": null,
+   "venue": "Juan Tabo Meeting Room, Juan Tabo Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17813492",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b580638624697b8c",
+   "title": "Wednesday Matinee - Supergirl",
+   "start": "2026-12-23T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17540117",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2199,7 +2901,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2216,7 +2918,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2233,7 +2935,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2250,7 +2952,41 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7fe3199b6b5e85d1",
+   "title": "Talking Movies",
+   "start": "2026-12-26T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16908500",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "78b2dc8b2192d631",
+   "title": "Family Movies: The Sword in the Stone",
+   "start": "2026-12-26T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898167",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2267,7 +3003,24 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "81c2d635ba1097cf",
+   "title": "Sunday Matinee",
+   "start": "2026-12-27T13:30",
+   "end": null,
+   "venue": "Children's Activity Room, Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16834706",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2284,7 +3037,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2301,7 +3054,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2318,7 +3071,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2335,7 +3088,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2352,7 +3105,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2369,7 +3122,7 @@
    "source_page": "https://www.sandiacasino.com/entertainment/upcoming-concerts/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "Sandia Resort & Casino: shows"
    ]
@@ -2388,7 +3141,7 @@
    "source_page": "https://www.sandiacasino.com/entertainment/upcoming-shows/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2405,7 +3158,109 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "aff1280b298abbf2",
+   "title": "Monthly Matinee - Cowboys & Aliens",
+   "start": "2027-01-02T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14867010",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9f85a1ae5430b164",
+   "title": "Saturday @ the Movies - \"The Holiday\" (PG-13)",
+   "start": "2027-01-02T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16908435",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "36d5984d80237eeb",
+   "title": "Family Movies: Happy Feet",
+   "start": "2027-01-02T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14898170",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "858715ba9b8148d2",
+   "title": "Open Mic!",
+   "start": "2027-01-02T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17775889",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ba311ef6dae20570",
+   "title": "Casual Film Criticism",
+   "start": "2027-01-03T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17692197",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9e1265c4bcbcd920",
+   "title": "\"As\u00ed es Nuevo M\u00e9xico\"",
+   "start": "2027-01-06T16:00",
+   "end": null,
+   "venue": "North Valley Meeting Room, Rudolfo Anaya Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17625976",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2422,7 +3277,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2439,7 +3294,24 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2ef89cef73222392",
+   "title": "History of Alburquerque",
+   "start": "2027-01-09T12:00",
+   "end": null,
+   "venue": "North Valley Meeting Room, Rudolfo Anaya Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17803990",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2456,7 +3328,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "aa7027a0a4dc2113",
+   "title": "Family Movies",
+   "start": "2027-01-09T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814249",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2473,7 +3362,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2490,7 +3379,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2507,7 +3396,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2524,7 +3413,41 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "0319fe10602f69d1",
+   "title": "Machines Gone Wild! - 2001: A Space Odyssey",
+   "start": "2027-01-12T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/14867039",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "aa7e577d5d3cd874",
+   "title": "Wednesday Matinee",
+   "start": "2027-01-13T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754934",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2541,7 +3464,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
@@ -2561,7 +3484,24 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f9a1b63c1ac6c77b",
+   "title": "Tea and Tunes",
+   "start": "2027-01-15T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17999894",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2578,7 +3518,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2595,7 +3535,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2612,7 +3552,58 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "de55a4e09d824355",
+   "title": "Family Movie: The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+   "start": "2027-01-16T11:00",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17789179",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "57ea9e4b8de368ee",
+   "title": "Author Event: L.E. Austen, Lilith's Daughter",
+   "start": "2027-01-16T14:00",
+   "end": null,
+   "venue": "Center for the Book, Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694666",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "08a1aa7c4fe89cb6",
+   "title": "Family Movies",
+   "start": "2027-01-16T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814250",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2629,7 +3620,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2646,7 +3637,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2663,7 +3654,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2680,7 +3671,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2697,7 +3688,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9a17eecbe82f1ed5",
+   "title": "Reel Rebels - SCARY MOVIE (R)",
+   "start": "2027-01-20T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796307",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2714,7 +3722,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2731,7 +3739,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2748,7 +3756,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -2767,7 +3775,58 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1783ba65d952c4e9",
+   "title": "History Talks: Little Beaver Town on Route 66",
+   "start": "2027-01-23T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694528",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "57da683e3baef61d",
+   "title": "Special Collections Library Tour",
+   "start": "2027-01-23T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545180",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a6cb94e3fc7b95ef",
+   "title": "Family Movies",
+   "start": "2027-01-23T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814251",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2784,7 +3843,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2801,7 +3860,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
@@ -2821,7 +3880,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2838,10 +3897,27 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "4255c11fc4c32559",
+   "title": "Wednesday Matinee",
+   "start": "2027-01-27T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754937",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "ced238879a72db9e",
@@ -2857,7 +3933,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2874,7 +3950,75 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "413abea33a4b4df6",
+   "title": "Finding Your New Mexico Ancestors: Birth and Baptism Records",
+   "start": "2027-01-30T10:30",
+   "end": null,
+   "venue": "Genealogy Center, Main Library (Downtown)",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/18015936",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "c814a2c4f4fcc561",
+   "title": "What the Land Remembers: Poetry, Memory, and New Mexico",
+   "start": "2027-01-30T15:00",
+   "end": null,
+   "venue": "Center for the Book, Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17580057",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "85d8e8aadd11c40b",
+   "title": "Talking Movies",
+   "start": "2027-01-30T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/16908501",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7b2ebdcc059e7845",
+   "title": "Family Movies",
+   "start": "2027-01-30T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814252",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2891,7 +4035,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2908,7 +4052,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2925,7 +4069,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2942,7 +4086,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2959,7 +4103,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -2976,7 +4120,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
@@ -2996,7 +4140,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3013,7 +4157,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
@@ -3033,7 +4177,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3050,7 +4194,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3067,7 +4211,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3084,7 +4228,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3101,7 +4245,75 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "bd696380a705970d",
+   "title": "Monthly Matinee - Fool for Love",
+   "start": "2027-02-06T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545133",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "d9a0634314343a70",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-02-06T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593885",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a2d3afc248775423",
+   "title": "Family Movies",
+   "start": "2027-02-06T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814253",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "be116176d5cfac16",
+   "title": "Open Mic!",
+   "start": "2027-02-06T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17775891",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3118,7 +4330,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3135,7 +4347,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3152,7 +4364,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3169,7 +4381,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f62711e4ae41f9f5",
+   "title": "Casual Film Criticism",
+   "start": "2027-02-07T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17766198",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3186,7 +4415,41 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a1c5c1fbdfb41713",
+   "title": "Machines Gone Wild! - Colossus: The Forbin Project",
+   "start": "2027-02-09T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545290",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b9bc76b0aa9b74c6",
+   "title": "Wednesday Matinee",
+   "start": "2027-02-10T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754938",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3203,7 +4466,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ea03a094ac095e73",
+   "title": "Ready, Set, Bird!",
+   "start": "2027-02-12T11:00",
+   "end": null,
+   "venue": null,
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/calendar/sanpedro/ready-set-bird",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3220,7 +4500,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3237,7 +4517,41 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a564888c7b8c3f00",
+   "title": "Black Stories from Fairview Historic Cemetery",
+   "start": "2027-02-13T10:30",
+   "end": null,
+   "venue": "Genealogy Center, Main Library (Downtown)",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/18016669",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ece6d5019912202f",
+   "title": "Ready, Set, Bird!",
+   "start": "2027-02-13T11:00",
+   "end": null,
+   "venue": null,
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/calendar/sanpedro/ready-set-bird",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3254,7 +4568,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "602227322ed984e1",
+   "title": "Family Movies",
+   "start": "2027-02-13T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814254",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3271,7 +4602,41 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "fc8e6cb0ba8a2093",
+   "title": "Reel Rebels - ONE NIGHT ONLY (R)",
+   "start": "2027-02-17T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796308",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "e4ec9af28f0e02ce",
+   "title": "Tea and Tunes",
+   "start": "2027-02-19T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17999895",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3288,7 +4653,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3305,7 +4670,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3322,7 +4687,41 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "c3c1d76e509425dd",
+   "title": "Family Movie: Enchanted",
+   "start": "2027-02-20T11:00",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17797435",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "d8b9d313bae9efb5",
+   "title": "Family Movies",
+   "start": "2027-02-20T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814255",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3339,7 +4738,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3356,7 +4755,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3373,7 +4772,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
@@ -3392,11 +4791,28 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
    ]
+  },
+  {
+   "id": "d93822a6eba5544d",
+   "title": "Wednesday Matinee",
+   "start": "2027-02-24T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754939",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "d30241f74a57f4ac",
@@ -3412,7 +4828,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3429,7 +4845,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3446,7 +4862,7 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3463,7 +4879,92 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "6847db2e0e60e161",
+   "title": "Finding Your New Mexico Ancestors: Connecting Families & Generations",
+   "start": "2027-02-27T10:30",
+   "end": null,
+   "venue": "Genealogy Center, Main Library (Downtown)",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/18016144",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "96d79428b77e6e4c",
+   "title": "History Talks: The Crash of the TWA Flight 260: 70 Years Later",
+   "start": "2027-02-27T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694607",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "db8d8b9bdf2453f9",
+   "title": "Special Collections Library Tour",
+   "start": "2027-02-27T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545588",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "bd861b89bb784c88",
+   "title": "Talking Movies",
+   "start": "2027-02-27T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594327",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "6e3e0cfa9bb7f95a",
+   "title": "Family Movies",
+   "start": "2027-02-27T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814256",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3480,7 +4981,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3497,7 +4998,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3514,7 +5015,75 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "51d4dc9560da23cd",
+   "title": "Monthly Matinee - Ring of Fear",
+   "start": "2027-03-06T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545134",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "4d0db6549e0f918b",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-03-06T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593886",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "d207a382f391011b",
+   "title": "Family Movies",
+   "start": "2027-03-06T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814257",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "fff01ef7310b221c",
+   "title": "Open Mic!",
+   "start": "2027-03-06T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17775896",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3531,7 +5100,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3548,7 +5117,24 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3ce1a56b088f8ad6",
+   "title": "Casual Film Criticism",
+   "start": "2027-03-07T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17771561",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3565,7 +5151,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3582,7 +5168,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3599,7 +5185,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b3c6b00428f87aed",
+   "title": "Machines Gone Wild! - WarGames",
+   "start": "2027-03-09T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545291",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3616,7 +5219,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3633,7 +5236,24 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "93c10f9732d26997",
+   "title": "Wednesday Matinee",
+   "start": "2027-03-10T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754940",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3650,7 +5270,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3667,7 +5287,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3684,7 +5304,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3701,7 +5321,41 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "258a0210a212603f",
+   "title": "International District Library Comic / Anime Convention",
+   "start": "2027-03-13T10:30",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "comedy",
+   "url": "https://libevents.abqlibrary.org/event/17804931",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "273e2ec77cf05def",
+   "title": "Family Movies",
+   "start": "2027-03-13T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814258",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3718,7 +5372,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3735,7 +5389,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3752,7 +5406,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3769,7 +5423,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3786,7 +5440,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3803,7 +5457,41 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "116e3612c9f08ee8",
+   "title": "Reel Rebels - POWER BALLAD (R)",
+   "start": "2027-03-17T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796309",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1ea5e6f8275fa5fc",
+   "title": "Tea and Tunes",
+   "start": "2027-03-19T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17999896",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3820,7 +5508,24 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "06377f0b256fa0d5",
+   "title": "Family Movies",
+   "start": "2027-03-20T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814259",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3837,7 +5542,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3854,7 +5559,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3871,10 +5576,129 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "cancelled",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "78711b48c1084944",
+   "title": "Wednesday Matinee",
+   "start": "2027-03-24T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754942",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2647d767e54b1732",
+   "title": "Finding Your New Mexico Ancestors: Death & Burial Records: Finding the Final Chapter",
+   "start": "2027-03-27T10:30",
+   "end": null,
+   "venue": "Genealogy Center, Main Library (Downtown)",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/18016293",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7ba834ac313c570b",
+   "title": "History Talks: Father Stanley: Chronicler of New Mexico's Small Towns",
+   "start": "2027-03-27T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694624",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "41a7b6d4601c4462",
+   "title": "Special Collections Anniversary Tour",
+   "start": "2027-03-27T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545589",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "aadec11310bb4eab",
+   "title": "Special Collections Anniversary Tour",
+   "start": "2027-03-27T14:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545774",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "1293d484171b14a5",
+   "title": "Talking Movies",
+   "start": "2027-03-27T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594328",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "c082d66c7e105d9c",
+   "title": "Family Movies",
+   "start": "2027-03-27T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814260",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "b7be4cfc5c110a23",
@@ -3890,7 +5714,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3907,7 +5731,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3924,7 +5748,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3941,7 +5765,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3958,7 +5782,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3975,7 +5799,7 @@
    "source_page": "https://chocolateandcoffeefest.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -3992,7 +5816,92 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "0396e2fb23afd252",
+   "title": "Monthly Matinee - Silkwood",
+   "start": "2027-04-03T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545135",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2616e6ad30e1b06d",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-04-03T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593887",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "dddb084a4ee44426",
+   "title": "Family Movies",
+   "start": "2027-04-03T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814261",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "514d7128e3a00fce",
+   "title": "Open Mic!",
+   "start": "2027-04-03T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17775897",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "e3e464828ef708cd",
+   "title": "Casual Film Criticism",
+   "start": "2027-04-04T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17798304",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4009,7 +5918,24 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "fcc9ec2d07eb5efa",
+   "title": "Family Movies",
+   "start": "2027-04-10T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814262",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4026,7 +5952,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4043,10 +5969,44 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "23dcc448fa77b426",
+   "title": "Machines Gone Wild! - The Matrix",
+   "start": "2027-04-13T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545292",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "46d8e7baee21bf53",
+   "title": "Wednesday Matinee",
+   "start": "2027-04-14T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754943",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "6ba842873cd6744a",
@@ -4062,7 +6022,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "483654303acd5ff0",
+   "title": "Tea and Tunes",
+   "start": "2027-04-16T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17999897",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4079,7 +6056,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4096,7 +6073,24 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a374ee29d5efd32c",
+   "title": "Family Movies",
+   "start": "2027-04-17T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814263",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4113,7 +6107,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4130,7 +6124,24 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9c37a9006dcfeafa",
+   "title": "Reel Rebels - SUPER TROOPERS 3 (R)",
+   "start": "2027-04-21T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796310",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4147,7 +6158,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4164,7 +6175,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4181,7 +6192,92 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3e495768bdcdca38",
+   "title": "Finding Your New Mexico Ancestors: Census Records: Reconstructing the Family Household",
+   "start": "2027-04-24T10:30",
+   "end": null,
+   "venue": "Genealogy Center, Main Library (Downtown)",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/18016624",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "879aa10fb7272db1",
+   "title": "History Talks: USS Albuquerque: 30 years beneath the World's Oceans",
+   "start": "2027-04-24T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694635",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "384b06a844401126",
+   "title": "Special Collections Library Tour",
+   "start": "2027-04-24T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545590",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3638404ec68e52e6",
+   "title": "Talking Movies",
+   "start": "2027-04-24T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594329",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b8e23603f2b95318",
+   "title": "Family Movies",
+   "start": "2027-04-24T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814264",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4198,7 +6294,126 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "300501a32ca98455",
+   "title": "Wednesday Matinee",
+   "start": "2027-04-28T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754944",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "00dfb8391c9c4cf1",
+   "title": "Dia De Los Ninos: Storytime",
+   "start": "2027-04-29T10:30",
+   "end": null,
+   "venue": "Ernie Pyle Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17864424",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "184098ae896952bd",
+   "title": "Star Wars 50th Anniversary Celebration",
+   "start": "2027-05-01T10:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17827518",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ea9e9226ad40b150",
+   "title": "Monthly Matinee - Collecting Rooftops",
+   "start": "2027-05-01T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545136",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "88da7757be1701ae",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-05-01T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593888",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a0152f9ef96b143f",
+   "title": "Family Movies",
+   "start": "2027-05-01T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814265",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "cf63be846fb292c1",
+   "title": "Open Mic!",
+   "start": "2027-05-01T15:00",
+   "end": null,
+   "venue": "Multigenerational Activity Room, International District Library",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17775900",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4215,7 +6430,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4232,7 +6447,24 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "53ac2e9b37f31d48",
+   "title": "Casual Film Criticism",
+   "start": "2027-05-02T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17798326",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4249,7 +6481,41 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "e6303e5ebc88c629",
+   "title": "Droid Pencil Holder Craft.",
+   "start": "2027-05-08T15:00",
+   "end": null,
+   "venue": null,
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/calendar/sanpedro/droid-craft",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "81a101fa56037d5c",
+   "title": "Family Movies",
+   "start": "2027-05-08T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814266",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4266,7 +6532,7 @@
    "source_page": "https://www.nhccnm.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4283,7 +6549,58 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "fdc3a934517809e1",
+   "title": "Machines Gone Wild! - Transcendence",
+   "start": "2027-05-11T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545293",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "4fa0f33a2e8b9556",
+   "title": "Wednesday Matinee",
+   "start": "2027-05-12T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754946",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2dd58d3b1cd9ff63",
+   "title": "Family Movies",
+   "start": "2027-05-15T15:00",
+   "end": null,
+   "venue": "International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814267",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4300,7 +6617,41 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "4d120ffbd444bebb",
+   "title": "Reel Rebels - GOOD FORTUNE (R)",
+   "start": "2027-05-19T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796311",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "042e5991998f56d5",
+   "title": "Tea and Tunes",
+   "start": "2027-05-21T10:30",
+   "end": null,
+   "venue": "Main Library (Downtown)",
+   "type": "concert",
+   "url": "https://libevents.abqlibrary.org/event/17999898",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4317,7 +6668,41 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "bfd3ab5c5ca0a055",
+   "title": "History Talks: Agriculture, Architecture, Artists, Bootleggers, and Businesses along the Mother Road",
+   "start": "2027-05-22T11:00",
+   "end": null,
+   "venue": "East Mountain Meeting Room, East Mountain Library",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17694653",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "5033aabb2f9b31c0",
+   "title": "Special Collections Library Tour",
+   "start": "2027-05-22T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545591",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4334,7 +6719,92 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "97b8f91eb15a6f81",
+   "title": "Family Movies",
+   "start": "2027-05-22T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814268",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "e132a877e783be62",
+   "title": "Wednesday Matinee",
+   "start": "2027-05-26T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17754947",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "156e9b6ff06fada4",
+   "title": "Books to Service: Food Insecurity",
+   "start": "2027-05-27T17:00",
+   "end": null,
+   "venue": "Community Meeting Room, Central & Unser",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17775749",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "202dc472457440a9",
+   "title": "Talking Movies",
+   "start": "2027-05-29T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594330",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "8a1bf750dab17d00",
+   "title": "Family Movies",
+   "start": "2027-05-29T15:00",
+   "end": null,
+   "venue": "Community Meeting Room, International District Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17814269",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4351,7 +6821,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4368,10 +6838,78 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "4b70e974a13a75c9",
+   "title": "Monthly Matinee - Texas Rangers (1936)",
+   "start": "2027-06-05T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545137",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3f65bfc41db31f48",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-06-05T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593889",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "e029f4fac57158ab",
+   "title": "Casual Film Criticism",
+   "start": "2027-06-06T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17798346",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "7ff6763c02f06b1f",
+   "title": "Machines Gone Wild! - Avengers: The Age of Ultron",
+   "start": "2027-06-08T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545294",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "d58ae11fb65feef6",
@@ -4387,7 +6925,245 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "bbdf019665eb6cba",
+   "title": "Reel Rebels - VERITY (R)",
+   "start": "2027-06-16T17:30",
+   "end": null,
+   "venue": "Central & Unser",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17796312",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f52e9be217e7499e",
+   "title": "Special Collections Library Tour",
+   "start": "2027-06-26T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545592",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ce1608db00391784",
+   "title": "Talking Movies",
+   "start": "2027-06-26T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594331",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "9190c226369a7c63",
+   "title": "Monthly Matinee",
+   "start": "2027-07-03T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545138",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b23a5c6b92333b92",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-07-03T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593890",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "296e1384af4d0ae1",
+   "title": "Noir in the Afternoon",
+   "start": "2027-07-13T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545295",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "4c18439496cc404c",
+   "title": "Special Collections Library Tour",
+   "start": "2027-07-24T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545593",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "ee03ee5745e04b54",
+   "title": "Talking Movies",
+   "start": "2027-07-31T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594332",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "b1e054deb70427dd",
+   "title": "Casual Film Criticism",
+   "start": "2027-08-01T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17798382",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a1efc0b83b8a1cd0",
+   "title": "Monthly Matinee",
+   "start": "2027-08-07T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545139",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "15882edb984b6505",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-08-07T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593891",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3098cdfd0edead7b",
+   "title": "Noir in the Afternoon",
+   "start": "2027-08-10T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545296",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "a768fc6ba636ec0e",
+   "title": "Special Collections Library Tour",
+   "start": "2027-08-28T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545594",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "62a3c7069490dd71",
+   "title": "Talking Movies",
+   "start": "2027-08-28T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594333",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4404,7 +7180,58 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "65eee9ed32a63f5f",
+   "title": "Monthly Matinee",
+   "start": "2027-09-04T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545140",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2d5c5593b0ef064e",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-09-04T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593892",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "cc0f9d55c02f8f2d",
+   "title": "Casual Film Criticism",
+   "start": "2027-09-05T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17798424",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4421,10 +7248,61 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
    "also_on": [
     "KiMo Theatre"
    ]
+  },
+  {
+   "id": "eb9ffd7f0f4fd320",
+   "title": "Noir in the Afternoon",
+   "start": "2027-09-14T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545297",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "0018f20b85fb48b1",
+   "title": "Special Collections Library Tour",
+   "start": "2027-09-25T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545595",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "fc0bae9434bdf035",
+   "title": "Talking Movies",
+   "start": "2027-09-25T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594334",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
   },
   {
    "id": "928ad80bd8f76b31",
@@ -4440,7 +7318,75 @@
    "source_page": "https://www.balloonfiesta.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "0831ae7110100a04",
+   "title": "Monthly Matinee",
+   "start": "2027-10-02T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545141",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "f07ddc4bfd4c4ff0",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-10-02T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593893",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "527877ab416bc217",
+   "title": "Casual Film Criticism",
+   "start": "2027-10-03T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Community Room, Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17887067",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "88f72906b4f812f4",
+   "title": "Noir in the Afternoon",
+   "start": "2027-10-12T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545298",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   },
   {
@@ -4457,7 +7403,143 @@
    "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
    "first_seen": "2026-11-28T15:03",
-   "checked": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "c83bd804090061cf",
+   "title": "Special Collections Library Tour",
+   "start": "2027-10-23T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545596",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "080bb5171906af72",
+   "title": "Talking Movies",
+   "start": "2027-10-30T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594335",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "674d403967c8a4b1",
+   "title": "Monthly Matinee",
+   "start": "2027-11-06T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545142",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "907c2a0c596cf347",
+   "title": "Saturday @ the Movies -",
+   "start": "2027-11-06T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17593894",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "3777585e12430549",
+   "title": "Casual Film Criticism",
+   "start": "2027-11-07T14:00",
+   "end": null,
+   "venue": "Taylor Ranch Community Room, Taylor Ranch Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17887091",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "2ce2a7a43a0e8238",
+   "title": "Noir in the Afternoon",
+   "start": "2027-11-09T15:00",
+   "end": null,
+   "venue": "Botts Hall, Special Collections",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17545299",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "27c24cc2283a1e0a",
+   "title": "Special Collections Library Tour",
+   "start": "2027-11-27T11:00",
+   "end": null,
+   "venue": "Special Collections",
+   "type": "talk",
+   "url": "https://libevents.abqlibrary.org/event/17545597",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
+   "also_on": null
+  },
+  {
+   "id": "32332694c0f2bf30",
+   "title": "Talking Movies",
+   "start": "2027-11-27T15:00",
+   "end": null,
+   "venue": "Lomas Tramway Meeting Room, Lomas Tramway Library",
+   "type": "other",
+   "url": "https://libevents.abqlibrary.org/event/17594336",
+   "info": null,
+   "price": null,
+   "source": "Albuquerque Public Library",
+   "source_page": "https://libevents.abqlibrary.org/calendar",
+   "status": "new",
+   "first_seen": "2026-11-28T15:24",
+   "checked": "2026-11-28T15:24",
    "also_on": null
   }
  ]
