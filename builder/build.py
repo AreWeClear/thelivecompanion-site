@@ -527,7 +527,7 @@ def build(city):
             e["first_seen"] = old["first_seen"] if old else now
             e["status"] = "new" if not old else ("changed" if old.get("fp") != fingerprint(e) else
                                                  ("new" if old["status"] == "new" and old["first_seen"] > (dt.datetime.now() - dt.timedelta(days=7)).isoformat() else "listed"))
-            if re.match(r"\s*(cancel+ed|postponed)\b", e["title"], re.I):
+            if re.search(r"^\s*(cancel+ed|postponed)\b|\((cancel+ed|postponed)\)|\b(cancel+ed|postponed)\s*[:!-]", e["title"], re.I):
                 e["status"] = "cancelled"
             e["fp"] = fingerprint(e)
             events[key] = e
