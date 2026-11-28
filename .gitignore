@@ -1,1 +1,3 @@
 .DS_Store
+builder/out/
+__pycache__/

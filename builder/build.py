@@ -1,0 +1,437 @@
+"""Live Companion list builder (first version, 2026-11-27).
+
+Reads public venue and city calendars for one city, merges them, compares with the
+last run (new / changed / no longer listed) and writes one file per city.
+The phone downloads that file; it never contacts these sources itself.
+
+Run:  python3 -I build.py albuquerque
+Out:  out/<city>.json   (published file)   state/<city>.json (memory between runs)
+Only stdlib. Polite: one request at a time, identifies itself, no logins, no hidden APIs.
+"""
+import sys, json, re, html, time, datetime as dt, urllib.request, urllib.parse, pathlib, hashlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+UA = {"User-Agent": "LiveCompanion-listbuilder/0.1 (+https://thingswesee.com)"}
+TODAY = dt.date.today()
+MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july", "august",
+     "september", "october", "november", "december"], 1)}
+
+
+def get(url):
+    time.sleep(0.7)  # one at a time, gently
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def clean(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+# ---------- readers (one per kind of calendar) ----------
+
+def read_ics(src):
+    text = get(src["url"]).replace("\r\n ", "").replace("\n ", "")
+    out = []
+    for blk in text.split("BEGIN:VEVENT")[1:]:
+        f = {}
+        for line in blk.splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                f.setdefault(k.split(";")[0], v.strip())
+        start = f.get("DTSTART", "")
+        m = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?", start)
+        if not m:
+            continue
+        y, mo, d, hh, mi = m.groups()
+        out.append(dict(uid=f.get("UID"), title=clean(f.get("SUMMARY", "").replace("\\,", ",")),
+                        start=f"{y}-{mo}-{d}" + (f"T{hh}:{mi}" if hh else ""),
+                        url=f.get("URL"), venue=clean(f.get("LOCATION", "").replace("\\,", ",")) or src.get("venue")))
+    return out
+
+
+def read_tribe(src):
+    """WordPress 'The Events Calendar' public REST endpoint."""
+    url = src["url"].rstrip("/") + "/wp-json/tribe/events/v1/events?per_page=50&start_date=" + TODAY.isoformat()
+    out = []
+    while url:
+        d = json.loads(get(url))
+        for e in d.get("events", []):
+            v = e.get("venue") or {}
+            out.append(dict(uid=str(e["id"]), title=clean(e["title"]),
+                            start=e["start_date"][:16].replace(" ", "T"), end=e["end_date"][:16].replace(" ", "T"),
+                            url=e.get("website") or e.get("url"), info=e.get("url"),
+                            venue=clean(v.get("venue")) if isinstance(v, dict) else src.get("venue"),
+                            cats=[c["name"] for c in e.get("categories", [])], price=clean(e.get("cost"))))
+        url = d.get("next_rest_url")
+    return out
+
+
+def jsonld_events(page):
+    found = []
+    for blk in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', page, re.S):
+        try:
+            data = json.loads(blk.strip())
+        except Exception:
+            continue
+        stack = [data]
+        while stack:
+            x = stack.pop()
+            if isinstance(x, dict):
+                t = x.get("@type")
+                t = t if isinstance(t, list) else [t]
+                if any(isinstance(i, str) and i.endswith("Event") for i in t):
+                    found.append(x)
+                stack.extend(v for v in x.values() if isinstance(v, (list, dict)))
+            elif isinstance(x, list):
+                stack.extend(x)
+    return found
+
+
+def read_jsonld(src):
+    out = []
+    for e in jsonld_events(get(src["url"])):
+        loc = e.get("location") or {}
+        loc = loc[0] if isinstance(loc, list) and loc else loc
+        offers = e.get("offers") or {}
+        offers = offers[0] if isinstance(offers, list) and offers else offers
+        out.append(dict(uid=e.get("url") or e.get("name"), title=clean(e.get("name")),
+                        start=str(e.get("startDate", ""))[:16], end=str(e.get("endDate", ""))[:16],
+                        url=(offers.get("url") if isinstance(offers, dict) else None) or e.get("url"), info=e.get("url"),
+                        venue=clean(loc.get("name")) if isinstance(loc, dict) else None))
+    return out
+
+
+def read_popejoy(src):
+    """Popejoy (Carbonhouse site): the events page sometimes arrives without its list,
+    so also read the season pages, retry once, and merge."""
+    blocks = []
+    for u in [src["url"]] + src.get("also", []):
+        for attempt in (1, 2):
+            got = re.split(r'<div class="eventItem ', get(u))[1:]
+            if got:
+                blocks += got
+                break
+            time.sleep(3)
+    out, seen = [], set()
+    for b in blocks:
+        title = re.search(r'<h3 class="title[^"]*">\s*<a href="([^"]+)"[^>]*>(.*?)</a>', b, re.S)
+        date = re.search(r'class="date[^"]*" aria-label="([^"]+)"', b)
+        tix = re.search(r'href="([^"]+)"[^>]*class="tickets', b)
+        if not (title and date):
+            continue
+        if title.group(1) + date.group(1) in seen:
+            continue
+        seen.add(title.group(1) + date.group(1))
+        out.append(dict(uid=title.group(1), title=clean(title.group(2)), start=parse_date(date.group(1)),
+                        date_text=date.group(1), url=html.unescape(tix.group(1)) if tix else title.group(1),
+                        info=title.group(1), venue=src.get("venue")))
+    return out
+
+
+def read_hyenas(src):
+    """Hyena's city page (Webflow): each show = name, 'Month D, YYYY', 'h:mm pm', city, Tixr link.
+    Read backwards from each ticket link to the show's name and date."""
+    page = get(src["url"])
+    out, seen = [], set()
+    for m in re.finditer(r'href="(https://(?:www\.)?tixr\.com/e/\d+)"', page):
+        link = m.group(1)
+        back = page[max(0, m.start() - 3000):m.start()]
+        cut = back.rfind("tixr.com/e/")  # don't reach into the previous show
+        back = back[cut + 1:] if cut >= 0 else back
+        text = clean(back.replace("</", " </"))
+        name = re.findall(r'<h[1-4][^>]*>(.*?)</h[1-4]>|class="showcard__name[^"]*">(.*?)</', back, re.S)
+        date = re.findall(r"([A-Z][a-z]{2,8}\.? \d{1,2}, \d{4})", text)
+        tm = re.findall(r"(\d{1,2}):(\d{2})\s*([ap])m", text, re.I)
+        city = src.get("city_word", "Albuquerque")
+        if not (name and date) or city.lower() not in text.lower()[-400:]:
+            continue
+        title = clean(next(a or b for a, b in reversed(name) if (a or b).strip()))
+        day = parse_date(date[-1])
+        if tm and day:
+            h, mi, ap = tm[-1]
+            day += f"T{(int(h) % 12) + (12 if ap.lower() == 'p' else 0):02d}:{mi}"
+        if (link, day) in seen:
+            continue
+        seen.add((link, day))
+        out.append(dict(uid=link.rsplit("/", 1)[1] + ":" + (day or ""), title=title, start=day,
+                        url=link, venue=src.get("venue")))
+    return out
+
+
+def parse_date(text):
+    """'December 11 2026', 'Nov 28, 2026', 'November 27 to November 29 2026' -> first date."""
+    m = re.search(r"([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:,?\s+(\d{4}))?", text or "")
+    if not m:
+        return None
+    mon = next((n for k, n in MONTHS.items() if k.startswith(m.group(1).lower()[:3])), None)
+    if not mon:
+        return None
+    year = int(m.group(3) or re.search(r"\d{4}", text).group(0) if re.search(r"\d{4}", text) else TODAY.year)
+    d = dt.date(year, mon, int(m.group(2)))
+    if not m.group(3) and not re.search(r"\d{4}", text) and d < TODAY - dt.timedelta(days=60):
+        d = d.replace(year=year + 1)
+    return d.isoformat()
+
+
+def parse_time(text):
+    """'8 PM', '7pm', '8:00PM', '02:00 PM' -> 'HH:MM' (first one found)."""
+    m = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b", text or "", re.I)
+    if not m:
+        return None
+    h = int(m.group(1)) % 12 + (12 if m.group(3).lower() == "p" else 0)
+    return f"{h:02d}:{m.group(2) or '00'}"
+
+
+def parse_run(text):
+    """'August 28-30, September 4-6, 10-13, 2026' -> (first day, last day)."""
+    start = parse_date(text)
+    months = list(re.finditer(r"\b(" + "|".join(k[:3] for k in MONTHS) + r")[a-z]*\.?\s+\d", text or "", re.I))
+    if not (start and months):
+        return start, None
+    last = months[-1]
+    nums = [int(n) for n in re.findall(r"\b(\d{1,2})\b", text[last.start():])]
+    yr = re.search(r"\d{4}", text)
+    end = parse_date(last.group(1) + " " + str(nums[-1]) + (" " + yr.group(0) if yr else ""))
+    return start, end if end and end >= start else None
+
+
+def read_cards(src):
+    """Generic page reader. The city file gives regexes:
+    split = where each event block starts; title/date/time/link/ticket = regex with one group,
+    searched inside the block. Optional run=true for 'Performances: Aug 28-30, Sep 4-6, 2026'."""
+    page = get(src["url"])
+    out = []
+    for b in re.split(src["split"], page)[1:]:
+        def find(key):
+            pat = src.get(key)
+            m = re.search(pat, b, re.S | re.I) if pat else None
+            return html.unescape(m.group(1)).strip() if m else None
+        title, date_text = clean(find("title")), clean(find("date"))
+        if not (title and date_text):
+            continue
+        if src.get("run"):
+            start, end = parse_run(date_text)
+        else:
+            start, end = parse_date(date_text), None
+        if not start:
+            continue
+        tm = parse_time(clean(find("time")) if src.get("time") else date_text)
+        if tm and not src.get("run"):
+            start += "T" + tm
+        link, ticket = find("link"), find("ticket")
+        out.append(dict(uid=(link or "") + "|" + title + "|" + start[:10], title=title, start=start, end=end,
+                        date_text=date_text, url=ticket or link or src.get("ticket_url") or src["url"],
+                        info=link, venue=clean(find("venue_re")) or src.get("venue"), hint=clean(b[:1500])[:600]))
+    return out
+
+
+def read_microdata(src):
+    """Pages marked up with itemprop summary / startDate / endDate / url (City of Albuquerque)."""
+    page = get(src["url"])
+    out = []
+    for b in re.split(r'itemtype="https?://(?:data-vocabulary|schema)\.org/Event"', page)[1:]:
+        g = lambda p: (re.search(r'itemprop="%s"[^>]*>(.*?)<' % p, b, re.S) or [None, None])[1]
+        title, start = clean(g("summary") or g("name")), (g("startDate") or "").strip()
+        if not (title and start):
+            continue
+        url = clean(g("url"))
+        loc = re.search(r'class="location">(.*?)<', b)
+        out.append(dict(uid=url or title + start, title=title, start=start[:16], end=(g("endDate") or "").strip()[:16],
+                        url=url, info=url, venue=clean(loc.group(1)) if loc else src.get("venue")))
+    return out
+
+
+def read_mec_rss(src):
+    """WordPress Modern Events Calendar RSS feed (has mec:startDate)."""
+    feed = get(src["url"])
+    out = []
+    for item in feed.split("<item>")[1:]:
+        g = lambda tag: (re.search(r"<%s>(.*?)</%s>" % (tag, tag), item, re.S) or [None, None])[1]
+        title, day = clean(g("title")), (g("mec:startDate") or "").strip()
+        if not (title and day):
+            continue
+        tm = parse_time(g("mec:startHour") or "") or parse_time(title)
+        out.append(dict(uid=g("guid") or g("link"), title=re.sub(r"\s*[–-]\s*\d{1,2}(:\d{2})?\s*[AP]M$", "", title, flags=re.I),
+                        start=day + (f"T{tm}" if tm else ""), end=(g("mec:endDate") or "").strip() or None,
+                        url=clean(g("link")), info=clean(g("link")), venue=src.get("venue"), hint=clean(g("description"))[:600]))
+    return out
+
+
+def read_hmt_links(src):
+    """Any page that links to HoldMyTicket: read each linked event's public calendar file."""
+    page = get(src["url"])
+    ids = list(dict.fromkeys(re.findall(r"holdmyticket\.com/(?:tickets|event)/(\d+)", page)))[:40]
+    out = []
+    for i in ids:
+        for e in read_ics(dict(url=f"https://holdmyticket.com/ics_single/{i}", venue=src.get("venue"))):
+            e["uid"] = e.get("uid") or i
+            out.append(e)
+    return out
+
+
+def read_announce(src):
+    """One big annual event announced in a sentence on its own site,
+    e.g. 'Balloon Fiesta is October 2-10, 2027'. The city file gives the title and a date regex."""
+    text = clean(re.sub(r"<(script|style)[^>]*>.*?</\1>", "", get(src["url"]), flags=re.S))
+    m = re.search(src["date"], text, re.I)
+    if not m:
+        raise ValueError("announcement sentence not found; check the page")
+    start, end = parse_run(m.group(1))
+    return [dict(uid=src["title"] + (start or "")[:4], title=src["title"], start=start, end=end,
+                 date_text=m.group(1), url=src.get("ticket_url") or src["url"], info=src["url"], venue=src.get("venue"))]
+
+
+READERS = dict(ics=read_ics, tribe=read_tribe, jsonld=read_jsonld, popejoy=read_popejoy, hyenas=read_hyenas,
+               cards=read_cards, microdata=read_microdata, mec_rss=read_mec_rss, hmt_links=read_hmt_links,
+               announce=read_announce)
+
+# ---------- types ----------
+
+TYPE_WORDS = [
+    ("film_live", r"\bin concert\b|live to (?:film|picture)|film (?:with|and) (?:live )?(?:orchestra|score)|silent film"),
+    ("sports", r"football|basketball|baseball|soccer|hockey|lobos?\b|isotopes|nm united|wrestling|\bvs\.?\s"),
+    ("comedy", r"comed|comic|stand-?up|funny|laugh|improv"),
+    ("festival", r"festival|fest\b|fiesta|fair\b|market|crawl|christkindl"),
+    ("family", r"\bfamily\b|\bfor kids\b|children|fraggle|puppet|disney"),
+    ("theater", r"theat(?:er|re)|musical\b|\bplay\b|ballet|opera|christmas carol|broadway|nutcracker"),
+    ("talk", r"lecture|talk\b|speaker|reading|dialogue|in conversation|live!$"),
+    ("concert", r"concert|symphon|philharmonic|orchestra|band\\b|music|jazz|piano|quartet"),
+]
+
+
+def guess_type(e, default, people):
+    title = " ".join([e.get("title", ""), " ".join(e.get("cats", []))]).lower()
+    texts = (title,) if default in ("theater", "festival") else (title, (e.get("hint") or "").lower())
+    for text in texts:
+        for t, pat in TYPE_WORDS:
+            if re.search(pat, text):
+                return t
+    if default in ("concert", "comedy", "other"):
+        kind = performer_kind(e.get("title", ""), people)
+        if kind:
+            return kind
+    return default
+
+
+COMEDIAN = {"Q245068", "Q18545066", "Q11338576"}          # comedian, stand-up comedian, humorist
+MUSIC = {"Q639669", "Q177220", "Q36834", "Q488205", "Q753110", "Q855091", "Q130857", "Q2252262",  # musician, singer, composer, singer-songwriter, songwriter, guitarist, DJ, rapper
+         "Q215380", "Q5741069", "Q2088357", "Q9212979"}    # musical group, rock band, musical ensemble, musical duo
+
+
+def performer_kind(title, people):
+    """Look up the performer's name on Wikidata (free, no key) to tell comedians from musicians.
+    Results are remembered in state/people.json so each name is asked once."""
+    name = re.split(r"\s?[–—-]\s|:|\s+live\b|\s+w/?\s|\s+with\s|\s+feat|\s\|", title, flags=re.I)[0].strip()
+    if not name or len(name) > 40 or name.isupper() and len(name.split()) > 3:
+        return None
+    if name in people:
+        return people[name]
+    kind = None
+    try:
+        q = urllib.parse.quote(name)
+        found = json.loads(get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language=en&type=item&limit=7&format=json"))
+        same = [x for x in found.get("search", []) if x.get("label", "").lower() == name.lower()]
+        descs = " | ".join(x.get("description", "") for x in same).lower()
+        ids = [x["id"] for x in same][:4]
+        if re.search(r"comedian|comic\b|humorist", descs):
+            kind = "comedy"
+        elif re.search(r"musician|singer|band\b|rapper|\bdj\b|musical group|music group|duo|guitarist|composer", descs):
+            kind = "concert"
+        elif ids:
+            ents = json.loads(get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(ids)}&props=claims&format=json"))["entities"]
+            for ent in ents.values():
+                vals = {c["mainsnak"].get("datavalue", {}).get("value", {}).get("id")
+                        for p in ("P106", "P31") for c in ent.get("claims", {}).get(p, [])}
+                if vals & COMEDIAN:
+                    kind = "comedy"; break
+                if vals & MUSIC:
+                    kind = "concert"; break
+    except Exception:
+        return None
+    people[name] = kind
+    return kind
+
+
+# ---------- build ----------
+
+def fingerprint(e):
+    return hashlib.sha1(f"{e.get('title')}|{e.get('start')}|{e.get('venue')}".encode()).hexdigest()[:12]
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+
+
+def build(city):
+    cfg = json.loads((HERE / "cities" / f"{city}.json").read_text())
+    state_path = HERE / "state" / f"{city}.json"
+    prev = json.loads(state_path.read_text()) if state_path.exists() else {}
+    now = dt.datetime.now().isoformat(timespec="minutes")
+    people_path = HERE / "state" / "people.json"
+    people = json.loads(people_path.read_text()) if people_path.exists() else {}
+    events, report = {}, []
+    for src in cfg["sources"]:
+        if not src.get("on", True):
+            continue
+        try:
+            got = READERS[src["kind"]](src)
+            report.append(dict(source=src["name"], ok=True, found=len(got)))
+        except Exception as ex:
+            report.append(dict(source=src["name"], ok=False, error=str(ex)[:120]))
+            # keep this source's events from last time, so one bad run doesn't "cancel" them
+            for k, e in prev.items():
+                if e["source"] == src["name"] and e["status"] != "gone":
+                    events[k] = e
+            continue
+        for e in got:
+            if not e.get("start") or e["start"][:10] < TODAY.isoformat() and (e.get("end") or e["start"])[:10] < TODAY.isoformat():
+                continue
+            key = f"{src['name']}:{e['uid']}"
+            e.update(id=hashlib.sha1(key.encode()).hexdigest()[:16], source=src["name"],
+                     source_page=src.get("page") or src["url"], type=guess_type(e, src.get("type", "other"), people),
+                     venue=e.get("venue") or src.get("venue"), checked=now)
+            old = prev.get(key)
+            e["first_seen"] = old["first_seen"] if old else now
+            e["status"] = "new" if not old else ("changed" if old.get("fp") != fingerprint(e) else
+                                                 ("new" if old["status"] == "new" and old["first_seen"] > (dt.datetime.now() - dt.timedelta(days=7)).isoformat() else "listed"))
+            if re.match(r"\s*(cancel+ed|postponed)\b", e["title"], re.I):
+                e["status"] = "cancelled"
+            e["fp"] = fingerprint(e)
+            events[key] = e
+    for k, e in prev.items():  # gone = was listed, now missing, still in the future
+        if k not in events and e["start"][:10] >= TODAY.isoformat() and any(r["ok"] and r["source"] == e["source"] for r in report):
+            e["status"] = "gone"
+            events[k] = e
+    # merge duplicates across sources (same day + similar title): keep the first, remember the other source
+    seen = {}
+    for k, e in sorted(events.items(), key=lambda kv: kv[1]["source"]):
+        dkey = (e["start"][:10], norm(e["title"])[:18])
+        if dkey in seen and seen[dkey]["source"] == e["source"] and seen[dkey]["start"] != e["start"]:
+            dkey = dkey + (e["start"],)  # same act, two shows the same night: keep both
+        if dkey in seen and e["status"] != "gone":
+            if e["source"] != seen[dkey]["source"] and e["source"] not in seen[dkey].get("also_on", []):
+                seen[dkey].setdefault("also_on", []).append(e["source"])
+            e["dupe_of"] = seen[dkey]["id"]
+        else:
+            seen[dkey] = e
+    state_path.parent.mkdir(exist_ok=True)
+    state_path.write_text(json.dumps(events, indent=1))
+    people_path.write_text(json.dumps(people, indent=1, sort_keys=True))
+    public = sorted((dict((f, e.get(f)) for f in ("id", "title", "start", "end", "venue", "type", "url", "info",
+                                                   "price", "source", "source_page", "status", "first_seen", "checked", "also_on"))
+                     for e in events.values() if not e.get("dupe_of")), key=lambda e: e["start"])
+    out = HERE / "out"
+    out.mkdir(exist_ok=True)
+    (out / f"{city}.json").write_text(json.dumps(dict(city=cfg["city"], built=now, sources=report, events=public), indent=1))
+    return report, public
+
+
+if __name__ == "__main__":
+    city = sys.argv[1] if len(sys.argv) > 1 else "albuquerque"
+    report, events = build(city)
+    for r in report:
+        print(f"  {'ok ' if r['ok'] else 'ERR'} {r['source']:32} {r.get('found', r.get('error'))}")
+    from collections import Counter
+    print(f"{len(events)} events; by type {dict(Counter(e['type'] for e in events))}; by status {dict(Counter(e['status'] for e in events))}")

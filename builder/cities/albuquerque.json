@@ -1,0 +1,163 @@
+{
+ "city": "Albuquerque, NM",
+ "sources": [
+  {
+   "name": "New Mexico Philharmonic",
+   "kind": "tribe",
+   "url": "https://nmphil.org",
+   "page": "https://nmphil.org/events/",
+   "type": "concert"
+  },
+  {
+   "name": "National Hispanic Cultural Center",
+   "kind": "tribe",
+   "url": "https://www.nhccnm.org",
+   "page": "https://www.nhccnm.org/events/",
+   "type": "other"
+  },
+  {
+   "name": "Popejoy Presents",
+   "kind": "popejoy",
+   "url": "https://www.popejoypresents.com/events",
+   "venue": "Popejoy Hall",
+   "type": "theater",
+   "also": [
+    "https://www.popejoypresents.com/events/season-tickets/2026-2027-ovation-series",
+    "https://www.popejoypresents.com/events/season-tickets/2026-2027-broadway-in-new-mexico-series"
+   ]
+  },
+  {
+   "name": "KiMo Theatre",
+   "kind": "microdata",
+   "url": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "venue": "KiMo Theatre",
+   "type": "concert"
+  },
+  {
+   "name": "KiMo Theatre (HoldMyTicket)",
+   "kind": "ics",
+   "url": "https://holdmyticket.com/ics/538",
+   "page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "venue": "KiMo Theatre",
+   "type": "concert"
+  },
+  {
+   "name": "Kiva Auditorium / Convention Center",
+   "kind": "mec_rss",
+   "url": "https://albuquerquecc.com/events/feed/",
+   "page": "https://albuquerquecc.com/events/",
+   "venue": "Albuquerque Convention Center",
+   "type": "concert"
+  },
+  {
+   "name": "Hyena's Comedy Nightclub",
+   "kind": "hyenas",
+   "url": "https://www.hyenascomedynightclub.com/albuquerque",
+   "venue": "Hyena's Comedy Nightclub, Winrock",
+   "type": "comedy"
+  },
+  {
+   "name": "Revel Entertainment Center",
+   "kind": "cards",
+   "url": "https://revelabq.com/events/",
+   "venue": "Revel",
+   "type": "concert",
+   "split": "rhpSingleEvent",
+   "title": "<a class=\"url\"[^>]*title=\"([^\"]+)\"",
+   "date": "singleEventDate[^>]*>([^<]+)<",
+   "time": "(?:Show|Doors)[^<]{0,20}?(\\d{1,2}(?::\\d{2})?\\s*[ap]m)",
+   "link": "<a class=\"url\" href=\"([^\"]+)\"",
+   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\""
+  },
+  {
+   "name": "Isleta Resort & Casino",
+   "kind": "cards",
+   "url": "https://www.isleta.com/entertainment/",
+   "venue": "Isleta Resort & Casino",
+   "type": "concert",
+   "split": "class=\"entertainment-section-individual\"",
+   "title": "<h3>(.*?)</h3>",
+   "date": "</h3>\\s*<p>(.*?)</p>",
+   "ticket": "class=\"ticket-buy\"[^>]*href=\"([^\"]+)\""
+  },
+  {
+   "name": "Route 66 Casino",
+   "kind": "cards",
+   "url": "https://www.rt66casino.com/entertainment-special/",
+   "venue": "Route 66 Casino Hotel",
+   "type": "concert",
+   "split": "class=\"et_pb_blurb_container\"",
+   "title": "<h4[^>]*>\\s*<a[^>]*>(.*?)</a>",
+   "date": "Date:\\s*([^<]+)",
+   "time": "Time:\\s*([^<]+)",
+   "ticket": "<h4[^>]*>\\s*<a href=\"([^\"]+)\""
+  },
+  {
+   "name": "Sandia Resort & Casino: concerts",
+   "kind": "cards",
+   "url": "https://www.sandiacasino.com/entertainment/upcoming-concerts/",
+   "venue": "Sandia Resort & Casino",
+   "type": "concert",
+   "split": "class=\"caption\"",
+   "title": "<h3>(.*?)</h3>",
+   "date": "featured-date[^>]*>(.*?)</strong>",
+   "venue_re": "class=\"venue\">(.*?)<",
+   "link": "href=\"(https://www\\.sandiacasino\\.com/event/[^\"]+)\"",
+   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\""
+  },
+  {
+   "name": "Sandia Resort & Casino: shows",
+   "kind": "cards",
+   "url": "https://www.sandiacasino.com/entertainment/upcoming-shows/",
+   "venue": "Sandia Resort & Casino",
+   "type": "other",
+   "split": "class=\"caption\"",
+   "title": "<h3>(.*?)</h3>",
+   "date": "featured-date[^>]*>(.*?)</strong>",
+   "venue_re": "class=\"venue\">(.*?)<",
+   "link": "href=\"(https://www\\.sandiacasino\\.com/event/[^\"]+)\"",
+   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\""
+  },
+  {
+   "name": "Albuquerque Little Theatre",
+   "kind": "cards",
+   "url": "https://albuquerquelittletheatre.org/2026-2/",
+   "venue": "Albuquerque Little Theatre",
+   "type": "theater",
+   "run": true,
+   "split": "class=\"et_pb_toggle_title\"",
+   "title": "^>(.*?)</h5>",
+   "date": "Performances:\\s*(.*?)</",
+   "ticket_url": "https://ci.ovationtix.com/36941"
+  },
+  {
+   "name": "Southwest Chocolate & Coffee Fest",
+   "kind": "hmt_links",
+   "url": "https://chocolateandcoffeefest.com/",
+   "venue": "Expo New Mexico",
+   "type": "festival"
+  },
+  {
+   "name": "Sunshine Theater",
+   "kind": "hmt_links",
+   "url": "https://www.sunshinetheaterlive.com/",
+   "venue": "Sunshine Theater",
+   "type": "concert"
+  },
+  {
+   "name": "Albuquerque International Balloon Fiesta",
+   "kind": "announce",
+   "url": "https://www.balloonfiesta.com/",
+   "title": "Albuquerque International Balloon Fiesta",
+   "date": "Balloon Fiesta[^.]{0,20}? is ((?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}\\s*[-–]\\s*\\d{1,2},? \\d{4})",
+   "venue": "Balloon Fiesta Park",
+   "type": "festival"
+  },
+  {
+   "name": "Visit Albuquerque",
+   "kind": "jsonld",
+   "url": "https://www.visitalbuquerque.org/abq365/events/",
+   "type": "festival"
+  }
+ ]
+}
