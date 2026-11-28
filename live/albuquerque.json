@@ -1,6 +1,6 @@
 {
  "city": "Albuquerque, NM",
- "built": "2026-11-28T12:14",
+ "built": "2026-11-28T15:03",
  "sources": [
   {
    "source": "New Mexico Philharmonic",
@@ -9,8 +9,8 @@
   },
   {
    "source": "National Hispanic Cultural Center",
-   "ok": true,
-   "found": 23
+   "ok": false,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   {
    "source": "Popejoy Presents",
@@ -86,6 +86,16 @@
    "source": "Visit Albuquerque",
    "ok": true,
    "found": 6
+  },
+  {
+   "source": "City of Albuquerque",
+   "ok": true,
+   "found": 62
+  },
+  {
+   "source": "Explora",
+   "ok": true,
+   "found": 6
   }
  ],
  "events": [
@@ -103,7 +113,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -120,7 +130,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -137,7 +147,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -154,7 +164,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -171,7 +181,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -188,7 +198,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -205,7 +215,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -222,7 +232,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -239,7 +249,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -254,9 +264,9 @@
    "price": null,
    "source": "Popejoy Presents",
    "source_page": "https://www.popejoypresents.com/events",
-   "status": "changed",
+   "status": "listed",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -273,7 +283,58 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "d85f46ec7b5f22ce",
+   "title": "Free Sunday Mornings at Albuquerque Museum",
+   "start": "2026-11-29T09:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/events-tours/free-sunday-mornings-at-albuquerque-museum",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "7e17badd2063f0b2",
+   "title": "Space Men (Film)",
+   "start": "2026-11-29T13:00",
+   "end": null,
+   "venue": "Balloon Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/balloonmuseum/events/copy_of_the-balloonists-film",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "737e09559717802f",
+   "title": "Gallery Tours",
+   "start": "2026-11-29T14:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/events-tours/gallery-tours",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -290,7 +351,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "b9a02ade23e10522",
+   "title": "Igbo Literacy Project",
+   "start": "2026-11-30T10:00",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/seniors/events/igbo-literacy-project-3",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -328,6 +406,159 @@
    "also_on": null
   },
   {
+   "id": "28eed6f5dcab3f4b",
+   "title": "Digital Photography Workshop",
+   "start": "2026-12-01T16:00",
+   "end": "2026-12-01",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/digital-photography-workshop/",
+   "info": "https://www.explora.us/events/digital-photography-workshop/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "bb4dd2b5dc3cdc62",
+   "title": "Free First Wednesday",
+   "start": "2026-12-02T09:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/events-tours/free-first-wednesday",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "3dbe804dc40488ba",
+   "title": "Yang-Style Tai Chi with Instructor Yixin",
+   "start": "2026-12-02T09:00",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/seniors/events/tai-chi-1",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "d6cecfabfb510f00",
+   "title": "Annual Senior Affairs Holiday Party at Los Volcanes",
+   "start": "2026-12-02T09:30",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/seniors/events/annual-senior-affairs-holiday-party",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "55e7fe26caf1b410",
+   "title": "Stories and Music in the Sky - Creating Useable Art - Making Photo Frames",
+   "start": "2026-12-02T09:30",
+   "end": null,
+   "venue": "Balloon Museum",
+   "type": "concert",
+   "url": "https://www.cabq.gov/artsculture/balloonmuseum/events/stories-music-in-the-sky-oct-8-2025",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "95c086fcdaa5ddee",
+   "title": "Conversations with Collections",
+   "start": "2026-12-02T10:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "comedy",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/conversations-with-collections-1",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "959f73dff4d4bc71",
+   "title": "Stories and Music in the Sky - Creating Useable Art - Making Photo Frames",
+   "start": "2026-12-02T11:00",
+   "end": null,
+   "venue": "Balloon Museum",
+   "type": "concert",
+   "url": "https://www.cabq.gov/artsculture/balloonmuseum/events/stories-music-in-the-sky-oct-15-2025",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "ec40ac0166f8737d",
+   "title": "Needle Felting",
+   "start": "2026-12-02T17:00",
+   "end": "2026-12-02",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/needle-felting-3/",
+   "info": "https://www.explora.us/events/needle-felting-3/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "58a16e4808bd38c5",
+   "title": "Holiday Crafts & Origami Folding",
+   "start": "2026-12-02T17:30",
+   "end": null,
+   "venue": "ABQ BioPark",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/biopark/events/holiday-crafts",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "0614b58ba72d5d37",
    "title": "Born of Osiris * Miss May I * Convictions * Downswing",
    "start": "2026-12-02T19:30",
@@ -341,7 +572,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -375,7 +606,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "b6ab884135aad78b",
+   "title": "The Bosque Chapter Fly Fishing Film Festival",
+   "start": "2026-12-03T19:00",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "festival",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/the-bosque-chapter-fly-fishing-film-festival",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -392,7 +640,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -409,7 +657,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -430,6 +678,23 @@
    "also_on": null
   },
   {
+   "id": "d2c34b46b0861f4b",
+   "title": "Holiday Stroll",
+   "start": "2026-12-04T17:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/holiday-stroll",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "d453496b1e095815",
    "title": "Albuquerque The Magazine \u201cBEST OF THE CITY\u201d Party",
    "start": "2026-12-04T18:00",
@@ -443,7 +708,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -460,7 +725,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "246f31d072556fc5",
+   "title": "Bonnie \u201cPrince\u201d Billy",
+   "start": "2026-12-04T19:30",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/bonnie-prince-billy",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -477,7 +759,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -494,7 +776,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -511,7 +793,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -528,7 +810,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -549,6 +831,74 @@
    "also_on": null
   },
   {
+   "id": "84403eb745255158",
+   "title": "Bosque Wild Guided Hike",
+   "start": "2026-12-05T08:30",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/bosque-wild-guided-hike",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "9e6bf551e84f395f",
+   "title": "Family Art Workshops",
+   "start": "2026-12-05T13:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "family",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/family-art-workshops",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "71850b9077a10af1",
+   "title": "Crafternoon",
+   "start": "2026-12-05T13:00",
+   "end": "2026-12-05",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/crafternoon-28/",
+   "info": "https://www.explora.us/events/crafternoon-28/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "a996db51ccd2af38",
+   "title": "Science Saturday",
+   "start": "2026-12-05T15:00",
+   "end": "2026-12-05",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/science-saturday-4/",
+   "info": "https://www.explora.us/events/science-saturday-4/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "29f0203670b7a525",
    "title": "DSP II Fight Night",
    "start": "2026-12-05T17:00",
@@ -562,7 +912,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "12935170476d1784",
+   "title": "Noche de Luces",
+   "start": "2026-12-05T17:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/noche-de-luces",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -579,7 +946,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -596,7 +963,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -613,7 +980,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -630,7 +997,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -647,7 +1014,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -664,7 +1031,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -736,20 +1103,56 @@
    "also_on": null
   },
   {
-   "id": "0de2a2c128cb61f4",
+   "id": "375fd579aeccb17d",
+   "title": "\"A Dickens' Christmas Carol\"",
+   "start": "2026-12-06T13:00",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "theater",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/a-dickens-christmas-carol",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "96166356ad052a68",
    "title": "Albuquerque Concert Band Annual Holiday Concert",
    "start": "2026-12-06T15:00",
-   "end": "2026-12-06T16:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "concert",
    "url": "https://www.cabq.gov/artsculture/kimo/events/albuquerque-concert-band-annual-holiday-concert",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/albuquerque-concert-band-annual-holiday-concert",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
+  },
+  {
+   "id": "d83f8c75c4c07211",
+   "title": "\u201cA Dickens\u2019 Christmas Carol\u201d",
+   "start": "2026-12-06T16:00",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "theater",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/a-dickens-christmas-carol-1",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -766,7 +1169,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -783,7 +1186,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -800,7 +1203,41 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "0ac74dbcf4b51522",
+   "title": "Bleach Painting",
+   "start": "2026-12-07T16:00",
+   "end": "2026-12-07",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/bleach-painting/",
+   "info": "https://www.explora.us/events/bleach-painting/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "6c95416aade82d17",
+   "title": "Digital Photography Workshop",
+   "start": "2026-12-08T16:00",
+   "end": "2026-12-08",
+   "venue": "Explora",
+   "type": "family",
+   "url": "https://www.explora.us/events/digital-photography-workshop-2/",
+   "info": "https://www.explora.us/events/digital-photography-workshop-2/",
+   "price": null,
+   "source": "Explora",
+   "source_page": "https://www.explora.us/events/",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -817,7 +1254,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -838,6 +1275,40 @@
    "also_on": null
   },
   {
+   "id": "9411587bd8adfcd3",
+   "title": "Stories and Music in the Sky - Creating Usable Art - Making Mobiles and Wind Chimes",
+   "start": "2026-12-09T09:30",
+   "end": null,
+   "venue": "Balloon Museum",
+   "type": "concert",
+   "url": "https://www.cabq.gov/artsculture/balloonmuseum/events/stories-music-in-the-sky-oct-1-2025",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "364122a3f3c0101a",
+   "title": "Stories and Music in the Sky - Creating Usable Art - Making Mobiles and Wind Chimes",
+   "start": "2026-12-09T11:00",
+   "end": null,
+   "venue": "Balloon Museum",
+   "type": "concert",
+   "url": "https://www.cabq.gov/artsculture/balloonmuseum/events/stories-music-in-the-sky-oct-1-2025-2",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "e56b2e6550ff712b",
    "title": "Sam Barber \u2013 The American Route Tour",
    "start": "2026-12-10T17:30",
@@ -851,7 +1322,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -868,7 +1339,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -885,7 +1356,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -902,7 +1373,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -936,7 +1407,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -953,7 +1424,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -970,7 +1441,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -987,7 +1458,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1004,7 +1475,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1021,7 +1492,7 @@
    "source_page": "https://www.hyenascomedynightclub.com/albuquerque",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1038,7 +1509,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1055,7 +1526,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1072,7 +1543,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1089,7 +1560,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1127,21 +1598,57 @@
    "also_on": null
   },
   {
-   "id": "aa41598c1cd6a675",
+   "id": "e6b521f355514e71",
+   "title": "Intro to the Outdoors: Learn to Birdwatch",
+   "start": "2026-12-12T07:30",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/copy19_of_learn-to-birdwatch-october",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "906f34ee3c8cb08d",
+   "title": "Intergenerational Puzzle Palooza Competition",
+   "start": "2026-12-12T11:00",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/seniors/events/intergenerational-puzzle-palooza-competition",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "98ce3b0bf9161d00",
    "title": "The Nutcracker",
    "start": "2026-12-12T14:00",
-   "end": "2026-12-12T16:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "theater",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-17",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-17",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "c1a0c45605be3cec",
@@ -1157,24 +1664,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "a657b8959beb034f",
-   "title": "The Nutcracker",
-   "start": "2026-12-12T19:00",
-   "end": "2026-12-12T21:00",
-   "venue": "KiMo Theatre",
-   "type": "theater",
-   "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-18",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-18",
+   "id": "ac493d2db7b6152c",
+   "title": "When Enough is Enough",
+   "start": "2026-12-12T17:00",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/when-enough-is-enough",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1191,7 +1698,24 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "b74503ab07c81261",
+   "title": "The Nutcracker",
+   "start": "2026-12-12T19:00",
+   "end": null,
+   "venue": "KiMo Theatre",
+   "type": "theater",
+   "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-18",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1208,7 +1732,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1225,7 +1749,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1242,42 +1766,63 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "1164d333981a72b7",
+   "id": "959505231e7e144e",
+   "title": "The Other Route 66 Lecture Series: Route 66 Travelers and Tribes: 100 Years",
+   "start": "2026-12-13T14:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "talk",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/the-other-route-66-lecture-series-route-66-travelers-and-tribes-100-years",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "819da47d3a9841a1",
    "title": "The Nutcracker",
    "start": "2026-12-13T14:00",
-   "end": "2026-12-13T16:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "theater",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-19",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-19",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
-   "id": "c9637a50a6f3aa10",
+   "id": "eee0567fd422ad21",
    "title": "The Nutcracker",
    "start": "2026-12-14T10:00",
-   "end": "2026-12-14T11:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "theater",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-20",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-20",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "dbecfef5512dadff",
@@ -1293,7 +1838,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1310,7 +1855,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1327,7 +1872,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1365,6 +1910,40 @@
    "also_on": null
   },
   {
+   "id": "f7da7a3351cf114b",
+   "title": "Conversations with Collections",
+   "start": "2026-12-18T10:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "comedy",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/conversations-with-collections",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "f99ca52181181de6",
+   "title": "Kadomatsu Workshop",
+   "start": "2026-12-18T13:00",
+   "end": null,
+   "venue": "ABQ BioPark",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/biopark/events/kadomatsu-workshop",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "6eba68f4a82fcd66",
    "title": "The Ground Beneath playing all of tgbIII with Blinddryve",
    "start": "2026-12-18T18:00",
@@ -1378,7 +1957,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1395,24 +1974,94 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "4b89e01ab03da7b7",
+   "id": "c43d6d2be9aa2f6f",
+   "title": "Winter Solstice Seed Mandala",
+   "start": "2026-12-19T09:00",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/winter-solstice-seed-mandala",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "7805de25eb5a8f2c",
+   "title": "Family Nature Club: Seed Mandalas & Winter Nature (all ages)",
+   "start": "2026-12-19T10:00",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "family",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/copy7_of_family-nature-club-magnificent-migration",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "6e7af6ed0ee52d0b",
+   "title": "Reading Room Rumble: Central and Unser Library",
+   "start": "2026-12-19T11:00",
+   "end": null,
+   "venue": null,
+   "type": "talk",
+   "url": "https://www.cabq.gov/parksandrecreation/recreation/esports/events/reading-room-rumble-central-and-unser-library-18",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "aa35591d96d22b66",
    "title": "The Nutcracker",
    "start": "2026-12-19T14:00",
-   "end": "2026-12-19T16:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "theater",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-21",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-21",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
+  },
+  {
+   "id": "5a08e8b5ece2bd18",
+   "title": "Solstice Celebration with Light and Dark!",
+   "start": "2026-12-19T14:00",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/solstice-celebration-with-light-and-dark-workshop",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1429,24 +2078,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
-  },
-  {
-   "id": "2c29a669831e1338",
-   "title": "The Nutcracker",
-   "start": "2026-12-19T19:00",
-   "end": "2026-12-19T21:00",
-   "venue": "KiMo Theatre",
-   "type": "theater",
-   "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-22",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-22",
-   "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
-   "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1463,7 +2095,24 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "5876c9fc1b8af477",
+   "title": "The Nutcracker",
+   "start": "2026-12-19T19:00",
+   "end": null,
+   "venue": "KiMo Theatre",
+   "type": "theater",
+   "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-22",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1480,7 +2129,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1497,25 +2146,27 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "10ea7af4ffab4e99",
+   "id": "743e79e5a139222a",
    "title": "The Nutcracker",
    "start": "2026-12-20T13:00",
-   "end": "2026-12-20T15:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "theater",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-23",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-nutcracker-23",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "66eae36b5771ab5b",
@@ -1531,7 +2182,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1548,7 +2199,7 @@
    "source_page": "https://www.visitalbuquerque.org/abq365/events/",
    "status": "new",
    "first_seen": "2026-11-28T12:14",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1565,7 +2216,24 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "8cd0ec4f0e9b93d1",
+   "title": "Celebrate Christmas Day with us at Los Volcanes Senior Center!",
+   "start": "2026-12-25T11:00",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/seniors/events/celebrate-christmas-day-with-us-at-los-volcanes-senior-center",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1599,7 +2267,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1616,7 +2284,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1637,6 +2305,23 @@
    "also_on": null
   },
   {
+   "id": "f870fdbeb3d408be",
+   "title": "New Year\u2019s Eve Before Dark",
+   "start": "2026-12-31T11:00",
+   "end": null,
+   "venue": "Albuquerque Museum",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/albuquerque-museum/events/museum-events/new-years-eve-before-dark",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
    "id": "f90b34f132e1b7bc",
    "title": "THE DROP NYE feat. DANNY AVILA",
    "start": "2026-12-31T20:00",
@@ -1650,7 +2335,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1667,7 +2352,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1684,7 +2369,7 @@
    "source_page": "https://www.sandiacasino.com/entertainment/upcoming-concerts/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": [
     "Sandia Resort & Casino: shows"
    ]
@@ -1703,7 +2388,24 @@
    "source_page": "https://www.sandiacasino.com/entertainment/upcoming-shows/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "e7aac32c5571b35e",
+   "title": "2027 Polar Plunge",
+   "start": "2027-01-02T09:30",
+   "end": null,
+   "venue": null,
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/events/2027-polar-plunge",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1720,7 +2422,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1737,7 +2439,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1754,7 +2456,24 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "54dac2e426ff5d18",
+   "title": "Lost in Wonderland Dance Recital",
+   "start": "2027-01-09T16:00",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/lost-in-wonderland-dance-recital",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1771,7 +2490,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1788,7 +2507,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1805,42 +2524,28 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "fbb98f51fa1d4931",
+   "id": "372f8dde7a2da030",
    "title": "An Evening with Keller Williams",
-   "start": "2027-01-14T19:30",
-   "end": "2027-01-14T21:30",
-   "venue": "KiMo Theatre",
-   "type": "concert",
-   "url": "https://www.cabq.gov/artsculture/kimo/events/an-evening-with-keller-williams-1",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/an-evening-with-keller-williams-1",
-   "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
-   "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
-  },
-  {
-   "id": "a966b4fe81522bff",
-   "title": "Keller Williams",
    "start": "2027-01-14T19:30",
    "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
-   "url": "http://holdmyticket.com/event/464853",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/kimo/events/an-evening-with-keller-williams-1",
    "info": null,
    "price": null,
-   "source": "KiMo Theatre (HoldMyTicket)",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre",
+    "KiMo Theatre (HoldMyTicket)"
+   ]
   },
   {
    "id": "900e6834b25ab677",
@@ -1856,7 +2561,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1873,7 +2578,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1890,7 +2595,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1907,7 +2612,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1924,7 +2629,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1941,7 +2646,7 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1958,7 +2663,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1975,7 +2680,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -1992,7 +2697,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2009,7 +2714,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2026,25 +2731,27 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "e32790a3a1dd8023",
+   "id": "6472b30d4d012f83",
    "title": "DakhaBrakha",
    "start": "2027-01-21T19:30",
-   "end": "2027-01-21T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "concert",
    "url": "https://www.cabq.gov/artsculture/kimo/events/dakhabrakha-1",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/dakhabrakha-1",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "47e730d641951f8d",
@@ -2060,27 +2767,8 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
-  },
-  {
-   "id": "beedcaa3b185043f",
-   "title": "Bands of Enchantment Season 6 Red Carpet Premiere",
-   "start": "2027-01-23T19:00",
-   "end": "2027-01-23T22:00",
-   "venue": "KiMo Theatre",
-   "type": "concert",
-   "url": "https://www.cabq.gov/artsculture/kimo/events/bands-of-enchantment-season-6-red-carpet-premiere",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/bands-of-enchantment-season-6-red-carpet-premiere",
-   "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
-   "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": [
-    "KiMo Theatre (HoldMyTicket)"
-   ]
   },
   {
    "id": "89a48ef4a94a0249",
@@ -2096,8 +2784,28 @@
    "source_page": "https://www.rt66casino.com/entertainment-special/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
+  },
+  {
+   "id": "168904a0366353e6",
+   "title": "Bands of Enchantment Season 6 Red Carpet Premiere",
+   "start": "2027-01-23T19:00",
+   "end": null,
+   "venue": "KiMo Theatre",
+   "type": "other",
+   "url": "https://www.cabq.gov/artsculture/kimo/events/bands-of-enchantment-season-6-red-carpet-premiere",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre",
+    "KiMo Theatre (HoldMyTicket)"
+   ]
   },
   {
    "id": "6f928c34b832de2d",
@@ -2113,25 +2821,27 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "a96acd5ec670092c",
+   "id": "64c738ca5ecc4c11",
    "title": "James Tonic: The Safety Tour",
    "start": "2027-01-26T19:00",
-   "end": "2027-01-26T21:30",
+   "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
+   "type": "other",
    "url": "https://www.cabq.gov/artsculture/kimo/events/james-tonic-the-safety-tour",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/james-tonic-the-safety-tour",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "ced238879a72db9e",
@@ -2147,7 +2857,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2164,7 +2874,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2181,7 +2891,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2198,7 +2908,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2215,7 +2925,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2249,25 +2959,26 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "de9326acc3328733",
+   "id": "ff69485458395ab3",
    "title": "Jesse Cook",
    "start": "2027-01-31T19:30",
-   "end": "2027-01-31T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "concert",
    "url": "https://www.cabq.gov/artsculture/kimo/events/jesse-cook-1",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/jesse-cook-1",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": [
+    "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
    ]
   },
@@ -2285,25 +2996,26 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "d5849c6d4f655b92",
+   "id": "435ffa7d1fa54880",
    "title": "Trio Mandili",
    "start": "2027-02-04T19:30",
-   "end": "2027-02-04T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "concert",
    "url": "https://www.cabq.gov/artsculture/kimo/events/trio-mandili",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/trio-mandili",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": [
+    "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
    ]
   },
@@ -2321,7 +3033,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2338,7 +3050,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2355,7 +3067,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2372,7 +3084,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2389,7 +3101,24 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "bc2463e9f175dc5c",
+   "title": "A Hawk and a Hacksaw",
+   "start": "2027-02-06T19:30",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "concert",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/a-hawk-and-a-hacksaw",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2406,7 +3135,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2440,7 +3169,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2457,7 +3186,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2474,7 +3203,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2491,7 +3220,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2508,7 +3237,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2525,7 +3254,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2559,7 +3288,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2576,7 +3305,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2593,7 +3322,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2610,7 +3339,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2627,42 +3356,45 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "6e288d6fde24b90c",
+   "id": "b298789e575d0ead",
    "title": "David Cross \u2013 Fake Joy with Sean Patton",
    "start": "2027-02-21T20:00",
-   "end": "2027-02-21T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "comedy",
    "url": "https://www.cabq.gov/artsculture/kimo/events/david-cross-fake-joy-with-sean-patton",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/david-cross-fake-joy-with-sean-patton",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
-   "id": "477d34652ca6ec2b",
+   "id": "fc559ad250a953a6",
    "title": "International Guitar Night",
    "start": "2027-02-23T19:30",
-   "end": "2027-02-23T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
+   "type": "other",
    "url": "https://www.cabq.gov/artsculture/kimo/events/international-guitar-night",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/international-guitar-night",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": [
+    "KiMo Theatre",
     "KiMo Theatre (HoldMyTicket)"
    ]
   },
@@ -2680,7 +3412,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2697,7 +3429,24 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "c60bae3af5bf0263",
+   "title": "Psychic Standup with Karen Rontowski",
+   "start": "2027-02-26T19:30",
+   "end": null,
+   "venue": "South Broadway Cultural Center",
+   "type": "comedy",
+   "url": "https://www.cabq.gov/artsculture/south-broadway-cultural-center/events/psychic-standup-with-karen-rontowski",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2714,7 +3463,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2731,7 +3480,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2748,7 +3497,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2765,7 +3514,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2782,7 +3531,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2799,7 +3548,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2816,7 +3565,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2833,7 +3582,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2850,7 +3599,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2867,7 +3616,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2884,7 +3633,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2901,7 +3650,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2918,7 +3667,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2935,7 +3684,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2952,7 +3701,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2969,7 +3718,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -2986,7 +3735,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3003,7 +3752,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3037,7 +3786,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3054,7 +3803,7 @@
    "source_page": "https://www.sunshinetheaterlive.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3071,7 +3820,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3088,7 +3837,7 @@
    "source_page": "https://www.isleta.com/entertainment/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3105,25 +3854,27 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "6087b0ea5ef25900",
+   "id": "d16321fed158b700",
    "title": "Canceled - CRYSTAL METHYD The Enchanted Forest",
    "start": "2027-03-22T20:00",
-   "end": "2027-03-22T21:00",
+   "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
+   "type": "other",
    "url": "https://www.cabq.gov/artsculture/kimo/events/crystal-methyd-the-enchanted-forest",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/crystal-methyd-the-enchanted-forest",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "cancelled",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "b7be4cfc5c110a23",
@@ -3139,7 +3890,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3156,7 +3907,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3173,7 +3924,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3190,7 +3941,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3207,7 +3958,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3224,7 +3975,7 @@
    "source_page": "https://chocolateandcoffeefest.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3241,7 +3992,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3258,7 +4009,7 @@
    "source_page": "https://albuquerquecc.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3275,25 +4026,27 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "ebd11da113a363eb",
+   "id": "02a7e4702500d31d",
    "title": "Benise - STRUM!",
    "start": "2027-04-10T19:00",
-   "end": "2027-04-10T21:00",
+   "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
+   "type": "other",
    "url": "https://www.cabq.gov/artsculture/kimo/events/benise-strum",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/benise-strum",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "6ba842873cd6744a",
@@ -3309,7 +4062,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3326,7 +4079,24 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "5cfed5ed11a1a2ef",
+   "title": "Bosque Adventure Hike!",
+   "start": "2027-04-17T09:00",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/bosque-adventure-hike-3",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3343,7 +4113,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3377,7 +4147,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3394,7 +4164,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3411,7 +4181,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3428,7 +4198,7 @@
    "source_page": "https://revelabq.com/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3445,7 +4215,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3462,7 +4232,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3479,7 +4249,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3513,7 +4283,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3530,7 +4300,7 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3547,7 +4317,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3564,7 +4334,7 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3581,25 +4351,27 @@
    "source_page": "https://nmphil.org/events/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "8208fbd85ed26e73",
+   "id": "1d95b1d94c4eeae5",
    "title": "The Wailin' Jennys",
    "start": "2027-06-02T19:30",
-   "end": "2027-06-02T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
    "type": "concert",
    "url": "https://www.cabq.gov/artsculture/kimo/events/the-wailin-jennys-1",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/the-wailin-jennys-1",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "d58ae11fb65feef6",
@@ -3615,7 +4387,7 @@
    "source_page": "https://albuquerquelittletheatre.org/2026-2/",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
@@ -3632,25 +4404,27 @@
    "source_page": "https://www.popejoypresents.com/events",
    "status": "new",
    "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   },
   {
-   "id": "77e9cbfad9ef32f3",
+   "id": "0098ff24dba1caa1",
    "title": "Welcome to Night Vale",
    "start": "2027-09-13T19:30",
-   "end": "2027-09-13T22:00",
+   "end": null,
    "venue": "KiMo Theatre",
-   "type": "concert",
+   "type": "other",
    "url": "https://www.cabq.gov/artsculture/kimo/events/welcome-to-night-vale-1",
-   "info": "https://www.cabq.gov/artsculture/kimo/events/welcome-to-night-vale-1",
+   "info": null,
    "price": null,
-   "source": "KiMo Theatre",
-   "source_page": "https://www.cabq.gov/artsculture/kimo/current-events",
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
    "status": "new",
-   "first_seen": "2026-11-27T17:55",
-   "checked": "2026-11-28T12:14",
-   "also_on": null
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
+   "also_on": [
+    "KiMo Theatre"
+   ]
   },
   {
    "id": "928ad80bd8f76b31",
@@ -3666,7 +4440,24 @@
    "source_page": "https://www.balloonfiesta.com/",
    "status": "new",
    "first_seen": "2026-11-27T17:59",
-   "checked": "2026-11-28T12:14",
+   "checked": "2026-11-28T15:03",
+   "also_on": null
+  },
+  {
+   "id": "a76bb11ae668ce8f",
+   "title": "Bosque Adventure Hike!",
+   "start": "2027-10-16T09:00",
+   "end": null,
+   "venue": "Open Space Visitor Center",
+   "type": "other",
+   "url": "https://www.cabq.gov/parksandrecreation/open-space/events/bosque-adventure-hike-4",
+   "info": null,
+   "price": null,
+   "source": "City of Albuquerque",
+   "source_page": "https://www.cabq.gov/events/city-featured-events",
+   "status": "new",
+   "first_seen": "2026-11-28T15:03",
+   "checked": "2026-11-28T15:03",
    "also_on": null
   }
  ]
