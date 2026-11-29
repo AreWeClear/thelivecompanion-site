@@ -1,5 +1,9 @@
 {
- "city": "Albuquerque, NM",
+ "city": "Albuquerque",
+ "state": "NM",
+ "lat": 35.0844,
+ "lon": -106.6504,
+ "tz": "America/Denver",
  "sources": [
   {
    "name": "New Mexico Philharmonic",

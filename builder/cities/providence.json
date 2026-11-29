@@ -1,0 +1,63 @@
+{
+ "city": "Providence",
+ "state": "RI",
+ "lat": 41.824,
+ "lon": -71.4128,
+ "tz": "America/New_York",
+ "sources": [
+  {
+   "name": "Providence Performing Arts Center",
+   "kind": "carbonhouse",
+   "url": "https://www.ppacri.org/events",
+   "venue": "Providence Performing Arts Center",
+   "type": "other"
+  },
+  {
+   "name": "Amica Mutual Pavilion",
+   "kind": "carbonhouse",
+   "url": "https://www.amicamutualpavilion.com/events",
+   "venue": "Amica Mutual Pavilion",
+   "type": "other"
+  },
+  {
+   "name": "The Strand Theatre",
+   "kind": "rhp",
+   "url": "https://thestrandri.com/events/",
+   "venue": "The Strand Theatre",
+   "type": "concert"
+  },
+  {
+   "name": "Fete Music Hall",
+   "kind": "squarespace",
+   "url": "https://www.fetemusic.com/all-shows",
+   "venue": "Fete Music Hall",
+   "type": "concert"
+  },
+  {
+   "name": "AS220",
+   "kind": "squarespace",
+   "url": "https://as220.org/calendar",
+   "venue": "AS220",
+   "type": "concert",
+   "skip": "\\bclass\\b|workshop|open studio|member meeting"
+  },
+  {
+   "name": "Comedy Connection",
+   "kind": "jsonld",
+   "url": "https://www.ricomedyconnection.com/events",
+   "follow": "https://www.ricomedyconnection.com/events/",
+   "venue": "Comedy Connection",
+   "type": "comedy",
+   "max": 40
+  },
+  {
+   "name": "WaterFire Providence",
+   "kind": "ics",
+   "url": "https://calendar.google.com/calendar/ical/c_abac7353049370d1120804a7ed43360381966cf3cdad78c649175cd6a1d24afd%40group.calendar.google.com/public/basic.ics",
+   "page": "https://waterfire.org/schedule/",
+   "venue": "WaterFire, Downtown Providence",
+   "type": "festival",
+   "seasonal": true
+  }
+ ]
+}

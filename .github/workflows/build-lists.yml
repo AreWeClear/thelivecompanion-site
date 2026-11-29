@@ -18,7 +18,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     env:
       TZ: America/Denver
     steps:
@@ -26,11 +26,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build Albuquerque
-        run: python3 -I builder/build.py albuquerque
+      - name: Build every city (each in its own time zone, set in its city file)
+        run: |
+          for f in builder/cities/*.json; do
+            c=$(basename "$f" .json)
+            echo "== $c"
+            python3 -I builder/build.py "$c" || echo "!! $c failed; last published list stays"
+          done
+          python3 -I builder/build.py --index
       - name: Publish
         run: |
-          cp builder/out/albuquerque.json live/albuquerque.json
+          for f in builder/cities/*.json; do
+            c=$(basename "$f" .json)
+            [ -f "builder/out/$c.json" ] && cp "builder/out/$c.json" "live/$c.json"
+          done
+          cp builder/out/cities.json live/cities.json
           git config user.name "Live Guide list builder"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add live builder/state

@@ -113,16 +113,28 @@ def jsonld_events(page):
 
 
 def read_jsonld(src):
+    """schema.org events on a page. "follow": the page only lists shows (an ItemList), so read each show's own page."""
+    page, events = get(src["url"]), []
+    if src.get("follow"):
+        links = list(dict.fromkeys(re.findall(r'"url":\s*"(%s[^"#?]+)"' % re.escape(src["follow"]), page)))[:src.get("max", 40)]
+        for u in links:
+            try:
+                events += jsonld_events(get(u))
+            except Exception:
+                pass
+    else:
+        events = jsonld_events(page)
     out = []
-    for e in jsonld_events(get(src["url"])):
+    for e in events:
         loc = e.get("location") or {}
         loc = loc[0] if isinstance(loc, list) and loc else loc
         offers = e.get("offers") or {}
         offers = offers[0] if isinstance(offers, list) and offers else offers
-        out.append(dict(uid=e.get("url") or e.get("name"), title=clean(e.get("name")),
+        uid = (e.get("url") or e.get("name") or "") + ("#" + str(e.get("startDate", ""))[:16] if src.get("follow") else "")  # one show page, several showtimes
+        out.append(dict(uid=uid, title=clean(e.get("name")),
                         start=str(e.get("startDate", ""))[:16], end=str(e.get("endDate", ""))[:16],
                         url=(offers.get("url") if isinstance(offers, dict) else None) or e.get("url"), info=e.get("url"),
-                        venue=clean(loc.get("name")) if isinstance(loc, dict) else None))
+                        venue=clean(loc.get("name")) if isinstance(loc, dict) else None, hint=clean(e.get("description"))[:600]))
     return out
 
 
@@ -150,6 +162,123 @@ def read_popejoy(src):
         out.append(dict(uid=title.group(1), title=clean(title.group(2)), start=parse_date(date.group(1)),
                         date_text=date.group(1), url=html.unescape(tix.group(1)) if tix else title.group(1),
                         info=title.group(1), venue=src.get("venue")))
+    return out
+
+
+def read_carbonhouse(src):
+    """Carbonhouse venue sites (performing arts centers and arenas: PPAC, Amica Mutual Pavilion, RI Convention Center).
+    Reads the events page and its "load more" pages (the same public pages the button loads), and each show's
+    listed showtimes. Falls back to the date range when a show lists no showtimes."""
+    base = src["url"].split("/events")[0]
+    first = get(src["url"])
+    for _ in range(2):  # the page sometimes arrives without its list (as Popejoy's does): try again
+        if "eventItem" in first:
+            break
+        time.sleep(4)
+        first = get(src["url"])
+    if "eventItem" not in first:  # rather fail (and keep last run's events) than publish only the later pages
+        raise ValueError("events page arrived without its list")
+    pages, offset = [first], 12
+    while offset <= 240:
+        try:
+            more = json.loads(get(f"{base}/events/events_ajax/{offset}?category=0&venue=0&team=0&per_page=12&came_from_page=event-list-page"))
+        except Exception:
+            break
+        if "eventItem" not in (more or ""):
+            break
+        pages.append(more)
+        offset += 12
+    out, seen = [], set()
+    for b in (blk for pg in pages for blk in re.split(r'<div class="eventItem ', pg)[1:]):
+        title = re.search(r'<h3 class="title[^"]*">\s*<a href="([^"]+)"[^>]*>(.*?)</a>', b, re.S)
+        if not title:
+            continue
+        info, name = title.group(1), clean(title.group(2))
+        tix = re.search(r'<a href="([^"]+)"[^>]*class="tickets', b)
+        url = html.unescape(tix.group(1)) if tix else info
+        when = []
+        for item in re.split(r'class="listItem ', b)[1:]:
+            d = re.search(r'class="m-date__singleDate">(.*?)</span>\s*</span>', item, re.S)
+            t = re.search(r'class="time cell">\s*([^<]*)', item)
+            if not d:
+                continue
+            d, t = d.group(1), t.group(1) if t else ""
+            day = parse_date(clean(d))
+            if day:
+                tm = parse_time(t or "")
+                when.append(day + (f"T{tm}" if tm else ""))
+        if not when:
+            dtext = re.search(r'<div class="date[^"]*"[^>]*?(?:aria-label="([^"]+)")?>(.*?)</div>', b, re.S)
+            text = (dtext.group(1) or clean(dtext.group(2))) if dtext else ""
+            start, end = parse_run(text)
+            if not start:
+                continue
+            when, run_end = [start], end
+        else:
+            run_end = None
+        for w in sorted(set(when)):
+            if (info, w) in seen:
+                continue
+            seen.add((info, w))
+            out.append(dict(uid=f"{info}#{w}", title=name, start=w, end=run_end, url=url, info=info, venue=src.get("venue"),
+                            hint=clean((re.search(r'<h4 class="tagline">(.*?)</h4>', b, re.S) or [None, ""])[1])))
+    return out
+
+
+def read_rhp(src):
+    """Rockhouse Partners (RHP) WordPress event lists, used by many music clubs and theatres (The Strand).
+    Reads the list and its next pages ("page/2/" ...)."""
+    base = src["url"].rstrip("/") + "/"
+    out, seen = [], set()
+    for n in range(1, src.get("pages", 6) + 1):
+        try:
+            page = get(base if n == 1 else f"{base}page/{n}/")
+        except Exception:
+            break
+        blocks = re.split(r'class="rhp-event-thumb"', page)[1:]
+        if not blocks:
+            break
+        for b in blocks:
+            t = re.search(r'id\s*=\s*"eventTitle"[^>]*href="([^"]+)"[^>]*>\s*<h2[^>]*>(.*?)</h2>', b, re.S)
+            d = re.search(r'id\s*=\s*"eventDate"[^>]*>(.*?)</div>', b, re.S) or re.search(r'class="[^"]*singleEventDate[^"]*"[^>]*>(.*?)</div>', b, re.S)
+            if not (t and d):
+                continue
+            day = parse_date(clean(d.group(1)))
+            tm = parse_time(clean((re.search(r'rhp-event__time-text--list">(.*?)</span>', b, re.S) or [None, ""])[1]).replace("Doors", "x"))
+            tix = re.search(r'rhp-event-cta[^>]*>\s*<a [^>]*href="([^"]+)"', b, re.S)
+            cost = clean((re.search(r'rhp-event__cost-text--list">(.*?)</span>', b, re.S) or [None, ""])[1])
+            if not day or (t.group(1), day) in seen:
+                continue
+            seen.add((t.group(1), day))
+            out.append(dict(uid=t.group(1) + day, title=clean(t.group(2)), start=day + (f"T{tm}" if tm else ""),
+                            url=html.unescape(tix.group(1)) if tix else t.group(1), info=t.group(1), venue=src.get("venue"),
+                            price=cost or None, hint=clean((re.search(r'rhp-event-notes-box[^>]*>(.*?)</div>', b, re.S) or [None, ""])[1])))
+        if f"page/{n + 1}/" not in page:
+            break
+    return out
+
+
+def read_squarespace(src):
+    """Squarespace event pages: the page's own public JSON (add ?format=json), following "nextPage"."""
+    root = re.match(r"https?://[^/]+", src["url"]).group(0)
+    url, out = src["url"] + ("&" if "?" in src["url"] else "?") + "format=json", []
+    for _ in range(src.get("pages", 4)):
+        d = json.loads(get(url))
+        for x in d.get("upcoming") or d.get("items") or []:
+            if not x.get("startDate"):
+                continue
+            st = dt.datetime.fromtimestamp(int(x["startDate"]) / 1000)
+            en = dt.datetime.fromtimestamp(int(x["endDate"]) / 1000) if x.get("endDate") else None
+            loc = (x.get("location") or {}).get("addressTitle")
+            link = root + x.get("fullUrl", "")
+            out.append(dict(uid=x.get("id") or link, title=clean(x.get("title")), start=st.strftime("%Y-%m-%dT%H:%M"),
+                            end=en.strftime("%Y-%m-%d") if en and en.date() != st.date() else None, url=x.get("sourceUrl") or link,
+                            info=link, venue=clean(loc) or src.get("venue"), cats=[str(c) for c in x.get("categories") or []],
+                            hint=clean(x.get("excerpt"))[:600]))
+        pg = d.get("pagination") or {}
+        if not (pg.get("nextPage") and pg.get("nextPageUrl")) or not d.get("upcoming") is None:
+            break
+        url = root + pg["nextPageUrl"] + "&format=json"
     return out
 
 
@@ -372,7 +501,7 @@ def read_saffire(src):
 
 READERS = dict(ics=read_ics, tribe=read_tribe, jsonld=read_jsonld, popejoy=read_popejoy, hyenas=read_hyenas,
                cards=read_cards, microdata=read_microdata, mec_rss=read_mec_rss, hmt_links=read_hmt_links,
-               announce=read_announce, saffire=read_saffire)
+               announce=read_announce, saffire=read_saffire, carbonhouse=read_carbonhouse, rhp=read_rhp, squarespace=read_squarespace)
 
 SELLERS = (r"https?://(?:www\.)?(?:ticketmaster\.com/[^\"'<> ]*event/|livenation\.com/event/|axs\.com/events/|etix\.com/ticket/|"
            r"holdmyticket\.com/(?:event|tickets)/|tixr\.com/(?:e/|groups/)|eventbrite\.com/e/|ticketweb\.com/event/|"
@@ -406,7 +535,7 @@ TYPE_WORDS = [
     ("comedy", r"comed|comic|stand-?up|funny|laugh|improv"),
     ("festival", r"festival|fest\b|fiesta|fair\b|market|crawl|christkindl"),
     ("family", r"\bfamily\b|\bfor kids\b|children|fraggle|puppet|disney"),
-    ("theater", r"theat(?:er|re)|musical\b|\bplay\b|ballet|opera|christmas carol|broadway|nutcracker"),
+    ("theater", r"theat(?:er|re)|musical\b|cirque|\bplay\b|ballet|opera|christmas carol|broadway|nutcracker"),
     ("talk", r"lecture|talk\b|speaker|reading|dialogue|in conversation|live!$"),
     ("concert", r"concert|symphon|philharmonic|orchestra|band\b|music|jazz|piano|quartet"),
 ]
@@ -531,6 +660,7 @@ def add_genres_labels(e, cache):
 def place_name(venue):
     """'Children's Room, Cherry Hills Library' -> 'Cherry Hills Library'; 'Hyena's Comedy Nightclub, Winrock' stays."""
     v = re.sub(r"\s+", " ", venue or "").strip(" ,")
+    v = re.sub(r"^[A-Z][\w&' ]{1,30} Presents\s*[-–—:]\s*", "", v)  # "AEG Presents - The Mission Ballroom" -> "The Mission Ballroom"
     parts = [p.strip() for p in v.split(",") if p.strip()]
     if len(parts) > 1 and re.search(PLACE_WORDS, parts[-1], re.I) and not re.search(r"\d", parts[-1]):
         return parts[-1]
@@ -548,7 +678,13 @@ def norm(s):
 
 
 def build(city):
+    global TODAY
     cfg = json.loads((HERE / "cities" / f"{city}.json").read_text())
+    if cfg.get("tz"):  # each city's times in its own time zone
+        import os
+        os.environ["TZ"] = cfg["tz"]
+        time.tzset()
+        TODAY = dt.date.today()
     state_path = HERE / "state" / f"{city}.json"
     prev = json.loads(state_path.read_text()) if state_path.exists() else {}
     now = dt.datetime.now().isoformat(timespec="minutes")
@@ -676,7 +812,25 @@ def build(city):
     return report, public
 
 
+def write_index():
+    """out/cities.json: every city the app can offer (published as live/cities.json, read by Live Guide and Things We See)."""
+    cities = []
+    for f in sorted((HERE / "cities").glob("*.json")):
+        cfg, built = json.loads(f.read_text()), HERE / "out" / f.name
+        info = json.loads(built.read_text()) if built.exists() else {}
+        if cfg.get("listed", True) is False or not info:
+            continue
+        cities.append(dict(key=f.stem, name=cfg["city"], state=cfg.get("state"), lat=cfg.get("lat"), lon=cfg.get("lon"), tz=cfg.get("tz"),
+                           file=f"https://thelivecompanion.com/live/{f.stem}.json", events=len(info.get("events", [])), built=info.get("built")))
+    (HERE / "out" / "cities.json").write_text(json.dumps(dict(cities=cities), indent=1))
+    return cities
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--index"]:
+        for c in write_index():
+            print(f"  {c['key']:14} {c['name']}, {c['state']}  {c['events']} events")
+        sys.exit()
     city = sys.argv[1] if len(sys.argv) > 1 else "albuquerque"
     report, events = build(city)
     for r in report:

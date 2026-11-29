@@ -1,0 +1,63 @@
+{
+ "city": "Denver",
+ "state": "CO",
+ "lat": 39.7392,
+ "lon": -104.9903,
+ "tz": "America/Denver",
+ "sources": [
+  {
+   "name": "Denver Center for the Performing Arts",
+   "kind": "cards",
+   "url": "https://www.denvercenter.org/tickets-events/",
+   "venue": "Denver Center for the Performing Arts",
+   "type": "theater",
+   "run": true,
+   "split": "class=\"wpgb-card-inner\"",
+   "title": "href=\"https://www\\.denvercenter\\.org/tickets-events/[^\"]+/\">([^<]+)",
+   "link": "(https://www\\.denvercenter\\.org/tickets-events/[^\"]+/)\"",
+   "date": "((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.? \\d{1,2}(?:, \\d{4})?(?:\\s*(?:—|–|-|&#8212;|&#8211;)\\s*(?:[A-Z][a-z]{2,8}\\.? )?\\d{1,2})?, \\d{4})",
+   "find_ticket": true
+  },
+  {
+   "name": "Red Rocks Amphitheatre",
+   "kind": "cards",
+   "url": "https://www.redrocksonline.com/events/",
+   "venue": "Red Rocks Amphitheatre",
+   "type": "concert",
+   "seasonal": true,
+   "split": "<div class=\"card card-event",
+   "title": "<h3 class=\"card-title\"[^>]*>\\s*(.*?)\\s*</h3>",
+   "link": "data-permalink=\"([^\"]+)\"",
+   "date": "<div class=\"date\">\\s*(.*?)\\s*</div>",
+   "time": "<div class=\"date\">\\s*(.*?)\\s*</div>",
+   "ticket": "<a href=\"([^\"]+)\"[^>]*class=\"btn btn-white small\">Buy Tickets"
+  },
+  {
+   "name": "Cervantes' Masterpiece Ballroom",
+   "kind": "rhp",
+   "url": "https://www.cervantesmasterpiece.com/",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "type": "concert"
+  },
+  {
+   "name": "Visit Denver",
+   "kind": "jsonld",
+   "url": "https://www.denver.org/events/",
+   "type": "other"
+  },
+  {
+   "name": "Denver Public Library",
+   "kind": "ics",
+   "url": "https://denverlibrary.libcal.com/ical_subscribe.php?src=p&cid=20634",
+   "page": "https://denverlibrary.libcal.com/calendar",
+   "venue": "Denver Public Library",
+   "type": "talk",
+   "keep_cats": [
+    "Talks & Performances"
+   ],
+   "drop_cats": [
+    "Book Clubs & Storytime"
+   ]
+  }
+ ]
+}
