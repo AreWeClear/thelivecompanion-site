@@ -1,6 +1,6 @@
 {
  "city": "Denver",
- "built": "2026-11-28T22:48",
+ "built": "2026-11-28T23:06",
  "sources": [
   {
    "source": "Denver Center for the Performing Arts",
@@ -48,13 +48,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Saint John's Cathedral",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": "Celestia is a seated, multisensory arts experience that transforms Saint John\u2019s Cathedral into a living canvas through a visually stunning and...",
+   "image": null
   },
   {
    "id": "f5cd2ba9c54b2737",
@@ -70,11 +72,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "417 S. Broadway",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Harry Potter\u2122: The Exhibition celebrates all things Harry Potter\u2122 with many of your favorite moments, characters, settings, and creatures from the...",
+   "image": null
   },
   {
    "id": "06531eedd144ed61",
@@ -90,13 +94,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Art Museum",
    "genres": [
     "Pop"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Get ready for the ultimate red carpet event! Denver is the exclusive US venue for DIVA , a highly anticipated global fashion and iconography...",
+   "image": null
   },
   {
    "id": "9889301ba33901c3",
@@ -112,11 +118,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4fc1962de511538e",
@@ -132,13 +140,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Various viewing locations",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "This holiday season, the Denver skyline will come alive once again with the Mile High Drone Shows. For 42 magical nights, 600 drones will soar into...",
+   "image": null
   },
   {
    "id": "381ed91e1e9f8aff",
@@ -154,13 +164,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Auraria Campus \u2014 Tivoli Quad",
    "genres": null,
    "tags": [
     "Free"
-   ]
+   ],
+   "about": "Stop by the Mile High Tree, presented by Xcel Energy and Xfinity, on the Tivoli Quad at the Auraria Campus to catch its free nightly light and music...",
+   "image": null
   },
   {
    "id": "d69e64d6915358c6",
@@ -176,13 +188,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Botanic Gardens",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "Consistently lauded as one of the top holiday light shows in the nation, Blossoms of Light\u00ae is a spectacular celebration that illuminates our York...",
+   "image": null
   },
   {
    "id": "dbedcc4cb40beb5d",
@@ -198,13 +212,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Auraria Campus \u2014 Tivoli Quad",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "A winter wonderland awaits you at the Denver Christkindlmarket. Located at Tivoli Quad at Auraria Campus, this authentic German-style holiday market...",
+   "image": null
   },
   {
    "id": "3329400808e0d9bc",
@@ -220,11 +236,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Zoo Conservation Alliance",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "With 80 acres boasting over three million lights, we\u2019re still the one making spirits bright. We\u2019re still your favorite for family fun. We\u2019re still the...",
+   "image": null
   },
   {
    "id": "caa78487aa516b7a",
@@ -240,7 +258,7 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": [
     "Visit Denver"
    ],
@@ -248,7 +266,9 @@
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "54c3d0d52cbaad78",
@@ -264,11 +284,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "864b87cdf3fc0033",
@@ -284,13 +306,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": "EPTIC with Habstrakt b2b Nitepunk, SORA, and KOTRAX Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "030ced1cc4cb5bc2",
@@ -306,13 +330,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "National Western Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "Western Wonderland is the start of a new holiday tradition at the National Western Center. Stroll through holiday lights, warm up by a crackling fire...",
+   "image": null
   },
   {
    "id": "de843c294f936569",
@@ -328,13 +354,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Ellie Caulkins Opera House",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "A cherished holiday tradition for more than 65 years! Based on E.T.A. Hoffman\u2019s timeless story, The Nutcracker follows Clara and her Nutcracker Prince...",
+   "image": null
   },
   {
    "id": "49480e6920247720",
@@ -343,18 +371,20 @@
    "end": null,
    "venue": "Cervantes' Masterpiece Ballroom",
    "type": "concert",
-   "url": "https://www.etix.com/ticket/p/95521003/phyphr-wmiilkblossmxenolinguistsamso-denver-cervantesmasterpiece-ballroom-and-cervantes-other-side?cobrand=Cervantes&partner_id=100",
+   "url": "javascript:void(0)",
    "info": "https://cervantesmasterpiece.com/event/phyphr-w-miilk-blossm-xenolinguist-samso/cervantes-masterpiece-ballroom/denver-colorado/",
    "price": null,
    "source": "Cervantes' Masterpiece Ballroom",
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e3a5750f62b393b0",
@@ -363,18 +393,20 @@
    "end": null,
    "venue": "Cervantes' Masterpiece Ballroom",
    "type": "concert",
-   "url": "https://www.etix.com/ticket/p/70777454/neumonic-wvillain-erafrostbyteshordy-denver-cervantesother-side?cobrand=Cervantes&partner_id=100",
+   "url": "javascript:void(0)",
    "info": "https://cervantesmasterpiece.com/event/neumonic-w-villain-era-frostbyte-shordy/cervantes-other-side/denver-colorado/",
    "price": null,
    "source": "Cervantes' Masterpiece Ballroom",
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ddf17462553791cb",
@@ -390,13 +422,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "0012f8630acd13a8",
@@ -412,14 +446,16 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": [
     "Rock",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Alter Bridge - What Lies Within Tour with Big Wreck and Tim Montana Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "ce9ea14cb02fdeac",
@@ -435,13 +471,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "0f1f11495f6d1288",
@@ -457,11 +495,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "aa068457687c6fb2",
@@ -477,13 +517,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "bd0545ca3b8ee6a8",
@@ -499,13 +541,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "aecea8cc945621e5",
@@ -521,14 +565,16 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Ball Arena",
    "genres": [
     "Pop",
     "Folk & Americana"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Gracie Abrams: The Look at My Life Tour presented by Capital One live at Ball Arena!",
+   "image": null
   },
   {
    "id": "f8b8ec48f6d29126",
@@ -544,13 +590,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "b65bb61743490678",
@@ -566,13 +614,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Folk & Americana"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "37b3032cad403e25",
@@ -588,13 +638,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "a0a6eb564fe5e4a5",
@@ -610,11 +662,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "30a9a6f135b50710",
@@ -630,13 +684,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "R&B & Soul"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7f6cdbcd02bd6cab",
@@ -652,11 +708,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Boogie T (360 In The Round) Presents 360 Spectacula with Cyclops, Stoned Level, SHOSH, and Underground Selekta Mission Ballroom, Denver, CO, United...",
+   "image": null
   },
   {
    "id": "8c4c0d2fd1beaf19",
@@ -672,13 +730,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "f889f334b44bf6b3",
@@ -694,14 +754,16 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Rock",
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b82ab8147f964416",
@@ -717,7 +779,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -725,7 +787,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "601861c00436af5f",
@@ -741,11 +805,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Boogie T (360 In The Round) Presents 360 Spectacula with Cyclops, Stoned Level, SHOSH, and Underground Selekta Mission Ballroom, Denver, CO, United...",
+   "image": null
   },
   {
    "id": "cf6468f6ddba3636",
@@ -761,13 +827,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cleo Parker Robinson Dance",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "Granny Dances to a Holiday Drum is in its 35th anniversary season, it\u2019s first year in the new Cleo Parker Robinson Center for the Healing Arts...",
+   "image": null
   },
   {
    "id": "b4abe9ba80afbe09",
@@ -783,11 +851,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Downtown Denver",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Join us for the 52nd annual 9NEWS Parade of Lights in Downtown Denver on Saturday, December 5, 2026!\u200b For more than 50 years, the Downtown Denver...",
+   "image": null
   },
   {
    "id": "325524c37bf15fcc",
@@ -803,13 +873,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "be7e09d72e83cbed",
@@ -825,7 +897,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -833,7 +905,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "5126bbfcac7771ca",
@@ -849,11 +923,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d38fb24f18876c9b",
@@ -869,11 +945,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Colorado History Museum (formerly History Colorado Center)",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Grab some Cheesy Poofs and get ready for a one-of-a-kind exhibition celebrating the careers and creations of two Colorado kids, Trey Parker and Matt...",
+   "image": null
   },
   {
    "id": "6ed1fa11abdf27ca",
@@ -889,11 +967,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f562cde483f16c68",
@@ -909,13 +989,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "ff8f5b3d692f3fa0",
@@ -931,11 +1013,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5d4f5d00a284f103",
@@ -951,13 +1035,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "339307e5fe7857ac",
@@ -973,11 +1059,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8a7584d8bff9cc3e",
@@ -993,13 +1081,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "e034161ce99bf8f9",
@@ -1015,13 +1105,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0c1c3f2d13356416",
@@ -1037,13 +1129,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "18614039cd97704e",
@@ -1059,13 +1153,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "3bcade2848146c94",
@@ -1081,11 +1177,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6f4a9e16052b9278",
@@ -1101,11 +1199,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "cancelled",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0ce79dd5c610fe6f",
@@ -1121,11 +1221,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "AEG Presents is thrilled to present Nimino live at Mission Ballroom on December 11, 2026.",
+   "image": null
   },
   {
    "id": "fb00a41c223d4f0d",
@@ -1141,13 +1243,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "88ce3758365282ed",
@@ -1163,13 +1267,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "de6ef51e835a5dab",
@@ -1185,11 +1291,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5b6669ea68ede331",
@@ -1205,13 +1313,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "9b4aa7560c677793",
@@ -1227,11 +1337,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "de1fd3b0cd8eca99",
@@ -1247,11 +1359,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8311381db1e0b8e6",
@@ -1267,13 +1381,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "d5abe504e3cfbe35",
@@ -1289,13 +1405,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "fd9f4963104f0c1f",
@@ -1311,13 +1429,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "ec16297a11d9bf09",
@@ -1333,13 +1453,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4d1e2498d3def210",
@@ -1355,13 +1477,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "35a6cde87edb4d0e",
@@ -1377,11 +1501,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Dexter and the Moonrocks - THE 12 STEPS TOUR Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "d465e4e55fdee91e",
@@ -1397,13 +1523,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "822042633e4b2118",
@@ -1419,14 +1547,16 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Rock",
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fb63499130f07e5d",
@@ -1442,11 +1572,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a683aaa97ce05ec5",
@@ -1462,13 +1594,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "6352ebc9673d1b36",
@@ -1484,7 +1618,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -1492,7 +1626,9 @@
    ],
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "7186ea0d135dff9a",
@@ -1508,11 +1644,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "99e734e4b67eeee8",
@@ -1528,13 +1666,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "8996d1cc4f44c39c",
@@ -1550,7 +1690,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -1558,7 +1698,9 @@
    ],
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "00395a46a12140c2",
@@ -1574,13 +1716,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "51648e1616b246ac",
@@ -1596,13 +1740,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "800cc4472e18b5ab",
@@ -1618,11 +1764,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6f8571622144bfda",
@@ -1638,13 +1786,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "d2e26eb53a0b7a4c",
@@ -1660,13 +1810,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9b150bdfb5df52be",
@@ -1682,13 +1834,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "22dc109683a0b190",
@@ -1704,13 +1858,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "afe1508a5a0d9de7",
@@ -1726,13 +1882,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "7427f0bcd2140c13",
@@ -1748,13 +1906,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "a7df137ae0eb137c",
@@ -1770,13 +1930,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "26682308df877246",
@@ -1792,13 +1954,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "f4a4aeb915d725e9",
@@ -1814,13 +1978,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0124bc9e6ebf0396",
@@ -1836,13 +2002,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "b33659ac8c7dc90d",
@@ -1858,13 +2026,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Classical"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4774235851dba1e8",
@@ -1880,11 +2050,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Pretty Lights NYE 2026/2027 live at Mission Ballroom Doors open at 7:00 PM",
+   "image": null
   },
   {
    "id": "1116cea447dfa42a",
@@ -1900,13 +2072,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Boettcher Concert Hall in the Denver Performing Arts Complex",
    "genres": [
     "Classical"
    ],
-   "tags": null
+   "tags": null,
+   "about": "A Colorado cultural tradition returns featuring your symphony waltzing along with you into 2027! Start your celebration in style with the Colorado...",
+   "image": null
   },
   {
    "id": "e16c928cefba77a4",
@@ -1922,14 +2096,16 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "16th Street",
    "genres": null,
    "tags": [
     "Holiday",
     "Free"
-   ]
+   ],
+   "about": "For more than two decades, the city has been celebrating the new year with fireworks over downtown. There will be two free shows, 9 p.m. and midnight,...",
+   "image": null
   },
   {
    "id": "a43a1a55bb0aedb4",
@@ -1945,13 +2121,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "262a29c7e3e3ffd8",
@@ -1967,11 +2145,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "38dae119a7acd6d1",
@@ -1987,13 +2167,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Classical"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "399e2a75e806a59d",
@@ -2009,13 +2191,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "dec4bb6130aa636a",
@@ -2031,13 +2215,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "934167299683333d",
@@ -2053,11 +2239,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ff9731be6e97d1b1",
@@ -2073,13 +2261,15 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": [
     "Visit Denver"
    ],
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3362c5d31981fcd0",
@@ -2095,13 +2285,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "86e33c9e0b1f485e",
@@ -2117,11 +2309,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3d0bfb8e10be9664",
@@ -2137,13 +2331,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c63e7b8c91db2f1a",
@@ -2159,13 +2355,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4aef843e3f750b81",
@@ -2181,11 +2379,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "AEG Presents is thrilled to present YDG live at Mission Ballroom on January 9, 2027. Ages 16+ are welcome.",
+   "image": null
   },
   {
    "id": "8d6310561561903b",
@@ -2201,11 +2401,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "National Western Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "The National Western Stock Show, presented by CommonSpirit Health, is one of Colorado\u2019s preeminent tourist destinations. Held every January for 16...",
+   "image": null
   },
   {
    "id": "edc5fd5bc25596e3",
@@ -2221,11 +2423,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "53a0f74ff151d089",
@@ -2241,7 +2445,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -2249,7 +2453,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "89e7957c0ea46e6b",
@@ -2265,13 +2471,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "228aefe8b2698fa9",
@@ -2287,11 +2495,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ae213b5c0b1af6e4",
@@ -2307,11 +2517,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1db6aac02d34e808",
@@ -2327,11 +2539,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ac3ddfe2bc2b50a9",
@@ -2347,11 +2561,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "\u0141aszewo live at Mission Ballroom Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "444ce5be32c55967",
@@ -2367,7 +2583,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -2375,7 +2591,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "2167218243aec9a6",
@@ -2391,13 +2609,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "742c519b5b9f9db4",
@@ -2413,11 +2633,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "36856aa9ab6dd9b4",
@@ -2433,11 +2655,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "AEG Presents is thrilled to present EFFIN live at Mission Ballroom on Saturday, January 16, 2027. DOORS: 8:00PM l SHOW: 8:00PM",
+   "image": null
   },
   {
    "id": "1581db4d3e0c76d3",
@@ -2453,11 +2677,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bb96951616890434",
@@ -2473,13 +2699,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4ec721154c322065",
@@ -2495,11 +2723,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ian Asher live at Mission Ballroom! Ian Asher is one of the fastest growing DJs and electronic acts in the world right now, but it all began in a...",
+   "image": null
   },
   {
    "id": "3f2f03deb08beabc",
@@ -2515,11 +2745,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "City Park",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Join the Dr. Martin Luther King, Jr. Denver \"Marade,\" (march + parade), the only one of its kind in the nation. 2027 Theme: March on Until Victory is...",
+   "image": null
   },
   {
    "id": "c66bf8f8d449d00d",
@@ -2535,13 +2767,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2cf28e6eda6399c4",
@@ -2557,11 +2791,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": null,
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Mark your calendar for January 21\u201331, 2027, when the Sundance Film Festival will make its highly anticipated move to Boulder, Colorado! In the new...",
+   "image": null
   },
   {
    "id": "99ddba6f9fae446a",
@@ -2577,11 +2813,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "WonkyWilla - WONKARIA: Carnival of the Cosmos Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "d96a9ddf0004eb59",
@@ -2597,11 +2835,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "01277b018c955c90",
@@ -2617,13 +2857,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Get ready for an unforgettable night of music as Greensky Bluegrass takes the stage at The Mission Ballroom! Known for their innovative blend of...",
+   "image": null
   },
   {
    "id": "98d335a13cc0db0e",
@@ -2639,7 +2881,7 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "National Western Complex",
    "genres": [
@@ -2647,7 +2889,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": "Experience the excitement, pageantry, and rich heritage of Mexican Charrer\u00eda, Mexico's national equestrian sport. Witness skilled charros demonstrate...",
+   "image": null
   },
   {
    "id": "66296aafd6ab7f72",
@@ -2663,11 +2907,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "564fdee0e26bf3f4",
@@ -2683,13 +2929,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "41759c661795a88e",
@@ -2705,13 +2953,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "13a0a2685fce8afd",
@@ -2727,11 +2977,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0b80a9b3d0c8a8b3",
@@ -2747,11 +2999,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "542b0638bd38f2a0",
@@ -2767,13 +3021,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": "Catch legendary sonic pioneers STS9 as they bring their immersive, mind-bending live experience to Denver's state-of-the-art Mission Ballroom. With an...",
+   "image": null
   },
   {
    "id": "06ba8256d5edd785",
@@ -2789,11 +3045,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Ellie Caulkins Opera House",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Love against all odds. Travel to Renaissance Italy for Shakespeare\u2019s immortal tale of two lovers. The Colorado Ballet presents the Colorado premiere...",
+   "image": null
   },
   {
    "id": "0bde98544566fd00",
@@ -2809,13 +3067,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "de6c40e1f8033427",
@@ -2831,13 +3091,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2bc9e7d871b0a893",
@@ -2853,11 +3115,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "cc23732f2f1265ce",
@@ -2873,11 +3137,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f8693ed8dc9fda50",
@@ -2893,14 +3159,16 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Hip-hop & Rap",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7437042e6133a2b2",
@@ -2916,14 +3184,16 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Ball Arena",
    "genres": [
     "Hip-hop & Rap",
     "Latin"
    ],
-   "tags": null
+   "tags": null,
+   "about": "\u00a1Rep\u00f3rtense, Denver! Pidieron m\u00e1s fechas y m\u00e1s ciudades. Y ahora por petici\u00f3n popular, Don Omar, El Rey del Reggaeton, llega a Denver con The Last...",
+   "image": null
   },
   {
    "id": "a56adfdc68fa556d",
@@ -2939,11 +3209,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c9f31cf76d27fb98",
@@ -2959,11 +3231,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ab3e603e6a615692",
@@ -2979,13 +3253,15 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": [
     "Visit Denver"
    ],
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bdabfc619c0bc5da",
@@ -3001,11 +3277,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Lumasi & Chmura with Mindex, Ferrofluid, Test Kit, and Air Castles Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "b4e7e1ad5cabaab3",
@@ -3021,11 +3299,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0ae56bfbed2ff9a8",
@@ -3041,13 +3321,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "476a6c61e750c7db",
@@ -3063,7 +3345,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -3071,7 +3353,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "013c8d3213d07482",
@@ -3087,11 +3371,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "87031c4cc05711bb",
@@ -3107,11 +3393,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a2e5e5c63e234da3",
@@ -3127,11 +3415,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "AEG Presents is thrilled to present KREAM live at Mission Ballroom on February 12, 2027. Doors 8:00pm | Show 9:00pm",
+   "image": null
   },
   {
    "id": "1a1245cf06488f0e",
@@ -3147,13 +3437,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "744d4a74d73bcff0",
@@ -3169,13 +3461,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0646d1ef4ba8cadf",
@@ -3191,11 +3485,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "SoDown - The SoDown Picture Show live at the Mission Ballroom Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "31ec85ff2c692617",
@@ -3211,11 +3507,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f4a0bbd520421f6a",
@@ -3231,13 +3529,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "The Mission Ballroom",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Dylan Scott - Dear Big City Tour with Graham Barham, and Cody Lohden Mission Ballroom, Denver, CO, United States | Ages: 16 & Over",
+   "image": null
   },
   {
    "id": "408c5664d0591275",
@@ -3253,11 +3553,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "558d4e9bf7713481",
@@ -3273,11 +3575,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a01e4156948b48be",
@@ -3293,11 +3597,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts (DCPA)",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Join the Denver Center Theatre Company for the annual Colorado New Play Summit, where new works are shaped in real time. Your presence and response...",
+   "image": null
   },
   {
    "id": "1c67a260268b0c4d",
@@ -3313,11 +3619,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e5658b798eb77308",
@@ -3333,11 +3641,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "30a4f755aa31e03d",
@@ -3353,11 +3663,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2d85b8be25bfeabb",
@@ -3373,11 +3685,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8482f3fdf999a5a0",
@@ -3393,11 +3707,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bfe0c324651af390",
@@ -3413,11 +3729,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6264b2f5dc0a7fb2",
@@ -3433,11 +3751,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7e8e1a2b53373833",
@@ -3453,11 +3773,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "751b6006f5633121",
@@ -3473,11 +3795,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0de21105efe2e8f1",
@@ -3493,11 +3817,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5966292cfe892d49",
@@ -3513,11 +3839,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "58863aa82ee4abdc",
@@ -3533,11 +3861,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7a4b01a50196ca6f",
@@ -3553,13 +3883,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3f02c85a66f3b590",
@@ -3575,11 +3907,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3863e1cfbc8f8280",
@@ -3595,7 +3929,7 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
@@ -3603,7 +3937,9 @@
     "Hip-hop & Rap",
     "R&B & Soul"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1d6965099738bad3",
@@ -3619,11 +3955,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Historic Denver Coliseum",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "The heritage of American Indians has been celebrated in Denver every year at the Denver March Powwow, one of the largest events of its kind in the...",
+   "image": null
   },
   {
    "id": "3bb71c77bb776072",
@@ -3639,13 +3977,15 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "81bc36616cbd31c1",
@@ -3661,11 +4001,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "df3d484095a6fa27",
@@ -3681,11 +4023,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "64f8e138a3c1d842",
@@ -3701,11 +4045,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0e67b2d9d81042e5",
@@ -3721,11 +4067,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "14abcf996a6b5a51",
@@ -3741,11 +4089,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2c6907c5dc4d0062",
@@ -3761,11 +4111,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7460518e72ff9d17",
@@ -3781,11 +4133,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6ac4c9de957ee547",
@@ -3801,11 +4155,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e15da31a0ad22cdb",
@@ -3821,14 +4177,16 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": [
     "Rock",
     "Pop"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "18dc7a55e9ae5b8c",
@@ -3844,11 +4202,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "06308f277e01630f",
@@ -3864,11 +4224,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b85d7cd1f9385b2d",
@@ -3884,13 +4246,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c29ab0fabdc62706",
@@ -3906,11 +4270,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e169d0f1bdb94942",
@@ -3926,11 +4292,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3ceb5db0ee104a16",
@@ -3946,11 +4314,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "93734e0280e5dff5",
@@ -3966,13 +4336,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4746da1604574477",
@@ -3988,11 +4360,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9de999fab7609823",
@@ -4008,13 +4382,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d3e89e83dc98c17e",
@@ -4030,11 +4406,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fb614d6de6e912a9",
@@ -4050,11 +4428,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ef6faceec79e4a07",
@@ -4070,11 +4450,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ca2bdd07dcaa26d3",
@@ -4090,14 +4472,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "88a72ffb140c2b8f",
@@ -4113,11 +4497,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3b2ebeefa53072fa",
@@ -4133,14 +4519,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c953e36f2a0dc1dd",
@@ -4156,11 +4544,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5d0d3371e952335d",
@@ -4176,14 +4566,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9bb5bac94d10b090",
@@ -4199,11 +4591,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4e793e7cda785faa",
@@ -4219,11 +4613,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c41179f225434b7d",
@@ -4239,14 +4635,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d6c2c89da1af1858",
@@ -4262,11 +4660,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8ac201bd327454f4",
@@ -4282,11 +4682,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a24af1ae69e60921",
@@ -4302,13 +4704,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d11cbf861f502e3d",
@@ -4324,11 +4728,13 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Various Locations",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "We\u2019re back in Denver, CO, for our 13th annual international television festival! SeriesFest is an award-winning festival dedicated to showcasing the...",
+   "image": null
   },
   {
    "id": "f80e8d8cca1a1ecf",
@@ -4344,13 +4750,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Folk & Americana"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "84c157f8be503b93",
@@ -4366,11 +4774,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b13f693d4cf3c28a",
@@ -4386,11 +4796,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "09f8935b800eed62",
@@ -4406,7 +4818,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -4416,7 +4828,9 @@
    ],
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "a4ad872178c672c2",
@@ -4432,11 +4846,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3ab6e51f601f949c",
@@ -4452,11 +4868,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "32e786f5fc5c7ccf",
@@ -4472,13 +4890,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6d406aabe6c90975",
@@ -4494,11 +4914,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f21c849c210888b5",
@@ -4514,11 +4936,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e745f79c240844e6",
@@ -4534,11 +4958,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "378252e39c50394e",
@@ -4554,11 +4980,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3bcf51ffdadd9f3a",
@@ -4574,11 +5002,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "52556670f8c6e2eb",
@@ -4594,14 +5024,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Pop"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9290da914ace6c92",
@@ -4617,11 +5049,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "98994679e601a49e",
@@ -4637,11 +5071,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8d7b173af94e5d7d",
@@ -4657,13 +5093,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "37b0c151d93b6a01",
@@ -4679,13 +5117,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8101e7e38e55e5d4",
@@ -4701,13 +5141,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b43335224cf05c96",
@@ -4723,13 +5165,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "838334d9905c657a",
@@ -4745,14 +5189,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d33f4518ac9122d3",
@@ -4768,11 +5214,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "14aa5827748bdc18",
@@ -4788,11 +5236,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8f1b5af44f42cd47",
@@ -4808,11 +5258,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0aac2fb601bb54a1",
@@ -4828,13 +5280,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4d1b5dd8c44c8b09",
@@ -4850,13 +5304,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "11958de17b62a790",
@@ -4872,13 +5328,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4ec78ef95f6d07d5",
@@ -4894,11 +5352,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4246be0820a794ae",
@@ -4914,13 +5374,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "91d96fa695534f31",
@@ -4936,13 +5398,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e405b37b530091f2",
@@ -4958,13 +5422,15 @@
    "source_page": "https://www.denver.org/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Auraria Campus \u2014 Tivoli Quad",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": "Get ready for the ultimate celebration of the outdoor industry at Outside Days! Experience three action-packed days featuring world-class live...",
+   "image": null
   },
   {
    "id": "d8fc02938fc0a4a3",
@@ -4980,11 +5446,13 @@
    "source_page": "https://www.cervantesmasterpiece.com/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Cervantes' Masterpiece Ballroom",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "49aaf38ad636799e",
@@ -5000,13 +5468,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Folk & Americana"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0cf515c68029c571",
@@ -5022,11 +5492,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bb28676fa6f87ab8",
@@ -5042,11 +5514,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "972409a4853732b7",
@@ -5062,13 +5536,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2594a92bf83cef22",
@@ -5084,13 +5560,15 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d9470797c639c2dc",
@@ -5106,14 +5584,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock",
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "53d199edc2fbce45",
@@ -5129,7 +5609,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5137,7 +5617,9 @@
     "Hip-hop & Rap",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2070abe40ee5e5f6",
@@ -5153,7 +5635,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5161,7 +5643,9 @@
     "Pop",
     "Folk & Americana"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b294531cff019057",
@@ -5177,7 +5661,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5185,7 +5669,9 @@
     "Pop",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "992fca08dc4f22cf",
@@ -5201,11 +5687,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "367311ed611f82f5",
@@ -5221,14 +5709,16 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "R&B & Soul",
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fcc6213c7d2d89b4",
@@ -5244,11 +5734,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "df80256252acf179",
@@ -5264,11 +5756,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6e2a62c970eecd17",
@@ -5284,11 +5778,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d209c375ed56216b",
@@ -5304,11 +5800,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "043195c31347ddc5",
@@ -5324,7 +5822,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5332,7 +5830,9 @@
     "R&B & Soul",
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9e806d7df0d6de4a",
@@ -5348,7 +5848,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5357,7 +5857,9 @@
     "R&B & Soul",
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8bbc27b0b2aebe3f",
@@ -5373,7 +5875,7 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
@@ -5382,7 +5884,9 @@
     "R&B & Soul",
     "Jazz & Blues"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "91e0d418f7aa5297",
@@ -5398,11 +5902,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f446a1bcadd0e261",
@@ -5418,11 +5924,13 @@
    "source_page": "https://www.denvercenter.org/tickets-events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Denver Center for the Performing Arts",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2a04fcd2140a604a",
@@ -5438,11 +5946,13 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "df0c5d61ece9d367",
@@ -5458,204 +5968,206 @@
    "source_page": "https://www.redrocksonline.com/events/",
    "status": "new",
    "first_seen": "2026-11-28T22:48",
-   "checked": "2026-11-28T22:48",
+   "checked": "2026-11-28T23:06",
    "also_on": null,
    "place": "Red Rocks Amphitheatre",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   }
  ],
  "places": [
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "16th Street",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "417 S. Broadway",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Auraria Campus \u2014 Tivoli Quad",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Ball Arena",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Boettcher Concert Hall in the Denver Performing Arts Complex",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
-   "name": "Cervantes' Masterpiece Ballroom",
    "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
+   "name": "Cervantes' Masterpiece Ballroom",
    "sources": [
     "Cervantes' Masterpiece Ballroom"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "City Park",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Cleo Parker Robinson Dance",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Colorado History Museum (formerly History Colorado Center)",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Denver Art Museum",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Denver Botanic Gardens",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
-   "name": "Denver Center for the Performing Arts",
    "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
+   "name": "Denver Center for the Performing Arts",
    "sources": [
     "Denver Center for the Performing Arts"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Denver Center for the Performing Arts (DCPA)",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Denver Zoo Conservation Alliance",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Downtown Denver",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Ellie Caulkins Opera House",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Historic Denver Coliseum",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "National Western Center",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "National Western Complex",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
-   "name": "Red Rocks Amphitheatre",
    "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
+   "name": "Red Rocks Amphitheatre",
    "sources": [
     "Red Rocks Amphitheatre"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Saint John's Cathedral",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "The Mission Ballroom",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
+   "first_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
    "name": "Various Locations",
-   "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
    "sources": [
     "Visit Denver"
    ]
   },
   {
-   "name": "Various viewing locations",
    "first_seen": "2026-11-28T22:48",
-   "last_seen": "2026-11-28T22:48",
+   "last_seen": "2026-11-28T23:06",
+   "name": "Various viewing locations",
    "sources": [
     "Visit Denver"
    ]

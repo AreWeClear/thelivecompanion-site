@@ -1,6 +1,6 @@
 {
  "city": "Providence",
- "built": "2026-11-29T00:55",
+ "built": "2026-11-29T01:07",
  "sources": [
   {
    "source": "Providence Performing Arts Center",
@@ -60,13 +60,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": [
     "Electronic & Dance"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Getties and The Nest Presents\u2026 FLYIN SOUTH w/ D-Program DJ Hello junc-o Green Dream (itzyBitzy B2B DJ Proto) Tra$h Baby ReVaz3 Tickets cash only night of $20 18+",
+   "image": null
   },
   {
    "id": "c583b1e9573214ef",
@@ -82,11 +84,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9b7ef419340c3497",
@@ -102,11 +106,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d5992f85034d496e",
@@ -122,11 +128,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "441f19222fad9938",
@@ -142,11 +150,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "acd7af87c7066c0f",
@@ -162,11 +172,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Rafi Gonzalez is a nationally touring stand-up comedian from Western Mass by way of Puerto Rico, known for his sharp storytelling, relatable humor, and high-energy stage presence. He has appeared at the Netflix Is a Joke Festival and on HBO Max\u2019s Ha Comedy Festival, was a\u2026",
+   "image": null
   },
   {
    "id": "bbfce26a85a9cdef",
@@ -182,14 +194,16 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
    "tags": [
     "Tribute",
     "Free"
-   ]
+   ],
+   "about": "DO NOT BRING YOUR PHONE OR SMARTWATCHThis event will be a phone-free experience. Use of phones, smart watches and accessories, will not be permitted in the performance space.Upon arrival at the venue, all phones, smart watches and accessories will be secured in individual Yondr\u2026",
+   "image": null
   },
   {
    "id": "79e91c5a114935cf",
@@ -205,14 +219,16 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
    "tags": [
     "Tribute",
     "Free"
-   ]
+   ],
+   "about": "DO NOT BRING YOUR PHONE OR SMARTWATCHThis event will be a phone-free experience. Use of phones, smart watches and accessories, will not be permitted in the performance space.Upon arrival at the venue, all phones, smart watches and accessories will be secured in individual Yondr\u2026",
+   "image": null
   },
   {
    "id": "36b43730a33a7cb0",
@@ -228,11 +244,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "145b91e4354def12",
@@ -248,7 +266,7 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": [
@@ -256,7 +274,9 @@
     "Pop",
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Fete Music Hall and The Bowery Presents\u2026 Turnover Down On Earth Tour w/ Nothing & Trauma Ray Tickets $39.50 ADV | $45 DOS Doors 6:30 | Show 7:30 All Ages",
+   "image": null
   },
   {
    "id": "b5190daa0c18fb52",
@@ -272,11 +292,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6a19b380bc345d52",
@@ -292,11 +314,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Colin Armstrong is quickly becoming one of comedy's names to watch. Born and raised in New Jersey, Colin's sharp, relatable humor has earned him a devoted following. His viral comedy videos have amassed tens of millions of views across social media. He's been featured on\u2026",
+   "image": null
   },
   {
    "id": "33ff0142c29c3a5a",
@@ -312,11 +336,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Actress and comedian Janeane Garofalo has been an American institution since she burst on the scene in 1992.Janeane has had many memorable and critically acclaimed roles in films such as \"The Truth About Cats and Dogs,\" \u201cWet Hot American Summer,\u201d \u201cRatatouille,\u201d \"Steal This\u2026",
+   "image": null
   },
   {
    "id": "260268facd20022d",
@@ -332,11 +358,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d4f8332e3cf02a88",
@@ -352,13 +380,15 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "270ca2bfa02f886c",
@@ -374,11 +404,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4e516f1178112b86",
@@ -394,11 +426,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Actress and comedian Janeane Garofalo has been an American institution since she burst on the scene in 1992.Janeane has had many memorable and critically acclaimed roles in films such as \"The Truth About Cats and Dogs,\" \u201cWet Hot American Summer,\u201d \u201cRatatouille,\u201d \"Steal This\u2026",
+   "image": null
   },
   {
    "id": "c3977c1d9059c2bd",
@@ -414,11 +448,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2a007e37720c0e29",
@@ -434,11 +470,13 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Club Night: Bianca Oblivion w/ Glowworm, S\u00e9ga Genn and Red Dawn Tickets: Early Bird $10 | GA $20 | DOS $30 Doors at 9pm 21+",
+   "image": null
   },
   {
    "id": "0e8d8c23ff603cd3",
@@ -454,11 +492,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "69df8d17c36861e1",
@@ -474,11 +514,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "abc5c3eaf42e926b",
@@ -494,11 +536,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sarper G\u00fcven Live at Comedy Connection | December 5Sarper G\u00fcven brings his stand-up to Comedy Connection in Rhode Island on December 5. Best known to fans as a star of the reality series 90 Day Fianc\u00e9, Sarper is a Turkish stand-up comedian who has headlined more than 150 shows\u2026",
+   "image": null
   },
   {
    "id": "f5eb2eba9a744506",
@@ -514,11 +558,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "725ce2fe1003ed72",
@@ -534,11 +580,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sarper G\u00fcven Live at Comedy Connection | December 5Sarper G\u00fcven brings his stand-up to Comedy Connection in Rhode Island on December 5. Best known to fans as a star of the reality series 90 Day Fianc\u00e9, Sarper is a Turkish stand-up comedian who has headlined more than 150 shows\u2026",
+   "image": null
   },
   {
    "id": "17dfee5304ae23dd",
@@ -554,11 +602,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4bb70ca90f361d1b",
@@ -574,11 +624,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5b38817e72372e34",
@@ -594,13 +646,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "Fete Music Hall and Tight Crew Presents\u2026 The Tightmare Before Christmas 2026 Tickets: $20 Early Bird $25 Tier 2 $30 Tier 3 $35 Tier 4 $40 Tier 5 $50 DOS $30 Black Friday (11/27/2026 - 11/30/2026) Doors and Show 6:00 PM All Ages",
+   "image": null
   },
   {
    "id": "620f2479f06754b8",
@@ -616,11 +670,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "229f436065a41c85",
@@ -636,11 +692,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Actress and comedian Janeane Garofalo has been an American institution since she burst on the scene in 1992.Janeane has had many memorable and critically acclaimed roles in films such as \"The Truth About Cats and Dogs,\" \u201cWet Hot American Summer,\u201d \u201cRatatouille,\u201d \"Steal This\u2026",
+   "image": null
   },
   {
    "id": "ce61675dc836eb4e",
@@ -656,11 +714,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "11391143f48df5a4",
@@ -676,11 +736,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Actress and comedian Janeane Garofalo has been an American institution since she burst on the scene in 1992.Janeane has had many memorable and critically acclaimed roles in films such as \"The Truth About Cats and Dogs,\" \u201cWet Hot American Summer,\u201d \u201cRatatouille,\u201d \"Steal This\u2026",
+   "image": null
   },
   {
    "id": "32e6bec448962464",
@@ -696,11 +758,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2be85b4f6307f595",
@@ -716,11 +780,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "044c715fe6840fdb",
@@ -736,11 +802,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e1c7029f57d94d31",
@@ -756,11 +824,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "847f60c56d0d78eb",
@@ -776,11 +846,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Tommy Pope is a comedian, writer and actor originally from Philadelphia, PA. He is a Series Regular on Netflix's TIRES, co-host of the podcast STUFF ISLAND, and host of the YouTube series LOOK AT DISH. He was a recurring character on the sketch comedy series GILLY & KEEVES and\u2026",
+   "image": null
   },
   {
    "id": "c0870f265a078505",
@@ -796,11 +868,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "43885c3ecb31224f",
@@ -816,11 +890,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e42c61c33a8b4024",
@@ -836,11 +912,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Jerry Wayne Longmire is a veteran stand-up comic, original viral content creator, and well-known internet personality. A seasoned performer based out of Houston, Jerry performs for the troops overseas, delivers dynamic sets in intimate comedy club settings and theater venues\u2026",
+   "image": null
   },
   {
    "id": "fa7e31e4a09cab31",
@@ -856,11 +934,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0b6f06eb1751ab71",
@@ -876,11 +956,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ryan Long is a comedian, podcaster, and filmmaker originally from Toronto who has amassed billions of views across his viral sketches, street interviews, and stand-up specials. He is the host of the hit podcast The Boyscast with Ryan Long, and has been featured on Netflix, NBC,\u2026",
+   "image": null
   },
   {
    "id": "d525c6c0885be3d4",
@@ -896,11 +978,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ccb84de6209ec713",
@@ -916,14 +1000,16 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": [
     "Pop",
     "Hip-hop & Rap"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "84b24b07ccbb7726",
@@ -939,13 +1025,15 @@
    "source_page": "https://waterfire.org/schedule/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "WaterFire, Downtown Providence",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "3a4dd38f215aedae",
@@ -961,11 +1049,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fc9e92d8f846197d",
@@ -981,11 +1071,13 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Getties Presents \u2026 Second Wind Tickets $20 ADV | $25 DOS | $5 off for patrons 21-25 years old Doors at 7pm | Show at 8pm 21+",
+   "image": null
   },
   {
    "id": "f1fbb54b7cacad1a",
@@ -1001,7 +1093,7 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": [
@@ -1009,7 +1101,9 @@
    ],
    "tags": [
     "Free"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "179fea0138ea7a95",
@@ -1025,11 +1119,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ryan Long is a comedian, podcaster, and filmmaker originally from Toronto who has amassed billions of views across his viral sketches, street interviews, and stand-up specials. He is the host of the hit podcast The Boyscast with Ryan Long, and has been featured on Netflix, NBC,\u2026",
+   "image": null
   },
   {
    "id": "5266fb5908a8a17c",
@@ -1045,11 +1141,13 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "P0RTAL Presents\u2026 Club Night: DARWIN w/ Terraphorm, Xen Chron & audiofields Tickets: Early Bird $10 | GA $20 | Door $30 Doors at 9pm 21+",
+   "image": null
   },
   {
    "id": "7b2953151539fd96",
@@ -1065,11 +1163,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ryan Long is a comedian, podcaster, and filmmaker originally from Toronto who has amassed billions of views across his viral sketches, street interviews, and stand-up specials. He is the host of the hit podcast The Boyscast with Ryan Long, and has been featured on Netflix, NBC,\u2026",
+   "image": null
   },
   {
    "id": "ec3bce2e0e736176",
@@ -1085,11 +1185,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1678909845dcbc77",
@@ -1105,13 +1207,15 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4f30889fbbef9296",
@@ -1127,14 +1231,16 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 (Entrance at back of building on Lucie Way)",
    "genres": null,
    "tags": [
     "Holiday",
     "Free"
-   ]
+   ],
+   "about": "Join Camp Kaleidoscope at AS220 Community Studios for free/by-donation Saturday workshops. All are welcome; these are not drop-off events. Celebrate the holidays with a winter fairy wand! Decorate with beads, buttons, charms, and other treasures. No registration required Free /\u2026",
+   "image": null
   },
   {
    "id": "0265483bc88f6bc9",
@@ -1150,11 +1256,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ed14643a6dc60854",
@@ -1170,11 +1278,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ryan Long is a comedian, podcaster, and filmmaker originally from Toronto who has amassed billions of views across his viral sketches, street interviews, and stand-up specials. He is the host of the hit podcast The Boyscast with Ryan Long, and has been featured on Netflix, NBC,\u2026",
+   "image": null
   },
   {
    "id": "618278c9699ba69c",
@@ -1190,11 +1300,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Ryan Long is a comedian, podcaster, and filmmaker originally from Toronto who has amassed billions of views across his viral sketches, street interviews, and stand-up specials. He is the host of the hit podcast The Boyscast with Ryan Long, and has been featured on Netflix, NBC,\u2026",
+   "image": null
   },
   {
    "id": "d13d529ace97a503",
@@ -1210,11 +1322,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c7c95a2ced5f5ca2",
@@ -1230,13 +1344,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "dc188cbf94ab81ec",
@@ -1252,13 +1368,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "81c66ba3647fa511",
@@ -1274,13 +1392,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "The Lounge Presents\u2026 The Empire Revue presents Its Annual Holiday Spectacular The Warm Fuzzy Show With Special Guest Host Krampus! Tickts $20 Doors at 7pm | Show 7:20pm All Ages",
+   "image": null
   },
   {
    "id": "8d63cc70a3c6b625",
@@ -1296,11 +1416,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "88fa35349153347b",
@@ -1316,11 +1438,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Fuentes is a high-energy stand-up comedian whose sharp storytelling have made him a standout both on stage and online. Drawing from his time in the United States military, family life, unique upbringing and observation, Fuentes delivers raw, relatable comedy that\u2026",
+   "image": null
   },
   {
    "id": "3811c6407bbc0962",
@@ -1336,11 +1460,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1af760566859bcc0",
@@ -1356,11 +1482,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6714455ac7d3182c",
@@ -1376,11 +1504,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Main Stage",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a0b7b5e21321b9bc",
@@ -1396,13 +1526,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "cab3453ff7c45156",
@@ -1418,11 +1550,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Leah Rudick is a Los Angeles based comedian known for her viral original characters including Wealthy Woman, Joannie, and Love Coach. Rudick has built a devoted fanbase of nearly 2 million followers across socials with her signature \u2018weird girl\u2019 comedy. Deadline named Leah as a\u2026",
+   "image": null
   },
   {
    "id": "825aa59dc90b1d77",
@@ -1438,11 +1572,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "12f3eabc1fa7477f",
@@ -1458,11 +1594,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5c18805cbadd8ce9",
@@ -1478,13 +1616,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "5f02e19060d5987a",
@@ -1500,11 +1640,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Peter Revello is a stand-up comedian, actor, and writer based in New York City. Born and raised in Staten Island, Peter is a true product of the borough, and his New York roots run through everything he does on stage, on screen, and on the page.Because Peter is one of the few\u2026",
+   "image": null
   },
   {
    "id": "7433f554f1159f8d",
@@ -1520,11 +1662,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "52a7db2bb9fc8a7b",
@@ -1540,11 +1684,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Peter Revello is a stand-up comedian, actor, and writer based in New York City. Born and raised in Staten Island, Peter is a true product of the borough, and his New York roots run through everything he does on stage, on screen, and on the page.Because Peter is one of the few\u2026",
+   "image": null
   },
   {
    "id": "359bfbf121282beb",
@@ -1560,11 +1706,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5ad52a56eab95de3",
@@ -1580,7 +1728,7 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": [
@@ -1588,7 +1736,9 @@
    ],
    "tags": [
     "Free"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "4e06ec663e1df531",
@@ -1604,11 +1754,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "06ba4c288639d976",
@@ -1624,13 +1776,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "43db2b3ddbc71dd6",
@@ -1646,11 +1800,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Aging DisgracefullyStarring Doreen CollinsNow in its eighth year, Aging Disgracefully is the comedy revue about the perks and pitfalls of growing older, created by Rhode Island Comedy Hall of Fame inductees Doreen Collins and Charlie Hall.This year\u2019s show goes on in loving\u2026",
+   "image": null
   },
   {
    "id": "d96e18e57054b6a8",
@@ -1666,13 +1822,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "924b15f8975c4fe4",
@@ -1688,13 +1846,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music Hall",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": "The Lounge Presents\u2026 Winter Solstice: with HAXEN, PRAYER POSITION, MALACATH, INFERNAL OCCULT & THE ORACLE Tickets $20 Doors at 7pm | Show at 8pm 21+",
+   "image": null
   },
   {
    "id": "43d322675f9127ec",
@@ -1710,14 +1870,16 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": [
     "Metal & Punk",
     "Classical"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5917ec759bd32c55",
@@ -1733,11 +1895,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Peter Revello is a stand-up comedian, actor, and writer based in New York City. Born and raised in Staten Island, Peter is a true product of the borough, and his New York roots run through everything he does on stage, on screen, and on the page.Because Peter is one of the few\u2026",
+   "image": null
   },
   {
    "id": "85e6ea243301573f",
@@ -1753,11 +1917,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f3c3c6f43b7da158",
@@ -1773,11 +1939,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Peter Revello is a stand-up comedian, actor, and writer based in New York City. Born and raised in Staten Island, Peter is a true product of the borough, and his New York roots run through everything he does on stage, on screen, and on the page.Because Peter is one of the few\u2026",
+   "image": null
   },
   {
    "id": "260bec0373efb76d",
@@ -1793,11 +1961,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "17eb2b90ebcf430b",
@@ -1813,13 +1983,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "b4d9015cfdf4045f",
@@ -1835,11 +2007,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "adf37b5c237b5b74",
@@ -1855,11 +2029,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8c870cc3361b8f65",
@@ -1875,13 +2051,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "b84a23b279ca992f",
@@ -1897,11 +2075,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7d060063530d906f",
@@ -1917,13 +2097,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "276586095bcf47d7",
@@ -1939,13 +2121,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "c2c910c4809d3f57",
@@ -1961,13 +2145,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "cd64c12735c93e7f",
@@ -1983,13 +2169,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "6fc3a9dfff0e33b0",
@@ -2005,11 +2193,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "98ecaacdca934537",
@@ -2025,11 +2215,13 @@
    "source_page": "https://waterfire.org/schedule/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "WaterFire, Downtown Providence",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "cb2e78d800441822",
@@ -2045,11 +2237,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Gary Simons Live at Comedy Connection | January 7Gary Simons brings his stand-up to Comedy Connection in Rhode Island on January 7. Raised in Connecticut and now based in New York City, Gary is a comedian, writer, and actor known for his inviting narrative style and witty,\u2026",
+   "image": null
   },
   {
    "id": "bc60661ee1de5324",
@@ -2065,11 +2259,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "57d442e72b1fcfc6",
@@ -2085,11 +2281,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Shayne Smith is a Utah-born comedian, writer, podcaster, and musician whose raw, story-driven comedy has earned him a devoted following. After launching his stand-up career in 2014, he quickly amassed accolades including runner-up in Wiseguys' 2015 \"Funniest Person in Utah\"\u2026",
+   "image": null
   },
   {
    "id": "e32c12eeb05447f8",
@@ -2105,11 +2303,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Shayne Smith is a Utah-born comedian, writer, podcaster, and musician whose raw, story-driven comedy has earned him a devoted following. After launching his stand-up career in 2014, he quickly amassed accolades including runner-up in Wiseguys' 2015 \"Funniest Person in Utah\"\u2026",
+   "image": null
   },
   {
    "id": "faa94ba2130b5237",
@@ -2125,11 +2325,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2384d0b23c53902c",
@@ -2145,11 +2347,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bc7536490a2f451d",
@@ -2165,11 +2369,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f2fefc667e2854b8",
@@ -2185,11 +2391,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fa03949c66f00380",
@@ -2205,11 +2413,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Shayne Smith is a Utah-born comedian, writer, podcaster, and musician whose raw, story-driven comedy has earned him a devoted following. After launching his stand-up career in 2014, he quickly amassed accolades including runner-up in Wiseguys' 2015 \"Funniest Person in Utah\"\u2026",
+   "image": null
   },
   {
    "id": "4bc7ca8141377135",
@@ -2225,11 +2435,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Shayne Smith is a Utah-born comedian, writer, podcaster, and musician whose raw, story-driven comedy has earned him a devoted following. After launching his stand-up career in 2014, he quickly amassed accolades including runner-up in Wiseguys' 2015 \"Funniest Person in Utah\"\u2026",
+   "image": null
   },
   {
    "id": "c6ef26d8602248c8",
@@ -2245,11 +2457,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b2aa4f91ebe518ab",
@@ -2265,11 +2479,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9de86dc059ecde2e",
@@ -2285,11 +2501,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f43309c88325c97e",
@@ -2305,11 +2523,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e09d3cb409243645",
@@ -2325,11 +2545,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "77cc6ad4845e97ae",
@@ -2345,11 +2567,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he\u2019s a comedian\u2019s comedian and a fan\u2026",
+   "image": null
   },
   {
    "id": "de4aa3a1a81167f7",
@@ -2365,11 +2589,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he\u2019s a comedian\u2019s comedian and a fan\u2026",
+   "image": null
   },
   {
    "id": "0aff5db872273980",
@@ -2385,11 +2611,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2004d5d113678a0c",
@@ -2405,11 +2633,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5ce850aa9c1f263d",
@@ -2425,11 +2655,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he\u2019s a comedian\u2019s comedian and a fan\u2026",
+   "image": null
   },
   {
    "id": "65617712eac134dd",
@@ -2445,11 +2677,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he\u2019s a comedian\u2019s comedian and a fan\u2026",
+   "image": null
   },
   {
    "id": "a235332eb57c5b08",
@@ -2465,11 +2699,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5aa35ef750c10aa3",
@@ -2485,11 +2721,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedian Brian Bates worked for nearly 20 years in corporate America until at the age of 43, he gave up his day job to pivot into a career as a stand-up comedian. Since then, the Nashville based comic has been touring the country performing at comedy clubs, theaters, corporate\u2026",
+   "image": null
   },
   {
    "id": "26a908f22529216d",
@@ -2505,11 +2743,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c7e9f705cf52f317",
@@ -2525,11 +2765,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Martin Amini is a standup comic based in Los Angeles, California and born and raised in Silver Spring, Maryland. Martin draws comedic inspiration from his diverse heritage, crafting a unique blend of humor that resonates universally. Growing up with an Iranian father and a\u2026",
+   "image": null
   },
   {
    "id": "d7391e36a3b57c9d",
@@ -2545,11 +2787,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "baa877aa7c55fa8f",
@@ -2565,11 +2809,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Martin Amini is a standup comic based in Los Angeles, California and born and raised in Silver Spring, Maryland. Martin draws comedic inspiration from his diverse heritage, crafting a unique blend of humor that resonates universally. Growing up with an Iranian father and a\u2026",
+   "image": null
   },
   {
    "id": "7740db878e52969b",
@@ -2585,11 +2831,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Martin Amini is a standup comic based in Los Angeles, California and born and raised in Silver Spring, Maryland. Martin draws comedic inspiration from his diverse heritage, crafting a unique blend of humor that resonates universally. Growing up with an Iranian father and a\u2026",
+   "image": null
   },
   {
    "id": "43da590e6652de05",
@@ -2605,11 +2853,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3ee43d0ef6f3a824",
@@ -2625,11 +2875,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0535ec43a9c9cfe2",
@@ -2645,13 +2897,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music Hall",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Fete Music Hall & The Bowery Presents\u2026 THURSDAY w/ Titus Andronicus Tickets $30 ADV | $35 ADV Doors at 6:30 | Show at 7:30 All Ages",
+   "image": null
   },
   {
    "id": "8c54266280d2f4c6",
@@ -2667,11 +2921,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Martin Amini is a standup comic based in Los Angeles, California and born and raised in Silver Spring, Maryland. Martin draws comedic inspiration from his diverse heritage, crafting a unique blend of humor that resonates universally. Growing up with an Iranian father and a\u2026",
+   "image": null
   },
   {
    "id": "416d0b96d0669103",
@@ -2687,11 +2943,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Martin Amini is a standup comic based in Los Angeles, California and born and raised in Silver Spring, Maryland. Martin draws comedic inspiration from his diverse heritage, crafting a unique blend of humor that resonates universally. Growing up with an Iranian father and a\u2026",
+   "image": null
   },
   {
    "id": "6288652fc35df6c4",
@@ -2707,11 +2965,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "37b797d93f12ff38",
@@ -2727,11 +2987,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e4a53178ddfdd5bc",
@@ -2747,11 +3009,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "A Seattle native now suffering in Southern California, Dustin Nickerson is an in demand comic on the rise. In 2020, he released his debut comedy special Overwhelmed which is currently one of the highest rated specials on Amazon Prime Video.In addition, he's been featured on The\u2026",
+   "image": null
   },
   {
    "id": "a25966ca6e243521",
@@ -2767,11 +3031,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d0642f4e3ef2ab38",
@@ -2787,11 +3053,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e1596a730f6160d8",
@@ -2807,11 +3075,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Chris Franjola is a writer/comedian who can currently be heard hosting his highly successful podcast, Cover To Cover With Chris Franjola (over 1500 5 star iTunes reviews & Top 50 iTunes Comedy podcasts) also he\u2019s a frequent contributor on Heather McDonald\u2019s wildly successful\u2026",
+   "image": null
   },
   {
    "id": "922163234187c865",
@@ -2827,11 +3097,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4df696fc985a0297",
@@ -2847,11 +3119,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "William Flournoy Montgomery is an American comedian currently residing in Austin Texas. He is known as the longest running regular on the #1 live podcast in the world Kill Tony. William regularly features around the United States for Tony Hinchcliffe and Duncan Trussell. The\u2026",
+   "image": null
   },
   {
    "id": "a4bfdd8b2dc253a8",
@@ -2867,11 +3141,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c4468a819bc973fa",
@@ -2887,11 +3163,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "William Flournoy Montgomery is an American comedian currently residing in Austin Texas. He is known as the longest running regular on the #1 live podcast in the world Kill Tony. William regularly features around the United States for Tony Hinchcliffe and Duncan Trussell. The\u2026",
+   "image": null
   },
   {
    "id": "7408ee087d9348d5",
@@ -2907,11 +3185,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "631a629c338afc14",
@@ -2927,11 +3207,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a840956c7ff9f2d8",
@@ -2947,13 +3229,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": "The Lounge Presents\u2026 STRIPPED TO THE 90s A Burlesque Show set to a Grunge Theme with your host Hades Ivory Live performance by VUDU SISTER Tickets $30 ADV | $35 DOS Doors 7pm | Show 8pm 21+",
+   "image": null
   },
   {
    "id": "f058ac1ce68611b3",
@@ -2969,11 +3253,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3c4f89c7f015aa2a",
@@ -2989,11 +3275,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "William Flournoy Montgomery is an American comedian currently residing in Austin Texas. He is known as the longest running regular on the #1 live podcast in the world Kill Tony. William regularly features around the United States for Tony Hinchcliffe and Duncan Trussell. The\u2026",
+   "image": null
   },
   {
    "id": "5f265edd4345e6f6",
@@ -3009,11 +3297,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0f3628743af4d9df",
@@ -3029,11 +3319,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "William Flournoy Montgomery is an American comedian currently residing in Austin Texas. He is known as the longest running regular on the #1 live podcast in the world Kill Tony. William regularly features around the United States for Tony Hinchcliffe and Duncan Trussell. The\u2026",
+   "image": null
   },
   {
    "id": "d91e0528e01e1eda",
@@ -3049,11 +3341,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "864c81dcd0606f85",
@@ -3069,11 +3363,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "444ccd03c328d6bb",
@@ -3089,11 +3385,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7f833c85ad34565f",
@@ -3109,13 +3407,15 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": "Tony Dabas is a New York stand-up comedian and viral sketch creator with over 13 years of experience performing across the U.S. and Canada. He has opened for comedians from SNL and major Netflix specials, and toured more than 150 shows last year alone. You may know him from his\u2026",
+   "image": null
   },
   {
    "id": "f9d0f18f8165cd16",
@@ -3131,11 +3431,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Michael Rowland stars as Shred in the new hit FOX comedy \u201cAnimal Control,\u201d alongside Joel McHale. Originally from Atlanta, GA, he is a New York-based stand-up comedian and actor. He made his late-night TV debut on The Tonight Show with Jimmy Fallon and in 2022 he was honored as\u2026",
+   "image": null
   },
   {
    "id": "8a6f06663d0cdec8",
@@ -3151,11 +3453,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "bcf3ed3572983ed6",
@@ -3171,11 +3475,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "493c7e78ae4dc4d5",
@@ -3191,11 +3497,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "8dc82642b81da23a",
@@ -3211,11 +3519,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "717c9b9345a2d99b",
@@ -3231,11 +3541,13 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "The Lounge Presents\u2026 BIG SHRIMP Tickets $20 ADV | $25 DOS Doors at 7pm | Show at 8pm 21+",
+   "image": null
   },
   {
    "id": "16e61c2e3d52cd31",
@@ -3251,11 +3563,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "ea2a04e36fcfd694",
@@ -3271,11 +3585,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "d590145b176d5579",
@@ -3291,11 +3607,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "85d3a41a61c9404d",
@@ -3311,11 +3629,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Anthony Rodia is an Italian-American comedian whose razor-sharp wit, relatable storytelling, and high-energy performances have made him one of the most in-demand stand-ups in the country. Blending the chaos of family life, the quirks of Italian-American culture, and the humor in\u2026",
+   "image": null
   },
   {
    "id": "302754bebd0c04ca",
@@ -3331,11 +3651,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "41bb4eab1c925e39",
@@ -3351,11 +3673,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fa41e6956b57f618",
@@ -3371,11 +3695,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7e59a8c0374b8947",
@@ -3391,11 +3717,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8d3fcff124d477fe",
@@ -3411,11 +3739,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b47bbeefbb642d0a",
@@ -3431,11 +3761,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Greg Warren is a beloved stand-up comedian known for his sharp, relatable humor that resonates with everyday families across the country. Warren recently released his latest comedy special, The Champ, produced by Nate Bargatze, now streaming on Nateland\u2019s YouTube channel. The\u2026",
+   "image": null
   },
   {
    "id": "510f02cb1c3afe06",
@@ -3451,11 +3783,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9cd53770b89d94a9",
@@ -3471,11 +3805,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Greg Warren is a beloved stand-up comedian known for his sharp, relatable humor that resonates with everyday families across the country. Warren recently released his latest comedy special, The Champ, produced by Nate Bargatze, now streaming on Nateland\u2019s YouTube channel. The\u2026",
+   "image": null
   },
   {
    "id": "825357f77543cdc6",
@@ -3491,11 +3827,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "cf2eb2c83e982a61",
@@ -3511,11 +3849,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b944e2578470ec31",
@@ -3531,11 +3871,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Greg Warren is a beloved stand-up comedian known for his sharp, relatable humor that resonates with everyday families across the country. Warren recently released his latest comedy special, The Champ, produced by Nate Bargatze, now streaming on Nateland\u2019s YouTube channel. The\u2026",
+   "image": null
   },
   {
    "id": "0b5fa3b347d11618",
@@ -3551,11 +3893,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e20d7b770ed725a5",
@@ -3571,11 +3915,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Greg Warren is a beloved stand-up comedian known for his sharp, relatable humor that resonates with everyday families across the country. Warren recently released his latest comedy special, The Champ, produced by Nate Bargatze, now streaming on Nateland\u2019s YouTube channel. The\u2026",
+   "image": null
   },
   {
    "id": "2f738fe6b53ee201",
@@ -3591,11 +3937,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "833f44c8f3b3cb58",
@@ -3611,11 +3959,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a4829d25423b8ce5",
@@ -3631,11 +3981,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9cd64a4d3414cede",
@@ -3651,11 +4003,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "5f35e680b0ba6a66",
@@ -3671,11 +4025,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "8c0089e56ca8b163",
@@ -3691,11 +4047,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "ae74526054b62225",
@@ -3711,11 +4069,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "4378a59f08ee8ea6",
@@ -3731,11 +4091,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "16085a9d50c1af70",
@@ -3751,11 +4113,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "167756fca2431cdf",
@@ -3771,11 +4135,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Recently named one of Variety\u2019s Top 10 Comics to Watch, Detroit native Joe Dombrowski first caught the world\u2019s attention in 2017 with a viral April Fools\u2019 Day spelling test prank that led to multiple appearances on The Ellen DeGeneres Show. Don\u2019t get it twisted, though\u2014it takes\u2026",
+   "image": null
   },
   {
    "id": "0f77bf598016e128",
@@ -3791,11 +4157,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7dec9b54c65c5afc",
@@ -3811,11 +4179,13 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Fete Music Hall and The Bowery Presents\u2026 Babyfxce E Tickets $27.50 ADV | $32.50 DOS | $177.50 M&G Experiance | $102.50 Early Entry VIP Doors at 7pm | Show at 8pm ALL AGES",
+   "image": null
   },
   {
    "id": "bc37cdb2d6035909",
@@ -3831,11 +4201,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2a7cccb45bd8eadd",
@@ -3851,11 +4223,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "526278ecb18de46c",
@@ -3871,11 +4245,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "c28047be59081618",
@@ -3891,11 +4267,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f5a6b7c7a70cf9aa",
@@ -3911,11 +4289,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d10426eecd0c1493",
@@ -3931,11 +4311,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "98eb1dce64ec25a8",
@@ -3951,11 +4333,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Winston Hodges Live at Comedy Connection in Rhode Island - February 25Winston Hodges brings his stand-up to Comedy Connection in Rhode Island on February 25. Hailing from DC by way of Richmond, Virginia, Winston has toured all over the East Coast, winning over audiences with his\u2026",
+   "image": null
   },
   {
    "id": "5ca60f1e44fab402",
@@ -3971,11 +4355,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1336a3a2de59c149",
@@ -3991,11 +4377,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedian, actor, and impressionist Frank Caliendo\u2019s impeccable comedic timingand spot-on impressions have been the center of fan-favorite viral video clips, TVshows, radio appearances and live shows for more than 20 years. With anenormous collection of impressions at his\u2026",
+   "image": null
   },
   {
    "id": "a751173c89c4f151",
@@ -4011,11 +4399,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7ebb5ab80fb0272d",
@@ -4031,11 +4421,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedian, actor, and impressionist Frank Caliendo\u2019s impeccable comedic timingand spot-on impressions have been the center of fan-favorite viral video clips, TVshows, radio appearances and live shows for more than 20 years. With anenormous collection of impressions at his\u2026",
+   "image": null
   },
   {
    "id": "fdb55b39d8ecda67",
@@ -4051,11 +4443,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "aac7ca49becd8e0e",
@@ -4071,11 +4465,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedian, actor, and impressionist Frank Caliendo\u2019s impeccable comedic timingand spot-on impressions have been the center of fan-favorite viral video clips, TVshows, radio appearances and live shows for more than 20 years. With anenormous collection of impressions at his\u2026",
+   "image": null
   },
   {
    "id": "944e2d47ed0c0fed",
@@ -4091,11 +4487,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "eacecc6d5849b04a",
@@ -4111,11 +4509,13 @@
    "source_page": "https://as220.org/calendar",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "AS220 Black Box",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "f4035136c73a1702",
@@ -4131,11 +4531,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedian, actor, and impressionist Frank Caliendo\u2019s impeccable comedic timingand spot-on impressions have been the center of fan-favorite viral video clips, TVshows, radio appearances and live shows for more than 20 years. With anenormous collection of impressions at his\u2026",
+   "image": null
   },
   {
    "id": "32ae6b7c5edd0515",
@@ -4151,11 +4553,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a0d00d8d8f237d08",
@@ -4171,11 +4575,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7869edcf2e58e1e2",
@@ -4191,11 +4597,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2ebac99830c6213b",
@@ -4211,11 +4619,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "CRAIG CONANT is a fast-rising comedian whose laid-back, wildly honest storytelling has made him one of the most in-demand acts on the road today. He is currently selling out clubs and theaters around the world, building a devoted fanbase drawn to his self-deprecating humor and\u2026",
+   "image": null
   },
   {
    "id": "9e36ce2eacca8dd7",
@@ -4231,11 +4641,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a207e3482ce93c48",
@@ -4251,11 +4663,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "CRAIG CONANT is a fast-rising comedian whose laid-back, wildly honest storytelling has made him one of the most in-demand acts on the road today. He is currently selling out clubs and theaters around the world, building a devoted fanbase drawn to his self-deprecating humor and\u2026",
+   "image": null
   },
   {
    "id": "9fab6c4b7afa29f3",
@@ -4271,11 +4685,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "CRAIG CONANT is a fast-rising comedian whose laid-back, wildly honest storytelling has made him one of the most in-demand acts on the road today. He is currently selling out clubs and theaters around the world, building a devoted fanbase drawn to his self-deprecating humor and\u2026",
+   "image": null
   },
   {
    "id": "e5ed066f119bfc96",
@@ -4291,11 +4707,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "fec219a5f2d7b312",
@@ -4311,11 +4729,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4ae1ce70f40cc0d1",
@@ -4331,11 +4751,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "CRAIG CONANT is a fast-rising comedian whose laid-back, wildly honest storytelling has made him one of the most in-demand acts on the road today. He is currently selling out clubs and theaters around the world, building a devoted fanbase drawn to his self-deprecating humor and\u2026",
+   "image": null
   },
   {
    "id": "6ed192a413e8c187",
@@ -4351,11 +4773,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "CRAIG CONANT is a fast-rising comedian whose laid-back, wildly honest storytelling has made him one of the most in-demand acts on the road today. He is currently selling out clubs and theaters around the world, building a devoted fanbase drawn to his self-deprecating humor and\u2026",
+   "image": null
   },
   {
    "id": "ab1abbadce26e4d1",
@@ -4371,11 +4795,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ee11d9590e2433a1",
@@ -4391,11 +4817,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Liz Miele is a stand up comedian who has appeared on Comedy Central, FOX, AXS TV, Hulu, NPR\u2019s Wait Wait Don\u2019t Tell Me and CBS\u2019s After Midnight. She recently appeared in FOX\u2019s \u201cBest Medicine\u201d and has been featured in The New Yorker, NY Times, Runner's World, Psychology Today and\u2026",
+   "image": null
   },
   {
    "id": "ab876f7d2d525a6a",
@@ -4411,11 +4839,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "13a7a67685063e81",
@@ -4431,11 +4861,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7b72f5d6429e2de2",
@@ -4451,11 +4883,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "692761fa14234364",
@@ -4471,11 +4905,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "2555ddd981577227",
@@ -4491,11 +4927,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sahib Singh is a New York City based comic who hails from Baltimore. Starting his career in the Maryland/DC area, he quickly rose through the local stand-up scene, and in 2019, he won the Magooby\u2019s New Comedian of the Year competition. Sahib headlines shows across the country\u2026",
+   "image": null
   },
   {
    "id": "a2fc8d4237ea749d",
@@ -4511,11 +4949,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "1b5ff5ef37a23a9a",
@@ -4531,11 +4971,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sahib Singh is a New York City based comic who hails from Baltimore. Starting his career in the Maryland/DC area, he quickly rose through the local stand-up scene, and in 2019, he won the Magooby\u2019s New Comedian of the Year competition. Sahib headlines shows across the country\u2026",
+   "image": null
   },
   {
    "id": "25428c2c306f1bc2",
@@ -4551,11 +4993,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6c0be6192426818d",
@@ -4571,13 +5015,15 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": [
     "Country"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3cce6bcb5ea6bdec",
@@ -4593,11 +5039,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "5b958f6ba984c7e8",
@@ -4613,11 +5061,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sahib Singh is a New York City based comic who hails from Baltimore. Starting his career in the Maryland/DC area, he quickly rose through the local stand-up scene, and in 2019, he won the Magooby\u2019s New Comedian of the Year competition. Sahib headlines shows across the country\u2026",
+   "image": null
   },
   {
    "id": "abc72c52715e6756",
@@ -4633,11 +5083,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "39de69de07e848c1",
@@ -4653,11 +5105,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sahib Singh is a New York City based comic who hails from Baltimore. Starting his career in the Maryland/DC area, he quickly rose through the local stand-up scene, and in 2019, he won the Magooby\u2019s New Comedian of the Year competition. Sahib headlines shows across the country\u2026",
+   "image": null
   },
   {
    "id": "47b348083eb13ce1",
@@ -4673,13 +5127,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4fe0771a78501fce",
@@ -4695,11 +5151,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "42828c23d26a98f5",
@@ -4715,11 +5173,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e6695badb8db94bd",
@@ -4735,13 +5195,15 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "16fe378bab6a92be",
@@ -4757,11 +5219,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "ca4dd67fe5a2518d",
@@ -4777,11 +5241,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Bonnie McFarlaneLil\u2019 Rhody Laugh Riot | March 18Razor-sharp, fearless, and brutally honest... Bonnie McFarlane brings her stand-up to Comedy Connection in Rhode Island on March 18 as part of the Lil\u2019 Rhody Laugh Riot.Bonnie McFarlane is a nationally touring comedian, writer,\u2026",
+   "image": null
   },
   {
    "id": "a142f39f547d3324",
@@ -4797,11 +5263,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "98a7b23f1474809f",
@@ -4817,11 +5285,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8f10fd22d3e5f655",
@@ -4837,11 +5307,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedy Connection | March 19-20Straight from Studio 8H to Rhode Island... \u201cSaturday Night Live\u201d star Andrew Dismukes takes the stage at Comedy Connection for two nights of stand-up, March 19-20.Andrew Dismukes is a stand-up comedian, writer, and actor now in his seventh season\u2026",
+   "image": null
   },
   {
    "id": "39acb08f1ddcb5c5",
@@ -4857,11 +5329,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedy Connection | March 19-20Straight from Studio 8H to Rhode Island... \u201cSaturday Night Live\u201d star Andrew Dismukes takes the stage at Comedy Connection for two nights of stand-up, March 19-20.Andrew Dismukes is a stand-up comedian, writer, and actor now in his seventh season\u2026",
+   "image": null
   },
   {
    "id": "481769f516a4733a",
@@ -4877,11 +5351,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7d0dde3c0873b0cc",
@@ -4897,11 +5373,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedy Connection | March 19-20Straight from Studio 8H to Rhode Island... \u201cSaturday Night Live\u201d star Andrew Dismukes takes the stage at Comedy Connection for two nights of stand-up, March 19-20.Andrew Dismukes is a stand-up comedian, writer, and actor now in his seventh season\u2026",
+   "image": null
   },
   {
    "id": "d4fc1e444a7362b9",
@@ -4917,11 +5395,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Comedy Connection | March 19-20Straight from Studio 8H to Rhode Island... \u201cSaturday Night Live\u201d star Andrew Dismukes takes the stage at Comedy Connection for two nights of stand-up, March 19-20.Andrew Dismukes is a stand-up comedian, writer, and actor now in his seventh season\u2026",
+   "image": null
   },
   {
    "id": "cfbb80dfa98c6468",
@@ -4937,11 +5417,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "The Lil\u2019 Rhody Laugh Riot welcomes one of the most original voices in comedy. ISMO brings his brand new show, ISMO: Live!, to Comedy Connection in Rhode Island on March 21.ISMO is an internationally acclaimed comedian, author, rally driver, and master of wordplay. Originally\u2026",
+   "image": null
   },
   {
    "id": "67adb8e741d93928",
@@ -4957,14 +5439,16 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": [
     "Rock",
     "Classical"
    ],
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "08c15090bede2aff",
@@ -4980,11 +5464,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Daniela Mora is a New York-based comedian, creator, and actress who was named a 2023 New York Comedy Festival \"Creator to Watch.\u201d Most recently, Mora released her debut special on Tubi as part of their 'Jokes on Us: New Voices in Comedy' program, and she has been featured on\u2026",
+   "image": null
   },
   {
    "id": "077b9618083b8eb8",
@@ -5000,11 +5486,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Introducing Denny Love, a Los Angeles\u2013based actor and comedian whose career seamlessly bridges prestige television, live comedy, and viral digital culture.A celebrated alumnus of DePaul University\u2019s renowned Theatre School, Denny first broke through with a standout performance\u2026",
+   "image": null
   },
   {
    "id": "53173f49ac2fff70",
@@ -5020,11 +5508,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Introducing Denny Love, a Los Angeles\u2013based actor and comedian whose career seamlessly bridges prestige television, live comedy, and viral digital culture.A celebrated alumnus of DePaul University\u2019s renowned Theatre School, Denny first broke through with a standout performance\u2026",
+   "image": null
   },
   {
    "id": "aed461c28544f2bb",
@@ -5040,11 +5530,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Introducing Denny Love, a Los Angeles\u2013based actor and comedian whose career seamlessly bridges prestige television, live comedy, and viral digital culture.A celebrated alumnus of DePaul University\u2019s renowned Theatre School, Denny first broke through with a standout performance\u2026",
+   "image": null
   },
   {
    "id": "ec6d56085e5530d2",
@@ -5060,11 +5552,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Introducing Denny Love, a Los Angeles\u2013based actor and comedian whose career seamlessly bridges prestige television, live comedy, and viral digital culture.A celebrated alumnus of DePaul University\u2019s renowned Theatre School, Denny first broke through with a standout performance\u2026",
+   "image": null
   },
   {
    "id": "c9db3470ae529913",
@@ -5080,11 +5574,13 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e2e3fd4116100b92",
@@ -5100,11 +5596,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Originally from Oshawa, Canada, Phil is now a key figure in the NYC comedy scene, performing regularly at the Comedy Cellar. With nearly 650K followers on Instagram and nearly 400K followers and 15.6 million likes on TikTok, he\u2019s appeared on major late-night shows like The\u2026",
+   "image": null
   },
   {
    "id": "767efd583434f9d7",
@@ -5120,11 +5618,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "72d89b60db8d237f",
@@ -5140,11 +5640,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Originally from Oshawa, Canada, Phil is now a key figure in the NYC comedy scene, performing regularly at the Comedy Cellar. With nearly 650K followers on Instagram and nearly 400K followers and 15.6 million likes on TikTok, he\u2019s appeared on major late-night shows like The\u2026",
+   "image": null
   },
   {
    "id": "c2c7546afb3b4bfc",
@@ -5160,11 +5662,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Originally from Oshawa, Canada, Phil is now a key figure in the NYC comedy scene, performing regularly at the Comedy Cellar. With nearly 650K followers on Instagram and nearly 400K followers and 15.6 million likes on TikTok, he\u2019s appeared on major late-night shows like The\u2026",
+   "image": null
   },
   {
    "id": "df36a99c131196e1",
@@ -5180,11 +5684,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d8d869cfea7af9b9",
@@ -5200,11 +5706,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e5f2a7e209238948",
@@ -5220,11 +5728,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Originally from Oshawa, Canada, Phil is now a key figure in the NYC comedy scene, performing regularly at the Comedy Cellar. With nearly 650K followers on Instagram and nearly 400K followers and 15.6 million likes on TikTok, he\u2019s appeared on major late-night shows like The\u2026",
+   "image": null
   },
   {
    "id": "af99c6fdfaa56fdc",
@@ -5240,11 +5750,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Originally from Oshawa, Canada, Phil is now a key figure in the NYC comedy scene, performing regularly at the Comedy Cellar. With nearly 650K followers on Instagram and nearly 400K followers and 15.6 million likes on TikTok, he\u2019s appeared on major late-night shows like The\u2026",
+   "image": null
   },
   {
    "id": "ce6a4bff31ea8799",
@@ -5260,13 +5772,15 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
    "tags": [
     "Holiday"
-   ]
+   ],
+   "about": "Jourdain Fisher at Comedy ConnectionJourdain Fisher started doing stand-up at 17 to avoid working at his family\u2019s funeral home. Born and raised in North Carolina and now based in New York, the comedian, actor, writer, and creator behind the wildly popular Gangsta Chef is coming\u2026",
+   "image": null
   },
   {
    "id": "d13c85f51180690a",
@@ -5282,11 +5796,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Shafi Hossain is a New York City-based stand-up comedian, writer, and producer. Originally from Bangladesh, he moved to the United States to study chemical engineering before falling in love with standup comedy.Now a regular performer at the prestigious Comedy Cellar, Shafi has\u2026",
+   "image": null
   },
   {
    "id": "2589f12c9c0d37d1",
@@ -5302,11 +5818,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Matthew Broussard is a disgraced financial analyst forced into stand up comedy. The byproduct of a Cajun chemist and Jewish microbiologist, he holds a degree in computational mathematics he always manages to bring up (just did it!) and is fully aware of how douchey he looks. His\u2026",
+   "image": null
   },
   {
    "id": "fa92ff480b5f4254",
@@ -5322,13 +5840,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music",
    "genres": [
     "Metal & Punk"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Fete Music Hall Presents\u2026 EMO NIGHT KARAOKE Sing on Stage with a Live Band! Tickets: $15 ADV | $18 DOS DOORS & SHOW 8pm 21+",
+   "image": null
   },
   {
    "id": "feb7444785163eb7",
@@ -5344,11 +5864,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Matthew Broussard is a disgraced financial analyst forced into stand up comedy. The byproduct of a Cajun chemist and Jewish microbiologist, he holds a degree in computational mathematics he always manages to bring up (just did it!) and is fully aware of how douchey he looks. His\u2026",
+   "image": null
   },
   {
    "id": "510458481e46f2ce",
@@ -5364,11 +5886,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "dab9a0f26034189e",
@@ -5384,11 +5908,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Matthew Broussard is a disgraced financial analyst forced into stand up comedy. The byproduct of a Cajun chemist and Jewish microbiologist, he holds a degree in computational mathematics he always manages to bring up (just did it!) and is fully aware of how douchey he looks. His\u2026",
+   "image": null
   },
   {
    "id": "f2f4394c66a45dbb",
@@ -5404,11 +5930,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Matthew Broussard is a disgraced financial analyst forced into stand up comedy. The byproduct of a Cajun chemist and Jewish microbiologist, he holds a degree in computational mathematics he always manages to bring up (just did it!) and is fully aware of how douchey he looks. His\u2026",
+   "image": null
   },
   {
    "id": "acea7e9a438e9255",
@@ -5424,11 +5952,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "923f5a64b8c306a4",
@@ -5444,11 +5974,13 @@
    "source_page": "https://www.ricomedyconnection.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Comedy Connection",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": "Sam Orson is a Los Angeles based stand-up comedian known for his surreal yet high energy style. He is most known for his viral \u201cPOV: You Are an Open Mic Stand-Up Comedian\u201d series, where he shows the awkward, chaotic reality of grinding through open mics as a comic. The series\u2026",
+   "image": null
   },
   {
    "id": "7a6f5c18b79c82c1",
@@ -5464,11 +5996,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9ee57a2ef6fd6907",
@@ -5484,13 +6018,15 @@
    "source_page": "https://www.fetemusic.com/all-shows",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Fete Music Hall",
    "genres": [
     "Rock"
    ],
-   "tags": null
+   "tags": null,
+   "about": "Fete Music Hall and The Bowery Presents\u2026 Ty Segall Tickets $35 ADV | $40 DOS Doors at 7pm | Show at 8pm All Ages",
+   "image": null
   },
   {
    "id": "fdb1ec0da800bad1",
@@ -5506,11 +6042,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "54224ff040e82c1a",
@@ -5526,11 +6064,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "11a488cdd9546616",
@@ -5546,11 +6086,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0b9dd3f37119575f",
@@ -5566,11 +6108,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "4d4f8033eaf58387",
@@ -5586,11 +6130,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "59431dd9a1671e28",
@@ -5606,11 +6152,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9fe709d6bfba307d",
@@ -5626,11 +6174,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b0ca0bba6bd20f4f",
@@ -5646,11 +6196,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "d327295a9450cb9d",
@@ -5666,11 +6218,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "a124c9057455f7d7",
@@ -5686,11 +6240,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "7ae8785dceed38d2",
@@ -5706,11 +6262,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "067fa4df395c419d",
@@ -5726,11 +6284,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "debc8e4bb77027c8",
@@ -5746,11 +6306,13 @@
    "source_page": "https://www.ppacri.org/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Providence Performing Arts Center",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "227119e3c82c2e38",
@@ -5766,11 +6328,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6a69169ee6e81dc0",
@@ -5786,11 +6350,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "8bb9f9930c12c028",
@@ -5806,11 +6372,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "866c2ede290a1d0d",
@@ -5826,11 +6394,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "0ef61814d8068afe",
@@ -5846,11 +6416,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "dde60b6d5a2357c5",
@@ -5866,7 +6438,7 @@
    "source_page": "https://thestrandri.com/events/",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "The Strand Theatre",
    "genres": [
@@ -5875,7 +6447,9 @@
    ],
    "tags": [
     "Tribute"
-   ]
+   ],
+   "about": null,
+   "image": null
   },
   {
    "id": "02eabc0ddf164c86",
@@ -5891,11 +6465,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "291cebec5d9097fe",
@@ -5911,11 +6487,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "b7523d629eed5753",
@@ -5931,11 +6509,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "14a651533aa9668d",
@@ -5951,11 +6531,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "6c48378abd5158df",
@@ -5971,11 +6553,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "9b8b46023ab7df1c",
@@ -5991,11 +6575,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "e55de2a83a627df7",
@@ -6011,11 +6597,13 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   },
   {
    "id": "3577ea507a162c3d",
@@ -6031,98 +6619,100 @@
    "source_page": "https://www.amicamutualpavilion.com/events",
    "status": "new",
    "first_seen": "2026-11-29T00:55",
-   "checked": "2026-11-29T00:55",
+   "checked": "2026-11-29T01:07",
    "also_on": null,
    "place": "Amica Mutual Pavilion",
    "genres": null,
-   "tags": null
+   "tags": null,
+   "about": null,
+   "image": null
   }
  ],
  "places": [
   {
-   "name": "Amica Mutual Pavilion",
    "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
+   "name": "Amica Mutual Pavilion",
    "sources": [
     "Amica Mutual Pavilion"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "AS220",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "AS220"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "AS220 (Entrance at back of building on Lucie Way)",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "AS220"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "AS220 Black Box",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "AS220"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "AS220 Main Stage",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "AS220"
    ]
   },
   {
-   "name": "Comedy Connection",
    "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
+   "name": "Comedy Connection",
    "sources": [
     "Comedy Connection"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "Fete Music",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "Fete Music Hall"
    ]
   },
   {
+   "first_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
    "name": "Fete Music Hall",
-   "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
    "sources": [
     "Fete Music Hall"
    ]
   },
   {
-   "name": "Providence Performing Arts Center",
    "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
+   "name": "Providence Performing Arts Center",
    "sources": [
     "Providence Performing Arts Center"
    ]
   },
   {
-   "name": "The Strand Theatre",
    "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
+   "name": "The Strand Theatre",
    "sources": [
     "The Strand Theatre"
    ]
   },
   {
-   "name": "WaterFire, Downtown Providence",
    "first_seen": "2026-11-29T00:55",
-   "last_seen": "2026-11-29T00:55",
+   "last_seen": "2026-11-29T01:07",
+   "name": "WaterFire, Downtown Providence",
    "sources": [
     "WaterFire Providence"
    ]
