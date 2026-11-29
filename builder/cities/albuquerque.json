@@ -34,7 +34,8 @@
     "https://www.popejoypresents.com/events/season-tickets/2026-2027-ovation-series",
     "https://www.popejoypresents.com/events/season-tickets/2026-2027-broadway-in-new-mexico-series"
    ],
-   "find_ticket": true
+   "find_ticket": true,
+   "skip": "black friday|cyber monday|gift card|subscription"
   },
   {
    "name": "KiMo Theatre",

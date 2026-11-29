@@ -86,7 +86,9 @@ def read_tribe(src):
                             start=e["start_date"][:16].replace(" ", "T"), end=e["end_date"][:16].replace(" ", "T"),
                             url=e.get("website") or e.get("url"), info=e.get("url"),
                             venue=clean(v.get("venue")) if isinstance(v, dict) else src.get("venue"),
-                            cats=[c["name"] for c in e.get("categories", [])], price=clean(e.get("cost"))))
+                            cats=[c["name"] for c in e.get("categories", [])], price=clean(e.get("cost")),
+                            image_src=(e.get("image") or {}).get("url") if isinstance(e.get("image"), dict) else None,
+                            hint=clean(e.get("description"))[:600]))
         url = d.get("next_rest_url")
     return out
 
@@ -131,7 +133,10 @@ def read_jsonld(src):
         offers = e.get("offers") or {}
         offers = offers[0] if isinstance(offers, list) and offers else offers
         uid = (e.get("url") or e.get("name") or "") + ("#" + str(e.get("startDate", ""))[:16] if src.get("follow") else "")  # one show page, several showtimes
-        out.append(dict(uid=uid, title=clean(e.get("name")),
+        img = e.get("image")
+        img = (img[0] if isinstance(img, list) and img else img)
+        img = img.get("url") if isinstance(img, dict) else img
+        out.append(dict(uid=uid, title=clean(e.get("name")), image_src=img if isinstance(img, str) else None,
                         start=str(e.get("startDate", ""))[:16], end=str(e.get("endDate", ""))[:16],
                         url=(offers.get("url") if isinstance(offers, dict) else None) or e.get("url"), info=e.get("url"),
                         venue=clean(loc.get("name")) if isinstance(loc, dict) else None, hint=clean(e.get("description"))[:600]))
@@ -220,7 +225,9 @@ def read_carbonhouse(src):
             if (info, w) in seen:
                 continue
             seen.add((info, w))
+            thumb = re.search(r'<img src="([^"]+)"', b)
             out.append(dict(uid=f"{info}#{w}", title=name, start=w, end=run_end, url=url, info=info, venue=src.get("venue"),
+                            image_src=html.unescape(thumb.group(1)) if thumb else None,
                             hint=clean((re.search(r'<h4 class="tagline">(.*?)</h4>', b, re.S) or [None, ""])[1])))
     return out
 
@@ -250,7 +257,9 @@ def read_rhp(src):
             if not day or (t.group(1), day) in seen:
                 continue
             seen.add((t.group(1), day))
+            img = re.search(r'<img src="([^"]+)"[^>]*eventListImage', b)
             out.append(dict(uid=t.group(1) + day, title=clean(t.group(2)), start=day + (f"T{tm}" if tm else ""),
+                            image_src=img.group(1) if img else None,
                             url=html.unescape(tix.group(1)) if tix else t.group(1), info=t.group(1), venue=src.get("venue"),
                             price=cost or None, hint=clean((re.search(r'rhp-event-notes-box[^>]*>(.*?)</div>', b, re.S) or [None, ""])[1])))
         if f"page/{n + 1}/" not in page:
@@ -274,6 +283,7 @@ def read_squarespace(src):
             out.append(dict(uid=x.get("id") or link, title=clean(x.get("title")), start=st.strftime("%Y-%m-%dT%H:%M"),
                             end=en.strftime("%Y-%m-%d") if en and en.date() != st.date() else None, url=x.get("sourceUrl") or link,
                             info=link, venue=clean(loc) or src.get("venue"), cats=[str(c) for c in x.get("categories") or []],
+                            image_src=(x.get("assetUrl") + "?format=500w") if x.get("assetUrl") else None,
                             hint=clean(x.get("excerpt"))[:600]))
         pg = d.get("pagination") or {}
         if not (pg.get("nextPage") and pg.get("nextPageUrl")) or not d.get("upcoming") is None:
@@ -372,10 +382,10 @@ def read_cards(src):
         tm = parse_time(clean(find("time")) if src.get("time") else date_text)
         if tm and not src.get("run"):
             start += "T" + tm
-        link, ticket = find("link"), find("ticket")
+        link, ticket, image = find("link"), find("ticket"), find("image")
         out.append(dict(uid=(link or "") + "|" + title + "|" + start[:10], title=title, start=start, end=end,
                         date_text=date_text, url=ticket or link or src.get("ticket_url") or src["url"],
-                        info=link, venue=clean(find("venue_re")) or src.get("venue"), hint=clean(b[:1500])[:600]))
+                        info=link, venue=clean(find("venue_re")) or src.get("venue"), hint=clean(b[:1500])[:600], image_src=image))
     return out
 
 
@@ -485,6 +495,7 @@ def read_saffire(src):
                     uid=str(it["EventID"]), title=clean(it["Name"]), start=iso + (f"T{tm}" if tm else ""), last=iso,
                     url=ext or info, info=info, venue=f"{loc}, {venue}" if loc and loc.lower() != (venue or "").lower() else venue,
                     place=loc if mine else venue, hint=clean(it.get("ShortDescription"))[:600],
+                    image_src=None if "NoImage" in (it.get("ImageOrVideoThumbnailWithPath") or "NoImage") else it["ImageOrVideoThumbnailWithPath"],
                     type_hint=next((types[c] for c in cats if c in types), None))
     out, seen = [], set()
     for e in by_id.values():
@@ -764,6 +775,25 @@ def build(city):
                 break
         else:
             at.setdefault(slot, []).append(e)
+    # third pass: different sources, same first day, titles that share most of their words
+    # ("26th Annual Rio Grande Arts & Crafts Holiday Festival" / "Rio Grande Arts and Crafts Festival")
+    STOP = {"annual", "presents", "with", "featuring", "live", "show", "tour", "event", "edition", "the", "and"}
+    words = lambda t: {w for w in re.findall(r"[a-z]{4,}", (t or "").lower()) if w not in STOP}
+    firsts = {}
+    for k, e in sorted(events.items(), key=lambda kv: (has_seller(kv[1]), kv[1]["source"])):
+        if e.get("dupe_of") or e["status"] == "gone":
+            continue
+        w = words(e["title"])
+        for other in firsts.get(e["start"][:10], []):
+            ow = words(other["title"])
+            both = w & ow
+            if other["source"] != e["source"] and len(both) >= 3 and len(both) >= 0.75 * min(len(w), len(ow)):
+                if e["source"] not in other.get("also_on", []):
+                    other.setdefault("also_on", []).append(e["source"])
+                e["dupe_of"] = other["id"]
+                break
+        else:
+            firsts.setdefault(e["start"][:10], []).append(e)
     # genres, labels and the place each event is at
     genres_path = HERE / "state" / "genres.json"
     gcache = json.loads(genres_path.read_text()) if genres_path.exists() else {}
@@ -801,15 +831,61 @@ def build(city):
     places_path.write_text(json.dumps(places, indent=1, sort_keys=True))
     state_path.write_text(json.dumps(events, indent=1))
     people_path.write_text(json.dumps(people, indent=1, sort_keys=True))
+    kinds = {s["name"]: s["kind"] for s in cfg["sources"]}
+    for e in events.values():  # a line or two from the listing, from sources that carry a real description
+        h = e.get("hint") or ""
+        e["about"] = (h[:280].rsplit(" ", 1)[0] + "…" if len(h) > 280 else h) if kinds.get(e["source"]) in ("jsonld", "tribe", "squarespace", "mec_rss", "saffire") and len(h) > 30 else None
+    mirror_images(city, [e for e in events.values() if not e.get("dupe_of") and e["status"] != "gone"])
     public = sorted((dict((f, e.get(f)) for f in ("id", "title", "start", "end", "venue", "type", "url", "info",
                                                    "price", "source", "source_page", "status", "first_seen", "checked", "also_on",
-                                                   "place", "genres", "tags"))
+                                                   "place", "genres", "tags", "about", "image"))
                      for e in events.values() if not e.get("dupe_of")), key=lambda e: e["start"])
     out = HERE / "out"
     out.mkdir(exist_ok=True)
     (out / f"{city}.json").write_text(json.dumps(dict(city=cfg["city"], built=now, sources=report, events=public,
                                                        places=sorted(places.values(), key=lambda p: p["name"].lower())), indent=1))
     return report, public
+
+
+def mirror_images(city, events, days=120, width=400):
+    """Copy each event's picture, made small, to our own site (live/img/<city>/), so the phone never loads anything
+    from a venue's site. Only events in the next few months; pictures no longer used are deleted."""
+    import shutil, subprocess, tempfile
+    tool = shutil.which("magick") or shutil.which("convert") or shutil.which("sips")
+    folder = HERE.parent / "live" / "img" / city
+    if not tool:
+        return
+    folder.mkdir(parents=True, exist_ok=True)
+    horizon = (TODAY + dt.timedelta(days=days)).isoformat()
+    used = set()
+    for e in events:
+        src = e.get("image_src")
+        if not src or not src.startswith("http") or e["start"][:10] > horizon:
+            continue
+        name = hashlib.sha1(src.encode()).hexdigest()[:16] + ".jpg"
+        out = folder / name
+        if not out.exists():
+            try:
+                time.sleep(0.4)
+                with urllib.request.urlopen(urllib.request.Request(src, headers=UA), timeout=20) as r:
+                    raw = r.read(6_000_000)
+                with tempfile.NamedTemporaryFile(delete=False) as tmp:
+                    tmp.write(raw)
+                if tool.endswith("sips"):
+                    subprocess.run([tool, "-s", "format", "jpeg", "-s", "formatOptions", "60", "--resampleWidth", str(width), tmp.name, "--out", str(out)],
+                                   check=True, capture_output=True, timeout=60)
+                else:
+                    subprocess.run([tool, tmp.name + "[0]", "-resize", f"{width}x{width}>", "-strip", "-quality", "65", f"jpg:{out}"],
+                                   check=True, capture_output=True, timeout=60)
+                pathlib.Path(tmp.name).unlink(missing_ok=True)
+            except Exception:
+                out.unlink(missing_ok=True)
+                continue
+        used.add(name)
+        e["image"] = f"https://thelivecompanion.com/live/img/{city}/{name}"
+    for f in folder.glob("*.jpg"):
+        if f.name not in used:
+            f.unlink()
 
 
 def write_index():
