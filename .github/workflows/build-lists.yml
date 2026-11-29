@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Picture tool (makes event pictures small before they're published)
+        run: command -v convert >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null)
       - name: Build every city (each in its own time zone, set in its city file)
         run: |
           for f in builder/cities/*.json; do
