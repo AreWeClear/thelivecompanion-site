@@ -141,6 +141,28 @@
    "ticket_url": "https://ci.ovationtix.com/36941"
   },
   {
+   "name": "Expo New Mexico (incl. Tingley Coliseum)",
+   "kind": "saffire",
+   "url": "https://www.exponm.com/",
+   "page": "https://www.exponm.com/events",
+   "venue": "Expo New Mexico",
+   "type": "other",
+   "own_places": [
+    "Tingley Coliseum",
+    "African American Performing Arts Center",
+    "Hispanic Arts"
+   ],
+   "drop_cats": [
+    9
+   ],
+   "cat_types": {
+    "11": "festival",
+    "12": "sports"
+   },
+   "skip": "^flea market$|angel tree|agility|holiday celebration|graduation|job fair|auction|blood drive|private",
+   "find_ticket": true
+  },
+  {
    "name": "Southwest Chocolate & Coffee Fest",
    "kind": "hmt_links",
    "url": "https://chocolateandcoffeefest.com/",

@@ -6,7 +6,7 @@ The phone downloads that file; it never contacts these sources itself.
 
 Run:  python3 -I build.py albuquerque
 Out:  out/<city>.json   (published file)   state/<city>.json (memory between runs)
-Only stdlib. Polite: one request at a time, identifies itself, no logins, no hidden APIs.
+Only stdlib. Polite: one request at a time, identifies itself, no logins, no hidden APIs (a site's own public event data, as its events page loads it, is fine).
 """
 import sys, json, re, html, time, datetime as dt, urllib.request, urllib.parse, pathlib, hashlib
 
@@ -306,9 +306,73 @@ def read_announce(src):
                  date_text=m.group(1), url=src.get("ticket_url") or src["url"], info=src["url"], venue=src.get("venue"))]
 
 
+def saffire_call(base, method, body):
+    """POST to a Saffire site's own events service (the same public data its events page loads; no login)."""
+    time.sleep(0.7)
+    req = urllib.request.Request(base.rstrip("/") + "/services/EventsService.asmx/" + method, data=json.dumps(body).encode(),
+                                 headers={**UA, "Content-Type": "application/json; charset=utf-8"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))["d"]
+
+
+def read_saffire(src):
+    """Saffire event sites (many state fairgrounds and expo centers use it).
+    Options: "days" ahead (default 365), "drop_cats" / "cat_types" (category id -> leave out / event type),
+    "own_places" (buildings people know by name, e.g. Tingley Coliseum; the rest count as the venue itself)."""
+    base, venue = src["url"], src.get("venue")
+    end = TODAY + dt.timedelta(days=src.get("days", 365))
+    flt = dict(categoryID=0, tagID=0, keywords="", isFeatured="false", fanPicks="false", pastEvents="false",
+               allEvents="true", memberEvents="false", memberOnly="false", showCategoryExceptionID=0,
+               isolatedSchedule=0, customFieldFilters=[], searchInDescription=False)
+    days = saffire_call(base, "GetEventDays", dict(flt, day="", startDate=TODAY.strftime("%m/%d/%Y"), endDate=end.strftime("%m/%d/%Y"),
+                                                   currentUserItems="false", myPicks="false"))
+    days = sorted(d for d in days if TODAY <= dt.datetime.strptime(d, "%m/%d/%Y").date() <= end)
+    if not days:
+        return []
+    got = saffire_call(base, "GetEventDaysByList", dict(flt, dates=",".join(days), day=""))
+    drop = {str(c) for c in src.get("drop_cats", [])}
+    types = {str(k): v for k, v in (src.get("cat_types") or {}).items()}
+    own = [o.lower() for o in src.get("own_places", [])]
+    by_id = {}
+    for day in got.get("Days", []):
+        iso = dt.datetime.strptime(day["DateString"], "%m/%d/%Y").date().isoformat()
+        for t in day.get("Times", []):
+            tm = parse_time(t.get("TimeDisplay") or "")
+            for it in t.get("Items", []):
+                if it.get("IsPrivate") or it.get("IsMemberOnly"):
+                    continue
+                cats = [str(c["CategoryID"]) for c in it.get("CategoryMaps") or []]
+                if drop & set(cats):
+                    continue
+                e = by_id.get(it["EventID"])
+                if e:
+                    e["last"] = max(e["last"], iso)
+                    continue
+                loc = ((it.get("Locations") or [{}])[0].get("DisplayName") or "").strip()
+                mine = loc.lower() in own
+                info = it.get("DetailURL") or base
+                ext = (it.get("ExternalLink") or "").strip()
+                by_id[it["EventID"]] = e = dict(
+                    uid=str(it["EventID"]), title=clean(it["Name"]), start=iso + (f"T{tm}" if tm else ""), last=iso,
+                    url=ext or info, info=info, venue=f"{loc}, {venue}" if loc and loc.lower() != (venue or "").lower() else venue,
+                    place=loc if mine else venue, hint=clean(it.get("ShortDescription"))[:600],
+                    type_hint=next((types[c] for c in cats if c in types), None))
+    out, seen = [], set()
+    for e in by_id.values():
+        last = e.pop("last")
+        if last != e["start"][:10]:
+            e["end"] = last
+        same = (e["start"][:10], e["place"], norm(e["title"]).replace("newmexico", "nm"))  # "NAGA New Mexico ..." = "NAGA NM ..."
+        if same in seen:
+            continue
+        seen.add(same)
+        out.append(e)
+    return out
+
+
 READERS = dict(ics=read_ics, tribe=read_tribe, jsonld=read_jsonld, popejoy=read_popejoy, hyenas=read_hyenas,
                cards=read_cards, microdata=read_microdata, mec_rss=read_mec_rss, hmt_links=read_hmt_links,
-               announce=read_announce)
+               announce=read_announce, saffire=read_saffire)
 
 SELLERS = (r"https?://(?:www\.)?(?:ticketmaster\.com/[^\"'<> ]*event/|livenation\.com/event/|axs\.com/events/|etix\.com/ticket/|"
            r"holdmyticket\.com/(?:event|tickets)/|tixr\.com/(?:e/|groups/)|eventbrite\.com/e/|ticketweb\.com/event/|"
@@ -344,7 +408,7 @@ TYPE_WORDS = [
     ("family", r"\bfamily\b|\bfor kids\b|children|fraggle|puppet|disney"),
     ("theater", r"theat(?:er|re)|musical\b|\bplay\b|ballet|opera|christmas carol|broadway|nutcracker"),
     ("talk", r"lecture|talk\b|speaker|reading|dialogue|in conversation|live!$"),
-    ("concert", r"concert|symphon|philharmonic|orchestra|band\\b|music|jazz|piano|quartet"),
+    ("concert", r"concert|symphon|philharmonic|orchestra|band\b|music|jazz|piano|quartet"),
 ]
 
 
@@ -570,7 +634,7 @@ def build(city):
     for e in events.values():
         if not e.get("dupe_of"):
             add_genres_labels(e, gcache)
-            e["place"] = place_name(e.get("venue"))
+            e["place"] = e.get("place") or place_name(e.get("venue"))
     # the city's places: every place we've seen, kept for a year after its last listing, so the list grows
     places_path = HERE / "state" / f"{city}-places.json"
     places = json.loads(places_path.read_text()) if places_path.exists() else {}
