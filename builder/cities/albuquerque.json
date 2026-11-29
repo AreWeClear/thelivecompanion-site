@@ -112,7 +112,8 @@
    "date": "featured-date[^>]*>(.*?)</strong>",
    "venue_re": "class=\"venue\">(.*?)<",
    "link": "href=\"(https://www\\.sandiacasino\\.com/event/[^\"]+)\"",
-   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\""
+   "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\"",
+   "seasonal": true
   },
   {
    "name": "Sandia Resort & Casino: shows",
@@ -126,7 +127,8 @@
    "venue_re": "class=\"venue\">(.*?)<",
    "link": "href=\"(https://www\\.sandiacasino\\.com/event/[^\"]+)\"",
    "ticket": "href=\"(https://www\\.etix\\.com/[^\"]+)\"",
-   "find_ticket": true
+   "find_ticket": true,
+   "seasonal": true
   },
   {
    "name": "Albuquerque Little Theatre",
@@ -160,14 +162,16 @@
     "12": "sports"
    },
    "skip": "^flea market$|angel tree|agility|holiday celebration|graduation|job fair|auction|blood drive|private",
-   "find_ticket": true
+   "find_ticket": true,
+   "seasonal": true
   },
   {
    "name": "Southwest Chocolate & Coffee Fest",
    "kind": "hmt_links",
    "url": "https://chocolateandcoffeefest.com/",
    "venue": "Expo New Mexico",
-   "type": "festival"
+   "type": "festival",
+   "seasonal": true
   },
   {
    "name": "Sunshine Theater",
@@ -183,7 +187,8 @@
    "title": "Albuquerque International Balloon Fiesta",
    "date": "Balloon Fiesta[^.]{0,20}? is ((?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}\\s*[-–]\\s*\\d{1,2},? \\d{4})",
    "venue": "Balloon Fiesta Park",
-   "type": "festival"
+   "type": "festival",
+   "seasonal": true
   },
   {
    "name": "Visit Albuquerque",

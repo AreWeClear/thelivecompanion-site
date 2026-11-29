@@ -648,7 +648,19 @@ def build(city):
             p["sources"].append(e["source"])
     year_ago = (dt.datetime.now() - dt.timedelta(days=365)).isoformat()
     places = {k: v for k, v in places.items() if v["last_seen"] >= year_ago}
+    # source health: count runs in a row where a source failed or found nothing, so a broken or changed site shows up
+    health_path = HERE / "state" / f"{city}-health.json"
+    health = json.loads(health_path.read_text()) if health_path.exists() else {}
+    for r in report:
+        h = health.setdefault(r["source"], {"bad_runs": 0})
+        bad = not r["ok"] or (r.get("found") == 0 and not next((s.get("seasonal") for s in cfg["sources"] if s["name"] == r["source"]), False))
+        h["bad_runs"] = h["bad_runs"] + 1 if bad else 0
+        if not bad:
+            h["last_good"] = now
+        r["bad_runs"] = h["bad_runs"]
+    health = {k: v for k, v in health.items() if any(r["source"] == k for r in report)}
     state_path.parent.mkdir(exist_ok=True)
+    health_path.write_text(json.dumps(health, indent=1, sort_keys=True))
     genres_path.write_text(json.dumps(gcache, indent=1, sort_keys=True))
     places_path.write_text(json.dumps(places, indent=1, sort_keys=True))
     state_path.write_text(json.dumps(events, indent=1))
@@ -668,6 +680,7 @@ if __name__ == "__main__":
     city = sys.argv[1] if len(sys.argv) > 1 else "albuquerque"
     report, events = build(city)
     for r in report:
-        print(f"  {'ok ' if r['ok'] else 'ERR'} {r['source']:32} {r.get('found', r.get('error'))}")
+        warn = f"   <- {r['bad_runs']} bad runs in a row, check this source" if r.get("bad_runs", 0) >= 4 else ""
+        print(f"  {'ok ' if r['ok'] else 'ERR'} {r['source']:32} {r.get('found', r.get('error'))}{warn}")
     from collections import Counter
     print(f"{len(events)} events; by type {dict(Counter(e['type'] for e in events))}; by status {dict(Counter(e['status'] for e in events))}")
