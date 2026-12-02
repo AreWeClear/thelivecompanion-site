@@ -1,4 +1,5 @@
 {
+ "$NOT": [],
  "& Beatbox ft. Cofresi": [],
  "& Haydn": [],
  "& Wonder": [],
@@ -33,8 +34,10 @@
  "Aznadel": [],
  "BABYFXCE E": [],
  "BACKROOMS RAVE": [],
+ "BBB Business Security Expo": [],
  "BERTHA": [],
  "BETTER OFF ALONE": [],
+ "BINGO LOCO": [],
  "BTTRFLY ft. Eric \u201cBenny\u201d Bloom": [],
  "BUNT.": [
   "folk music"
@@ -54,6 +57,7 @@
  "Ballyhoo!": [
   "alternative rock"
  ],
+ "Barry Can\u2019t Swim": [],
  "Bars": [],
  "Bass Temple": [],
  "Beartooth": [
@@ -141,6 +145,7 @@
  "Carmina Burana": [
   "rock music"
  ],
+ "Carson": [],
  "Casey Club": [],
  "Cashmere Christmas": [],
  "Chad Tepper": [],
@@ -189,6 +194,8 @@
  "Damn Right!": [],
  "Dank Frank": [],
  "DeadPhish Orchestra": [],
+ "DeadPhish Orchestra **THURSDAY 12/31**": [],
+ "DeadPhish Orchestra **WEDNESDAY 12/30**": [],
  "Death Cab for Cutie": [
   "indie rock",
   "emo",
@@ -212,6 +219,9 @@
   "Celtic punk"
  ],
  "Duffrey": [],
+ "Dumpstaphunk": [
+  "jazz"
+ ],
  "DustBowlChampion": [],
  "Dylan Scott": [
   "country music"
@@ -244,6 +254,7 @@
  "Emo Night Karaoke": [],
  "Emo Night Live": [],
  "FKJ AT MISSION BALLROOM": [],
+ "FLY Dance Competition": [],
  "FURTHA": [],
  "Ferns": [],
  "Fetty Wap": [
@@ -289,6 +300,10 @@
  "HOL!": [],
  "HOL! PRESENTS": [],
  "Handel\u2019s Messiah": [],
+ "Heilung": [
+  "neofolk"
+ ],
+ "Hermanos Guti\u00e9rrez": [],
  "High Step Society": [],
  "Holiday Dulcimers!": [],
  "Holiday Party": [],
@@ -302,6 +317,7 @@
  ],
  "House Party": [],
  "How to Train Your Dragon": [],
+ "Howling Giant": [],
  "Huck N\u2019 Pray": [],
  "Ignited We Stand": [],
  "Illumishade": [
@@ -314,6 +330,11 @@
  "Isaiah Collier \u2018Joy\u2019": [],
  "Islandman": [],
  "Ivan Neville": [],
+ "Jackson Browne": [
+  "rock music",
+  "country music"
+ ],
+ "Jacob Banks": [],
  "Jason Crosby": [],
  "Jason Isbell and the 400 Unit": [],
  "Jesse Cook": [
@@ -377,6 +398,9 @@
  ],
  "Loaded Band": [],
  "Los Consentidos": [],
+ "Los Lonely Boys": [
+  "rock music"
+ ],
  "Lotus": [],
  "MAAPS": [],
  "MIDIcinal": [],
@@ -402,6 +426,16 @@
   "djent"
  ],
  "Michael Wilbur (of Moon Hooch)": [],
+ "Mickey Avalon": [
+  "hip-hop",
+  "metalcore",
+  "rap rock",
+  "rock music",
+  "heavy metal music",
+  "rap metal",
+  "nu metal",
+  "hardcore punk"
+ ],
  "Midnight Rodeo": [],
  "Miilk": [],
  "Mikey Thunder": [],
@@ -425,6 +459,7 @@
   "pop music"
  ],
  "NIMINO": [],
+ "NM Leadership Conference": [],
  "NM Philharmonic": [],
  "NMSC": [],
  "Nathaniel Krantz": [],
@@ -438,6 +473,10 @@
   "technical death metal",
   "death metal"
  ],
+ "Nonpoint": [
+  "nu metal",
+  "alternative metal"
+ ],
  "Nora En Pure Presents Purified Red Rocks": [],
  "Nyquist": [],
  "Nyrus": [],
@@ -450,6 +489,7 @@
  "Orbiix b2b MIND G4ME": [],
  "Oteil": [],
  "P0RTAL Presents...Club Night": [],
+ "PRESIDENT": [],
  "PROF": [
   "hip-hop"
  ],
@@ -473,6 +513,7 @@
  "Phyphr": [],
  "Piano": [],
  "Pixie": [],
+ "Pleasurekraft": [],
  "Porter Robinson B2B Ninajirachi": [],
  "Precious Moments Christmas Recital 2026": [],
  "Pretty Lights": [],
@@ -543,6 +584,10 @@
   "soul"
  ],
  "Sing Together": [],
+ "Snot": [
+  "nu metal",
+  "hardcore punk"
+ ],
  "Snotty Nose Rez Kids": [
   "hip-hop"
  ],
@@ -594,6 +639,7 @@
  "Taylor Scott Band (Vinyl Release Show)": [],
  "Tchaikovsky\u2019s Towering Concerto No. 1": [],
  "Tea and Tunes": [],
+ "That 1 Guy": [],
  "The Big River Band": [],
  "The Friends": [],
  "The Grouch": [
@@ -626,7 +672,9 @@
  ],
  "The Wailin' Jennys": [],
  "Tight Crew Presents": [],
+ "Tom waits for Xmas": [],
  "Tony Vega y Hector Acosta (El Torito)": [],
+ "Totally Buggin' by Hailey Tolleson": [],
  "Tove Lo": [
   "pop music",
   "indie pop",
@@ -676,6 +724,7 @@
  "Untz is Dead ft. Allen Aucoin": [],
  "Villain Era": [],
  "Virtuoso Trombonist Darrin C. Milling": [],
+ "Vol. XI": [],
  "Von Storm": [],
  "WE FOUND LOVE": [],
  "WSL": [],
