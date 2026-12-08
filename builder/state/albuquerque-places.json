@@ -1,7 +1,7 @@
 {
  "ABQ BioPark": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "ABQ BioPark",
   "sources": [
    "City of Albuquerque"
@@ -9,7 +9,7 @@
  },
  "African American Performing Arts Center": {
   "first_seen": "2026-11-28T21:31",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "African American Performing Arts Center",
   "sources": [
    "Expo New Mexico (incl. Tingley Coliseum)"
@@ -17,7 +17,7 @@
  },
  "Albuquerque Convention Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Albuquerque Convention Center",
   "sources": [
    "Kiva Auditorium / Convention Center"
@@ -25,7 +25,7 @@
  },
  "Albuquerque Little Theatre": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Albuquerque Little Theatre",
   "sources": [
    "Albuquerque Little Theatre"
@@ -33,7 +33,7 @@
  },
  "Albuquerque Museum": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Albuquerque Museum",
   "sources": [
    "City of Albuquerque"
@@ -41,7 +41,7 @@
  },
  "Balloon Fiesta Park": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Balloon Fiesta Park",
   "sources": [
    "Albuquerque International Balloon Fiesta"
@@ -49,7 +49,7 @@
  },
  "Balloon Museum": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Balloon Museum",
   "sources": [
    "City of Albuquerque"
@@ -57,7 +57,7 @@
  },
  "Botanic Garden - ABQ BioPark": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Botanic Garden - ABQ BioPark",
   "sources": [
    "Visit Albuquerque"
@@ -65,7 +65,7 @@
  },
  "Botts Hall, Special Collections": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Botts Hall, Special Collections",
   "sources": [
    "Albuquerque Public Library"
@@ -73,7 +73,7 @@
  },
  "Center for the Book, Special Collections": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Center for the Book, Special Collections",
   "sources": [
    "Albuquerque Public Library"
@@ -81,7 +81,7 @@
  },
  "Central & Unser": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Central & Unser",
   "sources": [
    "Albuquerque Public Library"
@@ -89,7 +89,7 @@
  },
  "Cherry Hills Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Cherry Hills Library",
   "sources": [
    "Albuquerque Public Library"
@@ -97,7 +97,7 @@
  },
  "Children's Activity Room, Central & Unser": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Children's Activity Room, Central & Unser",
   "sources": [
    "Albuquerque Public Library"
@@ -105,7 +105,7 @@
  },
  "Community Meeting Room, Central & Unser": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Community Meeting Room, Central & Unser",
   "sources": [
    "Albuquerque Public Library"
@@ -121,7 +121,7 @@
  },
  "East Mountain Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "East Mountain Library",
   "sources": [
    "Albuquerque Public Library"
@@ -129,7 +129,7 @@
  },
  "Erna Fergusson Library": {
   "first_seen": "2026-12-04T01:02",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Erna Fergusson Library",
   "sources": [
    "Albuquerque Public Library"
@@ -137,7 +137,7 @@
  },
  "Ernie Pyle Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Ernie Pyle Library",
   "sources": [
    "Albuquerque Public Library"
@@ -145,7 +145,7 @@
  },
  "Explora": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Explora",
   "sources": [
    "Explora"
@@ -153,7 +153,7 @@
  },
  "Expo New Mexico": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Expo New Mexico",
   "sources": [
    "Southwest Chocolate & Coffee Fest",
@@ -162,7 +162,7 @@
  },
  "First Presbyterian Church": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "First Presbyterian Church",
   "sources": [
    "New Mexico Philharmonic"
@@ -178,7 +178,7 @@
  },
  "Hotel Zazz": {
   "first_seen": "2026-11-29T13:41",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Hotel Zazz",
   "sources": [
    "Visit Albuquerque"
@@ -186,7 +186,7 @@
  },
  "Hyena's Comedy Nightclub, Winrock": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Hyena's Comedy Nightclub, Winrock",
   "sources": [
    "Hyena's Comedy Nightclub"
@@ -194,7 +194,7 @@
  },
  "International District Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "International District Library",
   "sources": [
    "Albuquerque Public Library"
@@ -202,7 +202,7 @@
  },
  "Isleta Resort & Casino": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Isleta Resort & Casino",
   "sources": [
    "Isleta Resort & Casino"
@@ -210,7 +210,7 @@
  },
  "Juan Tabo Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Juan Tabo Library",
   "sources": [
    "Albuquerque Public Library"
@@ -218,7 +218,7 @@
  },
  "KiMo Theatre": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "KiMo Theatre",
   "sources": [
    "KiMo Theatre (HoldMyTicket)",
@@ -227,7 +227,7 @@
  },
  "Lomas Tramway Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Lomas Tramway Library",
   "sources": [
    "Albuquerque Public Library"
@@ -235,7 +235,7 @@
  },
  "Los Griegos Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Los Griegos Library",
   "sources": [
    "Albuquerque Public Library"
@@ -243,7 +243,7 @@
  },
  "Main Library (Downtown)": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Main Library (Downtown)",
   "sources": [
    "Albuquerque Public Library"
@@ -251,7 +251,7 @@
  },
  "Moriarty High School Performing Arts Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Moriarty High School Performing Arts Center",
   "sources": [
    "New Mexico Philharmonic"
@@ -259,7 +259,7 @@
  },
  "NHCC Torre\u00f3n": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "NHCC Torre\u00f3n",
   "sources": [
    "National Hispanic Cultural Center"
@@ -267,7 +267,7 @@
  },
  "NHCC | Education Building: Grand Hall": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "NHCC | Education Building: Grand Hall",
   "sources": [
    "National Hispanic Cultural Center"
@@ -275,7 +275,7 @@
  },
  "National Hispanic Cultural Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "National Hispanic Cultural Center",
   "sources": [
    "New Mexico Philharmonic"
@@ -283,7 +283,7 @@
  },
  "National Museum of Nuclear Science & History": {
   "first_seen": "2026-11-30T01:41",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "National Museum of Nuclear Science & History",
   "sources": [
    "Visit Albuquerque"
@@ -299,7 +299,7 @@
  },
  "Old Town Plaza": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Old Town Plaza",
   "sources": [
    "Visit Albuquerque"
@@ -307,7 +307,7 @@
  },
  "Open Space Visitor Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Open Space Visitor Center",
   "sources": [
    "City of Albuquerque"
@@ -323,7 +323,7 @@
  },
  "Plaza Mayor": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Plaza Mayor",
   "sources": [
    "National Hispanic Cultural Center"
@@ -331,7 +331,7 @@
  },
  "Popejoy Hall": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Popejoy Hall",
   "sources": [
    "New Mexico Philharmonic",
@@ -340,7 +340,7 @@
  },
  "Revel": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Revel",
   "sources": [
    "Revel Entertainment Center"
@@ -348,7 +348,7 @@
  },
  "Route 66 Casino Hotel": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Route 66 Casino Hotel",
   "sources": [
    "Route 66 Casino"
@@ -356,7 +356,7 @@
  },
  "Roy E. Disney Center for Performing Arts: Albuquerque Journal Theatre": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Roy E. Disney Center for Performing Arts: Albuquerque Journal Theatre",
   "sources": [
    "National Hispanic Cultural Center"
@@ -364,7 +364,7 @@
  },
  "Roy E. Disney Center for Performing Arts: Bank of America Theatre": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Roy E. Disney Center for Performing Arts: Bank of America Theatre",
   "sources": [
    "National Hispanic Cultural Center"
@@ -372,7 +372,7 @@
  },
  "Roy E. Disney Center for Performing Arts: Wells Fargo Auditorium": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Roy E. Disney Center for Performing Arts: Wells Fargo Auditorium",
   "sources": [
    "National Hispanic Cultural Center"
@@ -380,7 +380,7 @@
  },
  "Rudolfo Anaya Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Rudolfo Anaya Library",
   "sources": [
    "Albuquerque Public Library"
@@ -388,7 +388,7 @@
  },
  "Sal\u00f3n Ortega": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Sal\u00f3n Ortega",
   "sources": [
    "National Hispanic Cultural Center"
@@ -396,7 +396,7 @@
  },
  "San Pedro Library": {
   "first_seen": "2026-12-04T01:02",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "San Pedro Library",
   "sources": [
    "Albuquerque Public Library"
@@ -404,7 +404,7 @@
  },
  "Sandia Ballroom": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Sandia Ballroom",
   "sources": [
    "Sandia Resort & Casino: concerts"
@@ -412,7 +412,7 @@
  },
  "Simms Center for the Performing Arts, Albuquerque Academy": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Simms Center for the Performing Arts, Albuquerque Academy",
   "sources": [
    "New Mexico Philharmonic"
@@ -420,7 +420,7 @@
  },
  "South Broadway Cultural Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "South Broadway Cultural Center",
   "sources": [
    "City of Albuquerque"
@@ -428,7 +428,7 @@
  },
  "South Broadway Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "South Broadway Library",
   "sources": [
    "Albuquerque Public Library"
@@ -436,7 +436,7 @@
  },
  "South Valley Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "South Valley Library",
   "sources": [
    "Albuquerque Public Library"
@@ -444,7 +444,7 @@
  },
  "Special Collections": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Special Collections",
   "sources": [
    "Albuquerque Public Library"
@@ -452,7 +452,7 @@
  },
  "Sports Bar": {
   "first_seen": "2026-12-04T01:02",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Sports Bar",
   "sources": [
    "Sandia Resort & Casino: shows"
@@ -460,7 +460,7 @@
  },
  "Sunshine Theater": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Sunshine Theater",
   "sources": [
    "Sunshine Theater"
@@ -468,7 +468,7 @@
  },
  "Taylor Ranch Library": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Taylor Ranch Library",
   "sources": [
    "Albuquerque Public Library"
@@ -476,7 +476,7 @@
  },
  "Tlur Pa Lounge": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Tlur Pa Lounge",
   "sources": [
    "Sandia Resort & Casino: shows"
@@ -484,7 +484,7 @@
  },
  "Tony Hillerman Library": {
   "first_seen": "2026-12-04T01:02",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Tony Hillerman Library",
   "sources": [
    "Albuquerque Public Library"
@@ -492,7 +492,7 @@
  },
  "University Stadium": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "University Stadium",
   "sources": [
    "Visit Albuquerque"
@@ -500,7 +500,7 @@
  },
  "V. Sue Cleveland High School": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "V. Sue Cleveland High School",
   "sources": [
    "New Mexico Philharmonic"
@@ -508,7 +508,7 @@
  },
  "Visual Art Museum": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Visual Art Museum",
   "sources": [
    "National Hispanic Cultural Center"
@@ -516,7 +516,7 @@
  },
  "Westgate Library": {
   "first_seen": "2026-12-04T01:02",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Westgate Library",
   "sources": [
    "Albuquerque Public Library"
@@ -524,7 +524,7 @@
  },
  "Winrock Town Center": {
   "first_seen": "2026-11-28T16:12",
-  "last_seen": "2026-12-07T01:32",
+  "last_seen": "2026-12-07T19:17",
   "name": "Winrock Town Center",
   "sources": [
    "Visit Albuquerque"
