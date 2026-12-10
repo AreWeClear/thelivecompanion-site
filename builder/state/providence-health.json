@@ -1,30 +1,30 @@
 {
  "AS220": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  },
  "Amica Mutual Pavilion": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  },
  "Comedy Connection": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  },
  "Fete Music Hall": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  },
  "Providence Performing Arts Center": {
-  "bad_runs": 0,
+  "bad_runs": 1,
   "last_good": "2026-12-09T22:28"
  },
  "The Strand Theatre": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  },
  "WaterFire Providence": {
   "bad_runs": 0,
-  "last_good": "2026-12-09T22:28"
+  "last_good": "2026-12-10T18:14"
  }
 }
