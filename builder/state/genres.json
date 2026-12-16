@@ -7,6 +7,7 @@
  "**SOLD OUT** Party Pupils": [],
  "**SOLD OUT** comehelpglo": [],
  "2000\u2019s Rave": [],
+ "2027 Fly Fishing Film Tour": [],
  "70\u2019s Disco Gala": [],
  "76th Street": [],
  "A Hawk and a Hacksaw": [
@@ -19,6 +20,7 @@
  "A Perfect Circle": [
   "alternative rock"
  ],
+ "ABQ": [],
  "ALLEYCVT": [],
  "AMP Concerts": [],
  "Abstrakt Sonance": [],
@@ -351,6 +353,7 @@
  "HEYZ SOMETHING DIFFERENT TOUR": [],
  "HOL!": [],
  "HOL! PRESENTS": [],
+ "HOUSE OF HEAVY": [],
  "Handel\u2019s Messiah": [],
  "Hans Glader": [],
  "Heaven in Black": [],
@@ -418,6 +421,7 @@
   "indie pop",
   "cumbia"
  ],
+ "Junkyard Cat": [],
  "KREAM": [],
  "Kai Wachi": [],
  "Kaleidoscope at Community Studios": [],
@@ -542,6 +546,7 @@
   "pop music"
  ],
  "M\u00fda ft. Janine": [],
+ "NEXT LEVEL KPOP RAVE": [],
  "NIMINO": [],
  "NM Leadership Conference": [],
  "NM Philharmonic": [],
@@ -586,6 +591,12 @@
  "Oteil": [],
  "P0RTAL Presents...Club Night": [],
  "PRESIDENT": [],
+ "PRIMUS": [
+  "progressive rock",
+  "progressive metal",
+  "alternative rock",
+  "alternative metal"
+ ],
  "PROF": [
   "hip-hop"
  ],
@@ -610,10 +621,12 @@
  "Peculiar Picture Show presents": [],
  "Penelope Road": [],
  "Pepper": [],
+ "Petals": [],
  "Phamily and Friends Tour": [],
  "Phrva": [],
  "Phyphr": [],
  "Piano": [],
+ "Pink Talking Fish": [],
  "Pixie": [],
  "Pleasurekraft": [],
  "Poldoore": [],
@@ -640,6 +653,7 @@
  "Rapid Fire": [],
  "Rednave + Impulse + Purple Tide": [],
  "Rednave + Impulse + Reverb": [],
+ "Rehash": [],
  "Remedy Tree **FRIDAY 1/15**": [],
  "Remi Wolf": [],
  "Restraint": [],
@@ -695,6 +709,7 @@
  "Schumann": [],
  "Second 2 Last": [],
  "Second Wind": [],
+ "Secret Guest": [],
  "Sevendust": [
   "alternative metal",
   "nu metal"
@@ -725,7 +740,9 @@
  "Spoone": [],
  "Squash": [],
  "Squeaky Feet": [],
+ "Squidmas!": [],
  "Starfox": [],
+ "Steely Dead Present": [],
  "Stephen Inglis": [],
  "Stephen Wilson Jr.": [
   "country rock"
@@ -800,6 +817,9 @@
  "The Rocker Show + Raskol + Blunt Force": [],
  "The Smugs": [],
  "The Street Sweepers": [],
+ "The String Cheese Incident": [
+  "bluegrass music"
+ ],
  "The Suzuki 505 Collective": [],
  "The Talking Hours": [],
  "The Temptations": [
@@ -824,6 +844,10 @@
   "indie pop",
   "synth-pop",
   "electropop"
+ ],
+ "Trampled By Turtles": [
+  "bluegrass music",
+  "indie folk"
  ],
  "Trio Mandili": [
   "folk music",
@@ -889,11 +913,16 @@
   "pop rap"
  ],
  "Woodwinds": [],
+ "Wooli": [
+  "dubstep",
+  "riddim"
+ ],
  "Xfinity": [],
  "Yaelokre": [
   "contemporary folk music"
  ],
  "Yheti b2b Toadface": [],
+ "Yoko": [],
  "Yonder Mountain String Band": [
   "country music",
   "bluegrass music"
