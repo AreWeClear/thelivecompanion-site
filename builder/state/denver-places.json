@@ -65,7 +65,7 @@
  },
  "Central Library": {
   "first_seen": "2026-11-30T01:48",
-  "last_seen": "2026-12-23T23:30",
+  "last_seen": "2026-12-24T12:02",
   "name": "Central Library",
   "sources": [
    "Denver Public Library"
@@ -73,7 +73,7 @@
  },
  "Cervantes' Masterpiece Ballroom": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-23T23:30",
+  "last_seen": "2026-12-24T12:02",
   "name": "Cervantes' Masterpiece Ballroom",
   "sources": [
    "Cervantes' Masterpiece Ballroom"
@@ -121,7 +121,7 @@
  },
  "Denver Center for the Performing Arts": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-23T23:30",
+  "last_seen": "2026-12-24T12:02",
   "name": "Denver Center for the Performing Arts",
   "sources": [
    "Denver Center for the Performing Arts"
@@ -201,10 +201,18 @@
  },
  "Red Rocks Amphitheatre": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-23T23:30",
+  "last_seen": "2026-12-24T12:02",
   "name": "Red Rocks Amphitheatre",
   "sources": [
    "Red Rocks Amphitheatre"
+  ]
+ },
+ "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206": {
+  "first_seen": "2026-12-24T12:02",
+  "last_seen": "2026-12-24T12:02",
+  "name": "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206",
+  "sources": [
+   "Denver Public Library"
   ]
  },
  "Saint John's Cathedral": {
