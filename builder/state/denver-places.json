@@ -65,7 +65,7 @@
  },
  "Central Library": {
   "first_seen": "2026-11-30T01:48",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "Central Library",
   "sources": [
    "Denver Public Library"
@@ -73,7 +73,7 @@
  },
  "Cervantes' Masterpiece Ballroom": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "Cervantes' Masterpiece Ballroom",
   "sources": [
    "Cervantes' Masterpiece Ballroom"
@@ -121,7 +121,7 @@
  },
  "Denver Center for the Performing Arts": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "Denver Center for the Performing Arts",
   "sources": [
    "Denver Center for the Performing Arts"
@@ -201,7 +201,7 @@
  },
  "Red Rocks Amphitheatre": {
   "first_seen": "2026-11-28T22:48",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "Red Rocks Amphitheatre",
   "sources": [
    "Red Rocks Amphitheatre"
@@ -209,7 +209,7 @@
  },
  "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206": {
   "first_seen": "2026-12-24T12:02",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "SIE Film Center, 2510 E Colfax Ave, Denver, CO 80206",
   "sources": [
    "Denver Public Library"
@@ -233,7 +233,7 @@
  },
  "Smiley Basement Community Room, Smiley": {
   "first_seen": "2026-12-25T11:56",
-  "last_seen": "2026-12-25T11:56",
+  "last_seen": "2026-12-25T23:18",
   "name": "Smiley Basement Community Room, Smiley",
   "sources": [
    "Denver Public Library"
