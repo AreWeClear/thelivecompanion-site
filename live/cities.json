@@ -8,8 +8,8 @@
    "lon": -106.6504,
    "tz": "America/Denver",
    "file": "https://thelivecompanion.com/live/albuquerque.json",
-   "events": 535,
-   "built": "2026-12-30T23:48"
+   "events": 533,
+   "built": "2026-12-31T12:58"
   },
   {
    "key": "denver",
@@ -19,8 +19,8 @@
    "lon": -104.9903,
    "tz": "America/Denver",
    "file": "https://thelivecompanion.com/live/denver.json",
-   "events": 375,
-   "built": "2026-12-30T23:55"
+   "events": 345,
+   "built": "2026-12-31T13:05"
   },
   {
    "key": "providence",
@@ -30,8 +30,8 @@
    "lon": -71.4128,
    "tz": "America/New_York",
    "file": "https://thelivecompanion.com/live/providence.json",
-   "events": 263,
-   "built": "2026-12-31T01:55"
+   "events": 264,
+   "built": "2026-12-31T15:06"
   }
  ]
 }
