@@ -1,22 +1,22 @@
 {
  "Cervantes' Masterpiece Ballroom": {
   "bad_runs": 0,
-  "last_good": "2026-12-31T13:05"
+  "last_good": "2027-01-01T00:20"
  },
  "Denver Center for the Performing Arts": {
   "bad_runs": 0,
-  "last_good": "2026-12-31T13:05"
+  "last_good": "2027-01-01T00:20"
  },
  "Denver Public Library": {
   "bad_runs": 0,
-  "last_good": "2026-12-31T13:05"
+  "last_good": "2027-01-01T00:20"
  },
  "Red Rocks Amphitheatre": {
   "bad_runs": 0,
-  "last_good": "2026-12-31T13:05"
+  "last_good": "2027-01-01T00:20"
  },
  "Visit Denver": {
-  "bad_runs": 45,
+  "bad_runs": 46,
   "last_good": "2026-12-11T08:30"
  }
 }
